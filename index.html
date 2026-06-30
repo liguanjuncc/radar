@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>智能硬件雷达 · Innovative Hardware Radar</title>
+<style>
+  :root {
+    --ink: #1a1a1a; --ink-rgb: 26, 26, 26;
+    --muted: #888888; --muted-rgb: 136, 136, 136;
+    --paper: #f5f5f5; --paper-rgb: 245, 245, 245;
+    --panel: #ffffff; --panel-rgb: 255, 255, 255;
+    --line: #e5e5e5; --line-rgb: 229, 229, 229;
+    --charcoal: #1a1a1a;
+    --amber: #FF6900; --amber-rgb: 255, 105, 0;
+    --sage: #4CAF50; --sage-rgb: 76, 175, 80;
+    --steel: #2196F3; --steel-rgb: 33, 150, 243;
+    --red: #F44336; --red-rgb: 244, 67, 54;
+    --shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    --font: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", Arial, sans-serif;
+  }
+  /* ---- 暗色模式 ---- */
+  body.dark {
+    --ink: #f0f0f0; --ink-rgb: 240, 240, 240;
+    --muted: #999999; --muted-rgb: 153, 153, 153;
+    --paper: #121212; --paper-rgb: 18, 18, 18;
+    --panel: #1e1e1e; --panel-rgb: 30, 30, 30;
+    --line: #333b41; --line-rgb: 51, 59, 65;
+    --charcoal: #e9e5db;
+    --amber: #d39450; --amber-rgb: 211, 148, 80;
+    --sage: #8ca189; --sage-rgb: 140, 161, 137;
+    --steel: #7e9cb6; --steel-rgb: 126, 156, 182;
+    --red: #c47568; --red-rgb: 196, 117, 104;
+    --shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+  }
+  body.dark .position-box.center,
+  body.dark .chip.on { color: #14181b; }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      linear-gradient(90deg, rgba(var(--line-rgb), 0.32) 1px, transparent 1px),
+      linear-gradient(180deg, rgba(var(--line-rgb), 0.28) 1px, transparent 1px),
+      var(--paper);
+    background-size: 32px 32px;
+    color: var(--ink);
+    font-family: var(--font);
+    line-height: 1.7;
+    letter-spacing: 0.02em;
+    transition: background-color .25s, color .25s;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  .wrap { width: min(1180px, calc(100vw - 32px)); margin: 28px auto; }
+
+  /* ---- header ---- */
+  .masthead {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+  }
+  .topbar {
+    display: flex; justify-content: space-between; align-items: center; gap: 20px;
+    padding: 16px 28px; border-bottom: 1px solid var(--line);
+    color: var(--muted); font-size: 13px;
+  }
+  .topbar .right { display: flex; align-items: center; gap: 14px; }
+  .tag {
+    display: inline-flex; align-items: center; min-height: 28px; padding: 3px 12px;
+    border: 1px solid var(--amber); border-radius: 999px;
+    color: var(--amber); font-weight: 700; background: rgba(var(--amber-rgb), 0.08);
+    letter-spacing: 0.08em; font-size: 12px;
+  }
+  .theme-btn {
+    cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+    padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px;
+    background: var(--panel); color: var(--muted); font-family: inherit;
+    font-size: 12.5px; font-weight: 650; transition: .15s;
+  }
+  .theme-btn:hover { color: var(--ink); border-color: rgba(var(--amber-rgb), 0.5); }
+
+  .hero { padding: 36px 40px 30px; }
+  .eyebrow {
+    margin: 0 0 12px; color: var(--amber); font-size: 13px; font-weight: 760;
+    letter-spacing: 0.14em; text-transform: uppercase;
+  }
+  h1 { margin: 0; font-size: clamp(30px, 4.4vw, 54px); line-height: 1.05; letter-spacing: 0; }
+  .lede { max-width: 760px; margin: 18px 0 0; color: var(--muted); font-size: 17px; }
+  .lede strong { color: var(--ink); }
+
+  /* ---- toolbar ---- */
+  .toolbar {
+    display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: center;
+    padding: 18px 40px; border-top: 1px solid var(--line);
+  }
+  .fgroup { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .fgroup > .lbl { color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: 0.06em; }
+  .chip {
+    cursor: pointer; padding: 6px 15px; border: 1px solid var(--line);
+    border-radius: 999px; background: var(--panel); color: var(--muted);
+    font-size: 13px; font-weight: 650; font-family: inherit; transition: .15s; white-space: nowrap;
+  }
+  .chip:hover { border-color: rgba(var(--amber-rgb), 0.5); color: var(--ink); }
+  .chip.on { background: var(--amber); color: #fff; border-color: var(--amber); }
+
+  .search {
+    display: flex; align-items: center; gap: 8px; padding: 6px 14px;
+    border: 1px solid var(--line); border-radius: 999px; background: var(--panel);
+    min-width: 210px;
+  }
+  .search svg { flex: none; opacity: .55; }
+  .search input {
+    border: 0; outline: 0; background: transparent; color: var(--ink);
+    font-family: inherit; font-size: 13.5px; width: 100%;
+  }
+  .search input::placeholder { color: var(--muted); }
+
+  select.sort {
+    cursor: pointer; padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px;
+    background: var(--panel); color: var(--ink); font-family: inherit; font-size: 13px; font-weight: 650;
+  }
+  .count { margin-left: auto; color: var(--muted); font-size: 13px; white-space: nowrap; }
+
+  /* ---- date group ---- */
+  .group { margin-top: 36px; }
+  .group-head { display: flex; align-items: baseline; gap: 14px; margin: 0 0 18px; }
+  .group-head .date {
+    font-size: 22px; font-weight: 820; letter-spacing: 0;
+    display: inline-flex; align-items: center; gap: 10px;
+  }
+  .group-head .date::before { content: ""; width: 30px; height: 3px; background: var(--amber); }
+  .group-head .meta { color: var(--muted); font-size: 13px; }
+
+  /* ---- cards ---- */
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card {
+    display: flex; flex-direction: column; background: var(--panel);
+    border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+    box-shadow: 0 6px 18px rgba(var(--ink-rgb), 0.05);
+    transition: transform .16s, box-shadow .16s, border-color .16s;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: rgba(var(--amber-rgb), 0.45); }
+
+  .thumb {
+    position: relative; aspect-ratio: 16 / 10; overflow: hidden;
+    background:
+      radial-gradient(circle at 72% 22%, rgba(var(--accent), 0.18), transparent 40%),
+      linear-gradient(155deg, rgba(var(--paper-rgb), 0.96), rgba(var(--line-rgb), 0.45));
+    border-bottom: 1px solid var(--line);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .thumb img { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; }
+  .thumb .placeholder { position: absolute; inset: 0; z-index: 1; display: flex; align-items: center; justify-content: center; color: rgb(var(--accent)); }
+  .thumb .placeholder svg { width: 70%; height: 70%; }
+  .thumb .badge-row, .thumb .badge-status { z-index: 3; }
+  .badge-row {
+    position: absolute; top: 12px; left: 12px; z-index: 2;
+    display: flex; flex-wrap: wrap; gap: 6px; max-width: calc(100% - 24px);
+  }
+  .badge-cat {
+    padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 750;
+    background: rgba(var(--panel-rgb), 0.92); border: 1px solid var(--line); color: var(--ink);
+  }
+  .badge-status {
+    position: absolute; top: 12px; right: 12px; z-index: 2;
+    padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 750;
+    color: #fff; display: inline-flex; align-items: center; gap: 5px;
+  }
+  .badge-status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,0.9); }
+  .st-live { background: #FF6900; }
+  .st-funded { background: #4CAF50; }
+  .st-upcoming { background: rgba(var(--steel-rgb), 0.95); }
+  .st-onsale { background: rgba(var(--muted-rgb), 0.9); }
+  .body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
+  .body h3 { margin: 0 0 4px; font-size: 18px; letter-spacing: 0; }
+  .body .sub { margin: 0 0 10px; color: var(--muted); font-size: 12.5px; }
+  .verdict { margin: 0; font-size: 14px; color: var(--ink); }
+  .verdict b { color: var(--amber); font-weight: 750; }
+  .cardfoot {
+    margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(var(--line-rgb), 0.8);
+    display: flex; justify-content: space-between; align-items: center;
+    color: var(--muted); font-size: 12.5px; gap: 10px;
+  }
+  .cardfoot .go { color: var(--amber); font-weight: 720; white-space: nowrap; }
+  .card.soon .cardfoot .go { color: var(--muted); }
+
+  .empty {
+    display: none; text-align: center; padding: 70px 20px; color: var(--muted);
+    border: 1px dashed var(--line); border-radius: 12px; margin-top: 30px;
+  }
+  .empty .big { display: block; font-size: 18px; font-weight: 750; color: var(--ink); margin-bottom: 6px; }
+
+  .loader {
+    text-align: center; padding: 24px; color: var(--muted); font-size: 13px;
+  }
+  .loader.hidden { display: none; }
+
+  .footer {
+    margin: 30px 0 12px; display: flex; justify-content: space-between; gap: 16px;
+    color: var(--muted); font-size: 12px; flex-wrap: wrap;
+  }
+  .hidden { display: none !important; }
+
+  @media (max-width: 920px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 640px) {
+    .grid { grid-template-columns: 1fr; }
+    .hero, .toolbar { padding-left: 22px; padding-right: 22px; }
+    .topbar { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .count { margin-left: 0; }
+    .search { min-width: 0; flex: 1; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="topbar">
+      <div class="tag">TEAM RADAR</div>
+      <div class="right">
+        <span>内部选品参考 · 持续更新</span>
+        <button class="theme-btn" id="theme" title="切换深浅色">🌙 <span id="theme-label">暗色</span></button>
+      </div>
+    </div>
+    <div class="hero">
+      <p class="eyebrow">Innovative Hardware Radar</p>
+      <h1 style="display:flex;align-items:center;gap:16px;">
+        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="48" height="48" rx="10" fill="#FF6900"/>
+          <path d="M14 14h20v3.5H14V14zm0 7h20v3.5H14V21zm0 7h12v3.5H14V28z" fill="white"/>
+        </svg>
+        智能硬件雷达
+      </h1>
+      <p class="lede">团队内部追踪全球众筹与新发布的新奇智能硬件，重点品类<strong>摄影</strong>、<strong>打印</strong>与<strong>手工</strong>。可按品类、状态筛选，按热度或时间排序，点任意卡片进入产品简报。</p>
+    </div>
+    <div class="toolbar">
+      <div class="fgroup">
+        <span class="lbl">品类</span>
+        <button class="chip on" data-f="cat" data-v="all">全部</button>
+        <button class="chip" data-f="cat" data-v="photo">📷 摄影</button>
+        <button class="chip" data-f="cat" data-v="print">🖨️ 打印</button>
+        <button class="chip" data-f="cat" data-v="craft">✂️ 手工</button>
+        <button class="chip" data-f="cat" data-v="audio">🎧 音频</button>
+        <button class="chip" data-f="cat" data-v="wearable">⌚ 穿戴</button>
+        <button class="chip" data-f="cat" data-v="smarthome">🏠 智能家居</button>
+        <button class="chip" data-f="cat" data-v="mobility">🛴 出行</button>
+        <button class="chip" data-f="cat" data-v="health">💊 健康</button>
+        <button class="chip" data-f="cat" data-v="gaming">🎮 游戏</button>
+        <button class="chip" data-f="cat" data-v="other">📦 其他</button>
+        <button class="chip" data-f="cat" data-v="ai">🤖 AI</button>
+      </div>
+      <div class="fgroup">
+        <span class="lbl">状态</span>
+        <button class="chip on" data-f="status" data-v="all">全部</button>
+        <button class="chip" data-f="status" data-v="live">众筹中</button>
+        <button class="chip" data-f="status" data-v="funded">已达成</button>
+        <button class="chip" data-f="status" data-v="upcoming">即将上线</button>
+        <button class="chip" data-f="status" data-v="onsale">在售</button>
+      </div>
+      <label class="search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="search" id="search" placeholder="搜索产品 / 平台 / 关键词…">
+      </label>
+      <select class="sort" id="sort">
+        <option value="date">最新优先</option>
+        <option value="heat">众筹热度</option>
+        <option value="name">名称 A→Z</option>
+      </select>
+      <div class="count" id="count"></div>
+    </div>
+  </header>
+
+  <div id="board"></div>
+
+  <div class="empty" id="empty">
+    <span class="big">没有匹配的产品</span>
+    换个筛选条件或清空搜索试试。
+  </div>
+
+  <div class="loader hidden" id="loader">加载更多…</div>
+
+  <div class="footer">
+    <div>数据来源：Kickstarter / Indiegogo / Makuake / 摩点 等公开报道 · <span id="updated-at">更新时间：加载中</span></div>
+    <div>内部选品参考 · 众筹有交付风险，下单前请看实拍</div>
+  </div>
+
+</div>
+
+<script>
+/* ===== 数据源：从 data/products.json 动态加载（爬虫只写这个文件） ===== */
+let PRODUCTS = [];
+
+/* ===== 渲染与交互 ===== */
+
+const CAT = {
+  photo:"📷 摄影", print:"🖨️ 打印", craft:"✂️ 手工", audio:"🎧 音频",
+  wearable:"⌚ 穿戴", smarthome:"🏠 智能家居", mobility:"🛴 出行",
+  health:"💊 健康", gaming:"🎮 游戏", other:"📦 其他"
+};
+
+// 品类占位 svg 缓存：cat → { svgText, pending: [elements] }
+const _svgCache = {};
+function _ensureSvg(cat){
+  const key = (cat && CAT[cat]) ? cat : 'other';
+  let entry = _svgCache[key];
+  if (!entry) {
+    entry = { svgText: null, pending: [] };
+    _svgCache[key] = entry;
+    fetch('svgs/' + key + '.svg')
+      .then(r => r.ok ? r.text() : null)
+      .then(txt => {
+        entry.svgText = txt || '';
+        entry.pending.forEach(el => { el.innerHTML = entry.svgText; });
+        entry.pending = [];
+      })
+      .catch(() => {
+        entry.svgText = '';
+        entry.pending = [];
+      });
+  }
+  return entry;
+}
+function placeholderEl(cat){
+  const entry = _ensureSvg(cat);
+  const el = document.createElement('div');
+  el.className = 'placeholder';
+  if (entry.svgText !== null) el.innerHTML = entry.svgText;
+  else entry.pending.push(el);
+  return el;
+}
+
+const STATUS = {
+  live:    { label:"众筹中",   cls:"st-live" },
+  funded:  { label:"已达成",   cls:"st-funded" },
+  upcoming:{ label:"即将上线", cls:"st-upcoming" },
+  onsale:  { label:"在售",     cls:"st-onsale" },
+};
+const DATE_LABEL = d => d.slice(5).replace('-', '.') + " 更新";
+
+const state = { cat:"all", status:"all", q:"", sort:"date" };
+const board = document.getElementById('board');
+const countEl = document.getElementById('count');
+const emptyEl = document.getElementById('empty');
+const loaderEl = document.getElementById('loader');
+const updatedAtEl = document.getElementById('updated-at');
+
+board.addEventListener('click', e => {
+  const card = e.target.closest('.card.soon');
+  if (card) e.preventDefault();
+});
+
+const PAGE_SIZE = 50;
+let renderedList = [];
+let renderedCount = 0;
+let renderedDates = new Set();
+let groupTotals = {};
+
+// 卡片缩略图：优先用 product.img（slug 同名），缺省按 name slugify
+function imgName(p){
+  const base = p.img || p.slug || p.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'');
+  return "images/" + base + ".jpg";
+}
+
+// 图片加载失败时用品类 svg 占位（inline，可继承 CSS color）
+function onImgError(img){
+  if (img.dataset.fallback) return;
+  img.dataset.fallback = '1';
+  const el = placeholderEl(img.dataset.cat);
+  img.parentElement.appendChild(el);
+  img.remove();
+}
+
+function cardHTML(p){
+  const slug = p.slug || (p.img || p.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,''));
+  const href = "briefs/brief.html?slug=" + encodeURIComponent(slug);
+  const verdict = p.card_verdict != null ? p.card_verdict : p.verdict;
+  const soon = verdict ? "" : " soon";
+  const st = STATUS[p.status];
+  const go = verdict ? "查看简报 →" : "简报筹备中";
+  return `
+  <a class="card${soon}" data-cat="${p.cat}" href="${href}">
+    <div class="thumb" style="--accent: ${p.accent};">
+      <div class="badge-row">
+        <span class="badge-cat">${CAT[p.cat]||'📦 其他'}</span>
+        ${p.ai_native ? '<span class="badge-cat">🤖 AI</span>' : ''}
+      </div>
+      <span class="badge-status ${st.cls}">${st.label}</span>
+      <img src="${imgName(p)}" alt="${p.name}" loading="lazy" data-cat="${p.cat||''}" onerror="onImgError(this)">
+    </div>
+    <div class="body">
+      <h3>${p.name}</h3>
+      <p class="sub">${p.maker} · ${p.raised}</p>
+      <p class="verdict"><b>一句话：</b>${verdict}</p>
+      <div class="cardfoot"><span>${p.tag}</span><span class="go">${go}</span></div>
+    </div>
+  </a>`;
+}
+
+function filtered(){
+  let list = PRODUCTS.filter(p => {
+    if (state.cat === "ai") {
+      if (!p.ai_native) return false;
+    } else if (state.cat !== "all" && p.cat !== state.cat) return false;
+    if (state.status !== "all" && p.status !== state.status) return false;
+    if (state.q) {
+      const hay = (p.name + p.maker + p.tag + p.verdict + p.region + p.platform).toLowerCase();
+      if (!hay.includes(state.q.toLowerCase())) return false;
+    }
+    return true;
+  });
+  if (state.sort === "name") list.sort((a,b)=> a.name.localeCompare(b.name));
+  else if (state.sort === "heat") list.sort((a,b)=> b.heat - a.heat);
+  else list.sort((a,b)=> b.date.localeCompare(a.date) || b.heat - a.heat);
+  return list;
+}
+
+function render(){
+  const list = filtered();
+  countEl.textContent = "显示 " + list.length + " 款";
+  emptyEl.style.display = list.length ? "none" : "block";
+
+  renderedList = list;
+  renderedCount = 0;
+  renderedDates = new Set();
+  groupTotals = {};
+  if (state.sort === "date") {
+    list.forEach(p => (groupTotals[p.date] = (groupTotals[p.date] || 0) + 1));
+  }
+  board.innerHTML = "";
+  renderMore();
+}
+
+function renderMore(){
+  if (renderedCount >= renderedList.length) {
+    loaderEl.classList.add('hidden');
+    return;
+  }
+  const next = renderedList.slice(renderedCount, renderedCount + PAGE_SIZE);
+  renderedCount += next.length;
+
+  let html = "";
+  if (state.sort === "date") {
+    const groups = {};
+    next.forEach(p => (groups[p.date] = groups[p.date] || []).push(p));
+    Object.keys(groups).sort((a,b)=> b.localeCompare(a)).forEach(date => {
+      const g = groups[date];
+      const isNewGroup = !renderedDates.has(date);
+      if (isNewGroup) renderedDates.add(date);
+      const headHTML = isNewGroup
+        ? `<div class="group-head"><span class="date">${DATE_LABEL(date)}</span><span class="meta">共 ${groupTotals[date]} 款</span></div>`
+        : "";
+      const grid = document.getElementById('grid-' + date);
+      if (!grid) {
+        html += `<section class="group" id="group-${date}">${headHTML}<div class="grid" id="grid-${date}">${g.map(cardHTML).join("")}</div></section>`;
+      } else {
+        grid.insertAdjacentHTML('beforeend', g.map(cardHTML).join(""));
+      }
+    });
+  } else {
+    const label = state.sort === "heat" ? "按众筹热度" : "按名称";
+    const grid = document.getElementById('grid-sort');
+    if (!grid) {
+      html += `<section class="group"><div class="group-head"><span class="date">${label}</span><span class="meta">共 ${renderedList.length} 款</span></div><div class="grid" id="grid-sort">${next.map(cardHTML).join("")}</div></section>`;
+    } else {
+      grid.insertAdjacentHTML('beforeend', next.map(cardHTML).join(""));
+    }
+  }
+  if (html) board.insertAdjacentHTML('beforeend', html);
+
+  if (renderedCount < renderedList.length) {
+    loaderEl.classList.remove('hidden');
+  } else {
+    loaderEl.classList.add('hidden');
+  }
+}
+
+function formatUpdatedAt(value){
+  if (!value) return "";
+  return value.replace("T", " ").replace(/(Z|[+-]\d{2}:\d{2})$/, "").slice(0, 16);
+}
+
+function renderUpdatedAt(meta){
+  if (!updatedAtEl) return;
+  const lastRun = meta && meta.last_run_at;
+  if (lastRun) {
+    updatedAtEl.textContent = `更新时间：${formatUpdatedAt(lastRun)}`;
+    return;
+  }
+  const latest = PRODUCTS.map(p => p.date).filter(Boolean).sort().pop();
+  updatedAtEl.textContent = latest ? `更新时间：${latest}` : "更新时间：暂无数据";
+}
+
+function loadRunMetadata(){
+  fetch('./data/meta.json', { cache: 'no-cache' })
+    .then(r => (r.ok ? r.json() : null))
+    .then(meta => {
+      if (meta) renderUpdatedAt(meta);
+    })
+    .catch(() => {});
+}
+
+/* 筛选 chips */
+document.querySelectorAll('.chip').forEach(ch => ch.addEventListener('click', () => {
+  const f = ch.dataset.f;
+  document.querySelectorAll(`.chip[data-f="${f}"]`).forEach(x => x.classList.remove('on'));
+  ch.classList.add('on');
+  state[f] = ch.dataset.v;
+  render();
+}));
+/* 搜索 */
+document.getElementById('search').addEventListener('input', e => { state.q = e.target.value; render(); });
+/* 排序 */
+document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; render(); });
+
+/* 滚动加载更多：loader 进入视口时加载下一批 */
+const io = new IntersectionObserver(entries => {
+  if (entries.some(e => e.isIntersecting)) renderMore();
+}, { rootMargin: '200px' });
+io.observe(loaderEl);
+
+/* 暗色模式（本地记忆） */
+const themeBtn = document.getElementById('theme');
+const themeLabel = document.getElementById('theme-label');
+function setTheme(dark){
+  document.body.classList.toggle('dark', dark);
+  themeBtn.firstChild.textContent = dark ? "☀️ " : "🌙 ";
+  themeLabel.textContent = dark ? "亮色" : "暗色";
+  try { localStorage.setItem('radar-theme', dark ? "dark" : "light"); } catch(e){}
+}
+themeBtn.addEventListener('click', () => setTheme(!document.body.classList.contains('dark')));
+try {
+  const saved = localStorage.getItem('radar-theme');
+  const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  setTheme(saved ? saved === "dark" : prefersDark);
+} catch(e){ setTheme(false); }
+
+/* 异步加载 products.json（爬虫只改这个文件，前端零改动即得新数据） */
+fetch('./data/products.json', { cache: 'no-cache' })
+  .then(r => {
+    if (!r.ok) throw new Error('load products.json failed: HTTP ' + r.status);
+    return r.json();
+  })
+  .then(data => {
+    PRODUCTS = Array.isArray(data) ? data : (data.products || []);
+    renderUpdatedAt();
+    loadRunMetadata();
+    render();
+  })
+  .catch(err => {
+    emptyEl.style.display = 'block';
+    const big = emptyEl.querySelector('.big');
+    if (big) big.textContent = '数据加载失败';
+    console.error('[radar] products.json load failed:', err);
+  });
+</script>
+</body>
+</html>

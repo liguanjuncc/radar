@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>产品简报</title>
+<style>
+  :root {
+    --ink: #182027; --ink-rgb: 24, 32, 39;
+    --muted: #68737d; --muted-rgb: 104, 115, 125;
+    --paper: #fbfaf7; --paper-rgb: 251, 250, 247;
+    --panel: #ffffff; --panel-rgb: 255, 255, 255;
+    --line: #dad6cb; --line-rgb: 218, 214, 203;
+    --charcoal: #2a2e31; --charcoal-rgb: 42, 46, 49;
+    --amber: #b7742d; --amber-rgb: 183, 116, 45;
+    --sage: #6f806e; --sage-rgb: 111, 128, 110;
+    --steel: #597187; --steel-rgb: 89, 113, 135;
+    --red: #a25045; --red-rgb: 162, 80, 69;
+    --shadow: 0 18px 48px rgba(var(--ink-rgb), 0.11);
+    --font: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", Arial, sans-serif;
+    --accent-x: 111,128,110;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      linear-gradient(90deg, rgba(var(--line-rgb), 0.32) 1px, transparent 1px),
+      linear-gradient(180deg, rgba(var(--line-rgb), 0.28) 1px, transparent 1px),
+      var(--paper);
+    background-size: 32px 32px;
+    color: var(--ink); font-family: var(--font); line-height: 1.72; letter-spacing: 0.02em;
+  }
+  a { color: inherit; text-decoration-color: rgba(var(--amber-rgb), 0.5); text-underline-offset: 4px; }
+  .backbar { width: min(1180px, calc(100vw - 32px)); margin: 18px auto 0; }
+  .back {
+    display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px;
+    border: 1px solid var(--line); border-radius: 999px; background: var(--panel);
+    color: var(--muted); font-size: 13px; font-weight: 650; text-decoration: none;
+  }
+  .back:hover { color: var(--ink); border-color: rgba(var(--amber-rgb), 0.5); }
+  .sheet {
+    width: min(1180px, calc(100vw - 32px)); margin: 14px auto 28px;
+    background: var(--panel); border: 1px solid var(--line); box-shadow: var(--shadow);
+  }
+  .topbar {
+    display: flex; justify-content: space-between; gap: 24px; padding: 20px 28px;
+    border-bottom: 1px solid var(--line); color: var(--muted); font-size: 13px;
+  }
+  .tag {
+    display: inline-flex; align-items: center; min-height: 28px; padding: 3px 10px;
+    border: 1px solid rgba(var(--ink-rgb), 0.16); border-radius: 999px; color: var(--ink);
+    font-weight: 650; background: rgba(var(--paper-rgb), 0.75);
+  }
+  .hero {
+    display: grid; grid-template-columns: 1.22fr 0.78fr; gap: 30px;
+    padding: 42px 46px 34px; border-bottom: 1px solid var(--line);
+  }
+  .eyebrow {
+    margin: 0 0 10px; color: var(--amber); font-size: 13px; font-weight: 760;
+    letter-spacing: 0.12em; text-transform: uppercase;
+  }
+  h1 { margin: 0; max-width: 720px; font-size: clamp(34px, 5vw, 68px); line-height: 1.03; letter-spacing: 0; }
+  .subtitle { max-width: 720px; margin: 20px 0 0; color: var(--muted); font-size: 18px; }
+  .verdict {
+    margin-top: 30px; padding: 20px 22px; border-left: 5px solid var(--amber);
+    background: rgba(var(--amber-rgb), 0.08); font-size: 17px;
+  }
+  .verdict strong { color: var(--ink); }
+  .camera-card {
+    position: relative; min-height: 360px; padding: 24px; overflow: hidden;
+    border: 1px solid var(--line); border-radius: 8px;
+    background:
+      radial-gradient(circle at 74% 18%, rgba(var(--accent-x), 0.16), transparent 36%),
+      linear-gradient(155deg, rgba(var(--paper-rgb), 0.98), rgba(var(--panel-rgb), 0.96));
+  }
+  .photo-frame {
+    position: relative; height: 205px; margin: 6px 0 18px; border-radius: 12px;
+    border: 1px dashed rgba(var(--ink-rgb), 0.28); overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(180deg, #f3efe6, #e9e3d7);
+  }
+  .photo-frame img { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; }
+  .photo-frame .placeholder { position: absolute; inset: 0; z-index: 1; display: flex; align-items: center; justify-content: center; color: rgb(var(--accent-x)); }
+  .photo-frame .placeholder svg { width: 64%; height: 64%; }
+  .source-link {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    margin-top: 16px; padding: 11px 16px; border: 1px solid var(--charcoal);
+    border-radius: 8px; background: var(--charcoal); color: var(--panel);
+    font-size: 14px; font-weight: 720; text-decoration: none; transition: .15s;
+  }
+  .source-link:hover { background: var(--amber); border-color: var(--amber); }
+  .spec-list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+  .spec-list li {
+    display: flex; justify-content: space-between; gap: 14px; padding-bottom: 8px;
+    border-bottom: 1px solid rgba(var(--line-rgb), 0.8);
+  }
+  .spec-list span:first-child { color: var(--muted); }
+  .spec-list span:last-child { font-weight: 730; text-align: right; }
+  .content { padding: 32px 46px 42px; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 28px; }
+  .kpi { min-height: 116px; padding: 18px; border: 1px solid var(--line); border-radius: 8px; background: rgba(var(--paper-rgb), 0.72); }
+  .kpi .label { margin-bottom: 8px; color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+  .kpi .value { color: var(--ink); font-size: 28px; font-weight: 800; line-height: 1.1; letter-spacing: 0; }
+  .kpi .note { margin-top: 8px; color: var(--muted); font-size: 13px; }
+  .section-title { display: flex; align-items: center; gap: 12px; margin: 32px 0 16px; }
+  .section-title::before { content: ""; width: 32px; height: 2px; background: var(--ink); }
+  h2 { margin: 0; font-size: 20px; line-height: 1.25; letter-spacing: 0; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card { padding: 20px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+  .card h3 { margin: 0 0 10px; font-size: 16px; line-height: 1.35; letter-spacing: 0; }
+  .card p { margin: 0; color: var(--muted); font-size: 14px; }
+  .matrix { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .matrix .card { min-height: 168px; border-top-width: 4px; }
+  .opportunity { border-top-color: var(--sage); }
+  .risk { border-top-color: var(--red); }
+  .bullets { margin: 10px 0 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
+  .bullets li { margin: 5px 0; }
+  .positioning { display: grid; grid-template-columns: 1fr 1.15fr 1fr; align-items: stretch; gap: 10px; }
+  .position-box { padding: 18px; border: 1px solid var(--line); border-radius: 8px; background: rgba(var(--paper-rgb), 0.75); }
+  .position-box.center { color: var(--panel); background: var(--charcoal); border-color: var(--charcoal); }
+  .position-box .small { color: var(--muted); font-size: 12px; font-weight: 750; letter-spacing: 0.1em; text-transform: uppercase; }
+  .position-box.center .small { color: rgba(var(--panel-rgb), 0.72); }
+  .position-box .big { margin-top: 8px; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: 0; }
+  .footer { display: flex; justify-content: space-between; gap: 20px; padding: 18px 46px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+
+  .error-box {
+    max-width: 560px; margin: 80px auto; padding: 32px; text-align: center;
+    border: 1px dashed var(--line); border-radius: 12px; color: var(--muted);
+    background: var(--panel);
+  }
+  .error-box .big { display: block; font-size: 20px; font-weight: 800; color: var(--ink); margin-bottom: 8px; }
+
+  @media (max-width: 860px) {
+    .sheet, .backbar { width: min(100vw - 18px, 720px); }
+    .topbar, .hero, .content, .footer { padding-left: 18px; padding-right: 18px; }
+    .hero, .matrix, .positioning { grid-template-columns: 1fr; }
+    .kpis, .grid-3 { grid-template-columns: 1fr 1fr; }
+    .camera-card { min-height: auto; }
+  }
+  @media (max-width: 560px) {
+    .topbar, .footer { flex-direction: column; gap: 8px; }
+    .kpis, .grid-3 { grid-template-columns: 1fr; }
+    .hero { padding-top: 28px; }
+    .subtitle, .verdict { font-size: 16px; }
+  }
+  @media print {
+    body { background: var(--panel); }
+    .backbar { display: none; }
+    .sheet { width: 100%; margin: 0; border: 0; box-shadow: none; }
+    a { text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="backbar"><a class="back" href="../index.html">← 返回雷达</a></div>
+
+  <div id="error" class="error-box" style="display:none">
+    <span class="big" id="error-big">简报加载失败</span>
+    <span id="error-msg">请检查 URL 是否包含 ?slug= 参数，或返回首页重试。</span>
+  </div>
+
+  <main id="sheet" class="sheet" style="display:none">
+    <div class="topbar">
+      <div class="tag">PRODUCT BRIEF</div>
+      <div id="topbar">—</div>
+    </div>
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow" id="eyebrow">—</p>
+        <h1 id="h1">—</h1>
+        <p class="subtitle" id="subtitle">—</p>
+        <div class="verdict">
+          <strong>一句话判断：</strong><span id="verdict">—</span>
+        </div>
+      </div>
+
+      <aside class="camera-card" aria-label="产品规格卡">
+        <div class="photo-frame">
+          <div class="placeholder" id="art"></div>
+          <img id="photo" alt="">
+        </div>
+        <ul class="spec-list" id="specs"></ul>
+        <a class="source-link" id="source-link" target="_blank" rel="noopener noreferrer" href="#">前往 产品页 ↗</a>
+      </aside>
+    </section>
+
+    <section class="content">
+      <div class="kpis" id="kpis"></div>
+
+      <div class="section-title"><h2>产品定位</h2></div>
+      <div class="positioning" id="positioning"></div>
+
+      <div class="section-title"><h2>为什么值得关注</h2></div>
+      <div class="grid-3" id="why"></div>
+
+      <div class="section-title"><h2>机会与风险</h2></div>
+      <div class="matrix">
+        <article class="card opportunity">
+          <h3>机会</h3>
+          <ul class="bullets" id="opp"></ul>
+        </article>
+        <article class="card risk">
+          <h3>风险</h3>
+          <ul class="bullets" id="risk"></ul>
+        </article>
+      </div>
+
+      <div class="section-title"><h2>结论</h2></div>
+      <div class="card">
+        <p id="conclusion">—</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>Sources: <span id="sources">—</span></div>
+      <div>内部选品参考 · 供快速产品评审</div>
+    </footer>
+  </main>
+
+<script>
+/* ===== 品类占位 svg 缓存 ===== */
+const CAT_MAP = {
+  photo:1, print:1, craft:1, audio:1, wearable:1,
+  smarthome:1, mobility:1, health:1, gaming:1, other:1,
+};
+const _svgCache = {};
+function _ensureSvg(cat){
+  const key = (cat && CAT_MAP[cat]) ? cat : 'other';
+  let entry = _svgCache[key];
+  if (!entry) {
+    entry = { svgText: null, pending: [] };
+    _svgCache[key] = entry;
+    fetch('../svgs/' + key + '.svg')
+      .then(r => r.ok ? r.text() : null)
+      .then(txt => {
+        entry.svgText = txt || '';
+        entry.pending.forEach(el => { el.innerHTML = entry.svgText; });
+        entry.pending = [];
+      })
+      .catch(() => {
+        entry.svgText = '';
+        entry.pending = [];
+      });
+  }
+  return entry;
+}
+
+function showError(big, msg){
+  document.getElementById('sheet').style.display = 'none';
+  const box = document.getElementById('error');
+  box.style.display = 'block';
+  document.getElementById('error-big').textContent = big || '简报加载失败';
+  document.getElementById('error-msg').textContent = msg || '请检查 URL 或返回首页重试。';
+}
+
+function esc(s){
+  const d = document.createElement('div');
+  d.textContent = s == null ? '' : String(s);
+  return d.innerHTML;
+}
+
+function getSlug(){
+  const u = new URL(window.location.href);
+  return u.searchParams.get('slug');
+}
+
+function render(p){
+  const b = p.brief || {};
+  const cat = p.cat || 'photo';
+  const accent = p.accent || (cat === 'photo' ? '89,113,135' : '183,116,45');
+  // 通过 accent 字段动态注入强调色（与首页 thumb --accent 同步）
+  document.documentElement.style.setProperty('--accent-x', accent);
+
+  const imgBase = p.img || p.slug;
+
+  // 品类占位 svg 始终在 #art 层（img 之下），图片加载失败时移除 img 露出占位
+  const artEl = document.getElementById('art');
+  const entry = _ensureSvg(cat);
+  if (entry.svgText !== null) artEl.innerHTML = entry.svgText;
+  else entry.pending.push(artEl);
+
+  document.title = (p.name || '产品') + ' 产品简报';
+  document.getElementById('topbar').textContent = b.topbar || '';
+  document.getElementById('eyebrow').textContent = b.eyebrow || '';
+  document.getElementById('h1').textContent = b.h1 || p.name || '';
+  document.getElementById('subtitle').textContent = b.subtitle || '';
+  document.getElementById('verdict').textContent = b.verdict || '';
+
+  const photo = document.getElementById('photo');
+  photo.alt = p.name || '';
+  photo.onerror = function(){ this.remove(); };
+  if (imgBase) photo.src = '../images/' + imgBase + '.jpg';
+  else photo.remove();
+
+  const specsEl = document.getElementById('specs');
+  specsEl.innerHTML = (b.specs || []).map(s =>
+    '<li><span>' + esc(s[0]) + '</span><span>' + esc(s[1]) + '</span></li>').join('');
+
+  const kpisEl = document.getElementById('kpis');
+  kpisEl.innerHTML = (b.kpis || []).map(k =>
+    '<div class="kpi"><div class="label">' + esc(k[0]) + '</div>' +
+    '<div class="value">' + esc(k[1]) + '</div>' +
+    '<div class="note">' + esc(k[2]) + '</div></div>').join('');
+
+  const pos = b.positioning || [];
+  const labels = ['Not this', 'Actual job', 'Competitors'];
+  const isCenter = [false, true, false];
+  document.getElementById('positioning').innerHTML =
+    pos.map((t, i) =>
+      '<div class="position-box' + (isCenter[i] ? ' center' : '') + '">' +
+      '<div class="small">' + labels[i] + '</div>' +
+      '<div class="big">' + esc(t) + '</div></div>').join('');
+
+  document.getElementById('why').innerHTML = (b.why || []).map(w =>
+    '<article class="card"><h3>' + esc(w[0]) + '</h3><p>' + esc(w[1]) + '</p></article>').join('');
+
+  document.getElementById('opp').innerHTML =
+    (b.opportunities || []).map(x => '<li>' + esc(x) + '</li>').join('');
+  document.getElementById('risk').innerHTML =
+    (b.risks || []).map(x => '<li>' + esc(x) + '</li>').join('');
+
+  document.getElementById('conclusion').textContent = b.conclusion || '';
+  document.getElementById('sources').textContent = b.sources || '';
+
+  const src = p.src || '#';
+  const srcLabel = p.src_label || '原始';
+  const sl = document.getElementById('source-link');
+  sl.href = src;
+  sl.textContent = '前往 ' + srcLabel + ' 产品页 ↗';
+
+  document.getElementById('sheet').style.display = '';
+}
+
+(function init(){
+  const slug = getSlug();
+  if (!slug){
+    showError('缺少产品标识', 'URL 需带 ?slug=<slug> 参数，例如 brief.html?slug=caira');
+    return;
+  }
+  fetch('./' + encodeURIComponent(slug) + '.json', { cache: 'no-cache' })
+    .then(r => {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .then(p => render(p))
+    .catch(err => {
+      console.error('[brief] load failed for slug=' + slug, err);
+      showError('简报加载失败', '找不到 briefs/' + slug + '.json，请返回首页重试。');
+    });
+})();
+</script>
+</body>
+</html>

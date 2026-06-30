@@ -1,0 +1,93 @@
+{
+  "name": "CCBOT Indoor: Patented Modular Robot Platform",
+  "cat": "other",
+  "status": "live",
+  "raised": "$72",
+  "heat": 0,
+  "tag": "A patent-backed Python and ROS-ready robot with phone contro",
+  "slug": "ccbot-indoor-patented-modular-robot-platform",
+  "img": "ccbot-indoor-patented-modular-robot-platform",
+  "platform": "Kickstarter",
+  "region": "Minneapolis, MN",
+  "maker": "Kickstarter · Minneapolis, MN",
+  "src": "https://www.kickstarter.com/projects/ccbot/ccbot-indoor-patented-modular-robot-platform",
+  "src_label": "Kickstarter",
+  "accent": "104,115,125",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "一款主打差异化的其他，成败取决于量产交付与市场接受度。",
+  "brief": {
+    "topbar": "CCBOT Indoor · 模块化机器人开发平台 · 2026/Kickstarter",
+    "eyebrow": "开源机器人平台",
+    "h1": "用 Python 和 ROS 搭积木，一个专利加持的模块化机器人底盘",
+    "subtitle": "一款通过手机控制、搭载实时摄像头与 ToF 传感器的可编程机器人平台。硬件模块化、软件开源，瞄准教育、原型开发与机器人爱好者市场。",
+    "verdict": "早期众筹尚无支持者，成败取决于能否在交付前建立起活跃的开发者社区，并证明模块化设计的实际扩展性。",
+    "specs": [
+      [
+        "平台",
+        "Kickstarter"
+      ],
+      [
+        "品类",
+        "Robots"
+      ],
+      [
+        "地区",
+        "Minneapolis, MN"
+      ]
+    ],
+    "kpis": [
+      [
+        "已筹金额",
+        "$72",
+        "在 Kickstarter 上筹得"
+      ],
+      [
+        "达成率",
+        "0%",
+        "目标 $7,500"
+      ],
+      [
+        "支持者",
+        "1",
+        "名支持者"
+      ],
+      [
+        "状态",
+        "众筹中",
+        ""
+      ]
+    ],
+    "positioning": [
+      "它不是什么：不是一台开箱即用的消费级机器人玩具，而是一个需要编程和拼装的开发平台。",
+      "真正解决的是：为教育者、创客和机器人开发者提供一个模块化、可快速搭建原型的室内移动基座，降低软硬件集成门槛。",
+      "主要竞品：树莓派机器人套件、TurtleBot 系列以及其他开源机器人底盘。"
+    ],
+    "why": [
+      [
+        "专利背书",
+        "硬件设计拥有专利，在同类开源平台中构建了一定的技术壁垒。"
+      ],
+      [
+        "生态友好",
+        "原生支持 Python 和 ROS，直接对接全球最大的机器人开发生态，学习成本低。"
+      ],
+      [
+        "模块化思路",
+        "可替换的硬件模块让平台能适应不同任务，避免重复造轮子。"
+      ]
+    ],
+    "opportunities": [
+      "STEM 教育与机器人教学市场持续增长，对低成本可编程平台需求旺盛。",
+      "模块化接口可吸引第三方开发者设计专用配件，形成生态飞轮。",
+      "开源社区若成功培育，可产生大量应用案例，降低后续产品的获客成本。"
+    ],
+    "risks": [
+      "众筹首日支持者极少，暴露出市场认知度极低，可能无法达成目标金额。",
+      "硬件模块的标准化与供应链管理对初创团队挑战巨大，量产风险高。",
+      "软件支持和文档质量未知，若社区不活跃，产品将沦为一次性硬件。"
+    ],
+    "conclusion": "该项目的成败核心在于能否在众筹期间以及后续交付中，迅速建立起一个能贡献代码和应用的开发者社区。对我方团队而言，其模块化设计思路值得借鉴，尤其是将摄像头与开源软件栈快速结合的方式，可以启发我们思考如何让影像模组更易被集成到第三方机器人项目中。",
+    "sources": "https://www.kickstarter.com/projects/ccbot/ccbot-indoor-patented-modular-robot-platform"
+  }
+}
