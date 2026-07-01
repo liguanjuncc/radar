@@ -1431,29 +1431,29 @@
     }
   },
   {
-    "name": "ORIGINAL SIN: Prelude to Biohazard",
+    "name": "StarDome Transparent Suite Pod",
     "cat": "other",
     "status": "live",
-    "raised": "$100,000",
-    "heat": 100,
-    "tag": "Original Sin: Prelude to Biohazard is a Fan cinematic preque",
-    "slug": "original-sin-prelude-to-biohazard",
-    "img": "original-sin-prelude-to-biohazard",
+    "raised": "$50,000",
+    "heat": 50,
+    "tag": "A panoramic transparent 户外 suite 面向 后院s, glampin",
+    "slug": "stardome-transparent-suite-pod",
+    "img": "stardome-transparent-suite-pod",
     "platform": "Indiegogo",
     "region": "海外",
-    "maker": "Indiegogo · ROE Network",
-    "src": "https://www.indiegogo.com/zh/projects/roe-network/original-sin-prelude-to-biohazard",
+    "maker": "Indiegogo · StarDome",
+    "src": "https://www.indiegogo.com/zh/projects/stardome/stardome-transparent-suite-pod",
     "src_label": "Indiegogo",
     "accent": "104,115,125",
-    "date": "2026-06-30",
-    "ai_native": true,
-    "card_verdict": "Indiegogo 众筹中的科技产品，达成率 99%。",
+    "date": "2026-07-01",
+    "ai_native": false,
+    "card_verdict": "Indiegogo 众筹中的科技产品，达成率 25%。",
     "brief": {
-      "topbar": "ORIGINAL SIN: Prelude to Biohazard by RO · 科技 · Indiegogo",
-      "eyebrow": "Original Sin: Prelude to Biohazard is a ",
-      "h1": "ORIGINAL SIN: Prelude to Biohazard by ROE Network - Indiegogo",
-      "subtitle": "Original Sin: Prelude to Biohazard is a Fan cinematic prequel to the 1996 classic that defined survival horror, an opportunity to return to the origins of the Arklay Mountain incident and tell the sto",
-      "verdict": "Indiegogo 众筹达成率 99%，已筹 $100,000，373 名支持者。",
+      "topbar": "StarDome Transparent Suite Pod by StarDo · 科技 · Indiegogo",
+      "eyebrow": "A panoramic transparent outdoor suite fo",
+      "h1": "StarDome Transparent Suite Pod by StarDome - Indiegogo",
+      "subtitle": "A panoramic transparent outdoor suite for backyards, glamping sites, and resort spaces — built to keep you connected to the view, the sky, and the outdoors.",
+      "verdict": "Indiegogo 众筹达成率 25%，已筹 $50,000，2 名支持者。",
       "specs": [
         [
           "平台",
@@ -1465,23 +1465,23 @@
         ],
         [
           "创作者",
-          "ROE Network"
+          "StarDome"
         ]
       ],
       "kpis": [
         [
           "已筹金额",
-          "$100,000",
+          "$50,000",
           "在 Indiegogo 上筹得"
         ],
         [
           "达成率",
-          "99%",
+          "25%",
           "众筹目标"
         ],
         [
           "支持者",
-          "373",
+          "2",
           "名支持者"
         ],
         [
@@ -1492,17 +1492,17 @@
       ],
       "positioning": [
         "它不是什么：不是一款成熟的消费级产品，而是 Indiegogo 上的众筹项目。",
-        "真正解决的活：Original Sin: Prelude to Biohazard is a Fan cinematic prequel to the 1996 classic that defined survival horror, an oppor。",
+        "真正解决的活：A panoramic transparent outdoor suite for backyards, glamping sites, and resort spaces — built to keep you connected to 。",
         "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
       ],
       "why": [
         [
           "差异化定位",
-          "Original Sin: Prelude to Biohazard is a Fan cinematic prequel to the 1996 classi"
+          "A panoramic transparent outdoor suite for backyards, glamping sites, and resort "
         ],
         [
           "市场验证",
-          "众筹达成率 99%"
+          "众筹达成率 25%"
         ],
         [
           "平台背书",
@@ -1511,7 +1511,7 @@
       ],
       "opportunities": [
         "众筹进行中",
-        "373 名支持者",
+        "2 名支持者",
         "若能按时交付，可建立早期用户口碑"
       ],
       "risks": [
@@ -1519,34 +1519,34 @@
         "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
         "硬件产品的供应链和品控挑战巨大"
       ],
-      "conclusion": "ORIGINAL SIN: Prelude to Bioha 在 Indiegogo 上以 99% 达成率获得了 373 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
-      "sources": "https://www.indiegogo.com/zh/projects/roe-network/original-sin-prelude-to-biohazard"
+      "conclusion": "StarDome Transparent Suite Pod 在 Indiegogo 上以 25% 达成率获得了 2 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+      "sources": "https://www.indiegogo.com/zh/projects/stardome/stardome-transparent-suite-pod"
     }
   },
   {
-    "name": "Vitesy Fruit Bowl: Reinventing Fruit Freshness",
+    "name": "MIRA Dial - The Focus Tool You Can't Cheat",
     "cat": "other",
     "status": "live",
-    "raised": "$0",
+    "raised": "$40",
     "heat": 0,
-    "tag": "An innovative fruit bowl, specifically designed to keep frui",
-    "slug": "vitesy-fruit-bowl",
-    "img": "vitesy-fruit-bowl",
+    "tag": "A physical dial that locks every screen you own into focus a",
+    "slug": "miradial",
+    "img": "miradial",
     "platform": "Indiegogo",
     "region": "海外",
-    "maker": "Indiegogo · Vitesy",
-    "src": "https://www.indiegogo.com/zh/projects/vitesy/vitesy-fruit-bowl",
+    "maker": "Indiegogo · MIRA Labs",
+    "src": "https://www.indiegogo.com/zh/projects/miradial/miradial",
     "src_label": "Indiegogo",
     "accent": "104,115,125",
-    "date": "2026-06-30",
+    "date": "2026-07-01",
     "ai_native": false,
-    "card_verdict": "Indiegogo 众筹中的科技产品，达成率 419%。",
+    "card_verdict": "Indiegogo 众筹中的科技产品，达成率 37%。",
     "brief": {
-      "topbar": "Vitesy Fruit Bowl: Reinventing Fruit Fre · 科技 · Indiegogo",
-      "eyebrow": "An innovative fruit bowl, specifically d",
-      "h1": "Vitesy Fruit Bowl: Reinventing Fruit Freshness by Vitesy - Indiegogo",
-      "subtitle": "An innovative fruit bowl, specifically designed to keep fruit fresh longer and reduce food waste.",
-      "verdict": "Indiegogo 众筹达成率 419%，已筹 $0，1031 名支持者。",
+      "topbar": "MIRA Dial - The Focus Tool You Can't Che · 科技 · Indiegogo",
+      "eyebrow": "A physical dial that locks every screen ",
+      "h1": "MIRA Dial - The Focus Tool You Can't Cheat by MIRA Labs - Indiegogo",
+      "subtitle": "A physical dial that locks every screen you own into focus and won't let you quit early.",
+      "verdict": "Indiegogo 众筹达成率 37%，已筹 $40，30 名支持者。",
       "specs": [
         [
           "平台",
@@ -1558,23 +1558,23 @@
         ],
         [
           "创作者",
-          "Vitesy"
+          "MIRA Labs"
         ]
       ],
       "kpis": [
         [
           "已筹金额",
-          "$0",
+          "$40",
           "在 Indiegogo 上筹得"
         ],
         [
           "达成率",
-          "419%",
+          "37%",
           "众筹目标"
         ],
         [
           "支持者",
-          "1031",
+          "30",
           "名支持者"
         ],
         [
@@ -1585,17 +1585,17 @@
       ],
       "positioning": [
         "它不是什么：不是一款成熟的消费级产品，而是 Indiegogo 上的众筹项目。",
-        "真正解决的活：An innovative fruit bowl, specifically designed to keep fruit fresh longer and reduce food waste.。",
+        "真正解决的活：A physical dial that locks every screen you own into focus and won't let you quit early.。",
         "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
       ],
       "why": [
         [
           "差异化定位",
-          "An innovative fruit bowl, specifically designed to keep fruit fresh longer and r"
+          "A physical dial that locks every screen you own into focus and won't let you qui"
         ],
         [
           "市场验证",
-          "众筹达成率 419%"
+          "众筹达成率 37%"
         ],
         [
           "平台背书",
@@ -1603,8 +1603,8 @@
         ]
       ],
       "opportunities": [
-        "众筹达成率 419%，市场需求得到初步验证",
-        "1031 名支持者",
+        "众筹进行中",
+        "30 名支持者",
         "若能按时交付，可建立早期用户口碑"
       ],
       "risks": [
@@ -1612,8 +1612,380 @@
         "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
         "硬件产品的供应链和品控挑战巨大"
       ],
-      "conclusion": "Vitesy Fruit Bowl: Reinventing 在 Indiegogo 上以 419% 达成率获得了 1031 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
-      "sources": "https://www.indiegogo.com/zh/projects/vitesy/vitesy-fruit-bowl"
+      "conclusion": "MIRA Dial - The Focus Tool You 在 Indiegogo 上以 37% 达成率获得了 30 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+      "sources": "https://www.indiegogo.com/zh/projects/miradial/miradial"
+    }
+  },
+  {
+    "name": "终身免费AI作业17ー集成对话工作推进AI键盘",
+    "cat": "other",
+    "status": "live",
+    "raised": "¥6,907,560",
+    "heat": 69,
+    "tag": "ChatGPT・Gemini起動ー作成翻译要約資料画像生成毎日作业ーー短縮次世代AI键盘日本初上陸※日本正規ー初販売ー継",
+    "slug": "ai_keyboard",
+    "img": "ai_keyboard",
+    "platform": "Makuake",
+    "region": "日本",
+    "maker": "Makuake · 日本",
+    "src": "https://www.makuake.com/project/ai_keyboard/",
+    "src_label": "Makuake",
+    "accent": "89,113,135",
+    "date": "2026-07-01",
+    "ai_native": true,
+    "card_verdict": "Makuake 众筹中的日本科技产品，达成率 69075%。",
+    "brief": {
+      "topbar": "终身免费AI作业17ー集成对话工作推进AI键盘 · 科技 · Makuake",
+      "eyebrow": "ChatGPT・Gemini起動ー作成翻译要約資料画像生成毎日作业ーー短縮次世代",
+      "h1": "终身免费AI作业17ー集成对话工作推进AI键盘",
+      "subtitle": "ChatGPT・Gemini起動ー作成翻译要約資料画像生成毎日作业ーー短縮次世代AI键盘日本初上陸※日本正規ー初販売ー継続中终身免费MiMouse日々繰返作业ー実行押对话面倒PC作业ー短縮MiMouse",
+      "verdict": "Makuake 众筹达成率 69075%，已筹 ¥6,907,560，411 名支持者。",
+      "specs": [
+        [
+          "平台",
+          "Makuake"
+        ],
+        [
+          "地区",
+          "日本"
+        ],
+        [
+          "货币",
+          "日元"
+        ]
+      ],
+      "kpis": [
+        [
+          "已筹金额",
+          "¥6,907,560",
+          "在 Makuake 上筹得"
+        ],
+        [
+          "达成率",
+          "69075%",
+          "众筹目标"
+        ],
+        [
+          "支持者",
+          "411",
+          "名支持者"
+        ],
+        [
+          "状态",
+          "众筹中",
+          ""
+        ]
+      ],
+      "positioning": [
+        "它不是什么：不是一款成熟的消费级产品，而是 Makuake 上的众筹项目。",
+        "真正解决的活：ChatGPT・Gemini起動ー作成翻译要約資料画像生成毎日作业ーー短縮次世代AI键盘日本初上陸※日本正規ー初販売ー継続中终身免费MiMouse日々繰返作业ー実行押对话面倒PC作业ー短縮MiMouse。",
+        "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+      ],
+      "why": [
+        [
+          "差异化定位",
+          "ChatGPT・Gemini起動ー作成翻译要約資料画像生成毎日作业ーー短縮次世代AI键盘日本初上陸※日本正規ー初販売ー継続中终身免费MiMouse日々繰返作业ー"
+        ],
+        [
+          "市场验证",
+          "众筹达成率 69075%"
+        ],
+        [
+          "日本品质",
+          "Makuake 平台上的日本创新项目"
+        ]
+      ],
+      "opportunities": [
+        "众筹达成率 69075%，市场需求得到初步验证",
+        "411 名支持者",
+        "日本制造品质背书"
+      ],
+      "risks": [
+        "众筹产品交付风险高，量产质量与时间表不确定",
+        "跨境购买的物流和售后保障问题",
+        "日元汇率波动可能影响最终价格"
+      ],
+      "conclusion": "终身免费AI作业17ー集成对话工作推进AI键盘 在 Makuake 上以 69075% 达成率获得了 411 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+      "sources": "https://www.makuake.com/project/ai_keyboard/"
+    }
+  },
+  {
+    "name": "健康管理设备操作指尖实现全能一体AIー",
+    "cat": "other",
+    "status": "live",
+    "raised": "¥61,018,500",
+    "heat": 100,
+    "tag": "※本製品・用途医薬品・医薬部外品・化粧品・医療機器・体外診断用医薬品該当睡眠ー取改善分数字見今日何——気管理続活AIVE",
+    "slug": "aivela_ring_pro",
+    "img": "aivela_ring_pro",
+    "platform": "Makuake",
+    "region": "日本",
+    "maker": "Makuake · 日本",
+    "src": "https://www.makuake.com/project/aivela_ring_pro/",
+    "src_label": "Makuake",
+    "accent": "89,113,135",
+    "date": "2026-07-01",
+    "ai_native": true,
+    "card_verdict": "Makuake 众筹中的日本科技产品，达成率 12203%。",
+    "brief": {
+      "topbar": "健康管理设备操作指尖实现全能一体AIー · 科技 · Makuake",
+      "eyebrow": "※本製品・用途医薬品・医薬部外品・化粧品・医療機器・体外診断用医薬品該当睡眠ー取",
+      "h1": "健康管理设备操作指尖实现全能一体AIー",
+      "subtitle": "※本製品・用途医薬品・医薬部外品・化粧品・医療機器・体外診断用医薬品該当睡眠ー取改善分数字見今日何——気管理続活AIVELA Ring Pro &",
+      "verdict": "Makuake 众筹达成率 12203%，已筹 ¥61,018,500，2653 名支持者。",
+      "specs": [
+        [
+          "平台",
+          "Makuake"
+        ],
+        [
+          "地区",
+          "日本"
+        ],
+        [
+          "货币",
+          "日元"
+        ]
+      ],
+      "kpis": [
+        [
+          "已筹金额",
+          "¥61,018,500",
+          "在 Makuake 上筹得"
+        ],
+        [
+          "达成率",
+          "12203%",
+          "众筹目标"
+        ],
+        [
+          "支持者",
+          "2653",
+          "名支持者"
+        ],
+        [
+          "状态",
+          "众筹中",
+          ""
+        ]
+      ],
+      "positioning": [
+        "它不是什么：不是一款成熟的消费级产品，而是 Makuake 上的众筹项目。",
+        "真正解决的活：※本製品・用途医薬品・医薬部外品・化粧品・医療機器・体外診断用医薬品該当睡眠ー取改善分数字見今日何——気管理続活AIVELA Ring Pro &。",
+        "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+      ],
+      "why": [
+        [
+          "差异化定位",
+          "※本製品・用途医薬品・医薬部外品・化粧品・医療機器・体外診断用医薬品該当睡眠ー取改善分数字見今日何——気管理続活AIVELA Ring Pro &"
+        ],
+        [
+          "市场验证",
+          "众筹达成率 12203%"
+        ],
+        [
+          "日本品质",
+          "Makuake 平台上的日本创新项目"
+        ]
+      ],
+      "opportunities": [
+        "众筹达成率 12203%，市场需求得到初步验证",
+        "2653 名支持者",
+        "日本制造品质背书"
+      ],
+      "risks": [
+        "众筹产品交付风险高，量产质量与时间表不确定",
+        "跨境购买的物流和售后保障问题",
+        "日元汇率波动可能影响最终价格"
+      ],
+      "conclusion": "健康管理设备操作指尖实现全能一体AIー 在 Makuake 上以 12203% 达成率获得了 2653 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+      "sources": "https://www.makuake.com/project/aivela_ring_pro/"
+    }
+  },
+  {
+    "name": "对话赋能工作",
+    "cat": "other",
+    "status": "live",
+    "raised": "¥18,526,362",
+    "heat": 100,
+    "tag": "ー品配送完了株式会社UNTITLED Based Hardware Inc. 日本独占販売権有正規代理店詳細関ー下部＆確",
+    "slug": "aiomijapan",
+    "img": "aiomijapan",
+    "platform": "Makuake",
+    "region": "日本",
+    "maker": "Makuake · 日本",
+    "src": "https://www.makuake.com/project/aiomijapan/",
+    "src_label": "Makuake",
+    "accent": "89,113,135",
+    "date": "2026-07-01",
+    "ai_native": true,
+    "card_verdict": "Makuake 众筹中的日本科技产品，达成率 18526%。",
+    "brief": {
+      "topbar": "对话赋能工作｜1,000应用联动执行型AI语音录音笔 · 科技 · Makuake",
+      "eyebrow": "ー品配送完了株式会社UNTITLED Based Hardware Inc. 日",
+      "h1": "对话赋能工作｜1,000应用联动执行型AI语音录音笔",
+      "subtitle": "ー品配送完了株式会社UNTITLED Based Hardware Inc. 日本独占販売権有正規代理店詳細関ー下部＆確認事前ー設定求要約形式最初出力要約修正手間劇的削減顧客管理/会議/採用面接/商談全場面欲要約出力",
+      "verdict": "Makuake 众筹达成率 18526%，已筹 ¥18,526,362，816 名支持者。",
+      "specs": [
+        [
+          "平台",
+          "Makuake"
+        ],
+        [
+          "地区",
+          "日本"
+        ],
+        [
+          "货币",
+          "日元"
+        ]
+      ],
+      "kpis": [
+        [
+          "已筹金额",
+          "¥18,526,362",
+          "在 Makuake 上筹得"
+        ],
+        [
+          "达成率",
+          "18526%",
+          "众筹目标"
+        ],
+        [
+          "支持者",
+          "816",
+          "名支持者"
+        ],
+        [
+          "状态",
+          "众筹中",
+          ""
+        ]
+      ],
+      "positioning": [
+        "它不是什么：不是一款成熟的消费级产品，而是 Makuake 上的众筹项目。",
+        "真正解决的活：ー品配送完了株式会社UNTITLED Based Hardware Inc. 日本独占販売権有正規代理店詳細関ー下部＆確認事前ー設定求要約形式最初出力要約修正手間劇的削減顧客管理/会議/採用面接/商談全場面欲要約出力。",
+        "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+      ],
+      "why": [
+        [
+          "差异化定位",
+          "ー品配送完了株式会社UNTITLED Based Hardware Inc. 日本独占販売権有正規代理店詳細関ー下部＆確認事前ー設定求要約形式最初出力要約修正手"
+        ],
+        [
+          "市场验证",
+          "众筹达成率 18526%"
+        ],
+        [
+          "日本品质",
+          "Makuake 平台上的日本创新项目"
+        ]
+      ],
+      "opportunities": [
+        "众筹达成率 18526%，市场需求得到初步验证",
+        "816 名支持者",
+        "日本制造品质背书"
+      ],
+      "risks": [
+        "众筹产品交付风险高，量产质量与时间表不确定",
+        "跨境购买的物流和售后保障问题",
+        "日元汇率波动可能影响最终价格"
+      ],
+      "conclusion": "对话赋能工作｜1,000应用联动执行型AI语音录音笔 在 Makuake 上以 18526% 达成率获得了 816 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+      "sources": "https://www.makuake.com/project/aiomijapan/"
+    }
+  },
+  {
+    "name": "AMKOV G01 — the world's first detachable kids print camera",
+    "cat": "other",
+    "status": "live",
+    "raised": "$21,299",
+    "heat": 21,
+    "tag": "Shoot first. Print later. A 70g detachable 相机 that helps",
+    "slug": "amkov-g01-the-worlds-first-detachable-kids-print-camera",
+    "img": "amkov-g01-the-worlds-first-detachable-kids-print-camera",
+    "platform": "Kickstarter",
+    "region": "中国香港",
+    "maker": "Kickstarter · 中国香港",
+    "src": "https://www.kickstarter.com/projects/113399998/amkov-g01-the-worlds-first-detachable-kids-print-camera/description",
+    "src_label": "Kickstarter",
+    "accent": "104,115,125",
+    "date": "2026-07-01",
+    "ai_native": false,
+    "card_verdict": "一款主打差异化的科技，成败取决于量产交付与市场接受度。",
+    "brief": {
+      "topbar": "AMKOV G01 — the world's first detachable kids print camera · 科技 · Kickstarter",
+      "eyebrow": "Shoot first. Print later. A 70g detachab",
+      "h1": "Shoot first. Print later. A 70g detachable camera that helps kids stay creative ",
+      "subtitle": "Shoot first. Print later. A 70g detachable camera that helps kids stay creative while saving up to 70% on printing paper.。Amkov 出品，来自 Hong Kong, Hong Kong。",
+      "verdict": "众筹达成率 70%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+      "specs": [
+        [
+          "平台",
+          "Kickstarter"
+        ],
+        [
+          "品类",
+          "小工具"
+        ],
+        [
+          "地区",
+          "Hong Kong, Hong Kong"
+        ]
+      ],
+      "kpis": [
+        [
+          "已筹金额",
+          "$21,299",
+          "在 Kickstarter 上筹得"
+        ],
+        [
+          "达成率",
+          "70%",
+          "目标 $30,000"
+        ],
+        [
+          "支持者",
+          "31",
+          "名支持者"
+        ],
+        [
+          "状态",
+          "众筹中",
+          ""
+        ]
+      ],
+      "positioning": [
+        "它不是什么：不是一款成熟的消费级科技产品，而是一个众筹阶段的创新项目。",
+        "真正解决的活：Shoot first. Print later. A 70g detachable camera that helps kids stay creative while saving up to 70% on printing paper。",
+        "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+      ],
+      "why": [
+        [
+          "差异化定位",
+          "Shoot first. Print later. A 70g detachable camera that helps kids stay creative "
+        ],
+        [
+          "市场验证",
+          "众筹阶段，市场验证中"
+        ],
+        [
+          "团队背景",
+          "Amkov 出品，来自 Hong Kong, Hong Kong"
+        ]
+      ],
+      "opportunities": [
+        "众筹进行中，需关注后续表现",
+        "支持者数量较少，需观察增长",
+        "若能按时交付并保证品质，可建立早期用户口碑"
+      ],
+      "risks": [
+        "众筹产品交付风险高，量产质量与时间表不确定",
+        "硬件产品的供应链和品控对初创团队挑战巨大",
+        "支持者规模 偏小，市场验证不足"
+      ],
+      "conclusion": "AMKOV G01 — the world's first detachable kids print camera 在 Kickstarter 上以 70% 达成率获得了 31 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+      "sources": "https://www.kickstarter.com/projects/113399998/amkov-g01-the-worlds-first-detachable-kids-print-camera/description"
     }
   }
 ]
