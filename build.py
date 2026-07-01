@@ -980,6 +980,119 @@ def _cat(c):
     return "other"
 
 
+def _gen_verdict_smart(name, desc, tag, platform, pct, backers, cat):
+    """Generate a specific, informative one-line verdict."""
+    # Extract key product features from title
+    text = f"{name} {tag} {desc}"
+
+    # Find what the product IS
+    product_type = ""
+    kw_map = {
+        "camera": "相机", "printer": "打印机", "projector": "投影仪",
+        "speaker": "音箱", "headphone": "耳机", "earbuds": "耳塞",
+        "keyboard": "键盘", "mouse": "鼠标", "monitor": "显示器",
+        "drone": "无人机", "robot": "机器人", "watch": "手表",
+        "ring": "戒指", "glasses": "眼镜", "scooter": "滑板车",
+        "gimbal": "稳定器", "tripod": "三脚架", "lens": "镜头",
+        "cnc": "CNC", "laser": "激光设备", "3d printer": "3D打印机",
+        "heat press": "热压机", "egpu": "外置显卡", "mini pc": "迷你电脑",
+        "wagon": "推车", "car seat": "儿童座椅", "boombox": "音箱",
+        "yoga": "瑜伽垫", "microphone": "麦克风", "amplifier": "功放",
+        "purifier": "净化器", "vacuum": "吸尘器", "mop": "拖地机",
+        "blender": "搅拌机", "brewer": "咖啡机", "grinder": "研磨机",
+        "earphone": "耳机", "headset": "头戴耳机", "soundbar": "回音壁",
+        "power bank": "充电宝", "charger": "充电器", "adapter": "适配器",
+        "hub": "扩展坞", "dock": "底座", "cable": "数据线",
+        "stand": "支架", "case": "保护壳", "cover": "保护套",
+        "tracker": "追踪器", "sensor": "传感器", "lock": "门锁",
+        "bell": "门铃", "camera": "摄像头", "thermostat": "温控器",
+        "light": "灯具", "lamp": "台灯", "led": "LED灯",
+        "mattress": "床垫", "pillow": "枕头", "blanket": "毯子",
+        "shoe": "鞋子", "insole": "鞋垫",
+    }
+    for kw, cn in kw_map.items():
+        if kw in text.lower():
+            product_type = cn
+            break
+
+    # Find key differentiator
+    differentiator = ""
+    diff_kw = {
+        "wireless": "无线", "portable": "便携", "smart": "智能",
+        "ai": "AI", "4k": "4K", "oled": "OLED", "mini": "迷你",
+        "ultra": "极致", "pro": "专业版", "foldable": "可折叠",
+        "modular": "模块化", "detachable": "可拆卸", "waterproof": "防水",
+        "solar": "太阳能", "fast charge": "快充", "noise cancel": "降噪",
+        "stereo": "立体声", "bluetooth": "蓝牙", "wifi": "WiFi",
+        "usb-c": "USB-C", "thunderbolt": "雷电", "magnetic": "磁吸",
+        "rechargeable": "可充电", "reusable": "可重复使用",
+        "eco": "环保", "sustainable": "可持续", "compact": "紧凑",
+        "lightweight": "轻量", "ultra-thin": "超薄", "ultra-light": "超轻",
+        "high speed": "高速", "high power": "大功率", "long range": "远距",
+        "real-time": "实时", "automatic": "自动", "remote": "遥控",
+        "voice": "语音", "touch": "触控", "gesture": "手势",
+        "transparent": "透明", "foldable": "折叠",
+    }
+    for kw, cn in diff_kw.items():
+        if kw in text.lower():
+            differentiator = cn
+            break
+
+    # Find use case / scenario
+    scenario = ""
+    sc_kw = {
+        "camping": "露营", "outdoor": "户外", "travel": "旅行",
+        "home": "家居", "office": "办公", "kitchen": "厨房",
+        "gaming": "游戏", "fitness": "健身", "sports": "运动",
+        "kids": "儿童", "baby": "婴儿", "pet": "宠物",
+        "car": "车载", "desk": "桌面", "pocket": "口袋",
+        "wearable": "穿戴", "palm": "掌上",
+    }
+    for kw, cn in sc_kw.items():
+        if kw in text.lower():
+            scenario = cn
+            break
+
+    # Build verdict
+    parts = []
+
+    # Core description: what is it + key feature
+    if product_type:
+        if differentiator:
+            parts.append(f"一款{differentiator}的{product_type}")
+        else:
+            parts.append(f"一款{product_type}产品")
+    elif differentiator:
+        parts.append(f"{differentiator}的创新产品")
+    else:
+        # Fallback: extract from title
+        short_name = name.split("|")[0].split("—")[0].split("–")[0].strip()[:20]
+        parts.append(f"「{short_name}」")
+
+    # Add scenario if found
+    if scenario:
+        parts[0] += f"，面向{scenario}场景"
+
+    # Add market signal
+    if pct > 5000:
+        parts.append(f"达成率{pct}%，市场反响极强")
+    elif pct > 1000:
+        parts.append(f"达成率{pct}%，超额完成")
+    elif pct > 100:
+        parts.append(f"达成率{pct}%，已过目标")
+    elif pct > 0:
+        parts.append(f"达成率{pct}%，进行中")
+    else:
+        parts.append("刚上线，待验证")
+
+    # Add platform/region
+    region = {"Kickstarter": "美国", "Indiegogo": "美国", "Makuake": "日本", "Wadiz": "韩国"}.get(platform, "")
+    if region:
+        parts.append(f"{region}平台")
+
+    return "，".join(parts) + "。"
+
+
 def _smart_cat(name, desc=""):
     """Smart category detection based on product name and description."""
     text = f"{name} {desc}".lower()
