@@ -1,6 +1,6 @@
 {
   "name": "NestWorks C500 - Next-Gen Smartest CNC with Industrial Power",
-  "cat": "other",
+  "cat": "diy",
   "status": "funded",
   "raised": "$101,803,777",
   "heat": 100,
@@ -15,9 +15,9 @@
   "accent": "104,115,125",
   "date": "2026-07-01",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的科技，成败取决于量产交付与市场接受度。",
+  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
   "brief": {
-    "topbar": "NestWorks C500 - Next-Gen Smartest CNC with Industrial Power · 科技 · Kickstarter",
+    "topbar": "NestWorks C500 - Next-Gen Smartest CNC with Industrial Power · DIY · Kickstarter",
     "eyebrow": "800W, 18,000 RPM Spindle",
     "h1": "800W, 18,000 RPM Spindle | 10× Productivity | Auto Tool Changer | ±0.02mm Precis",
     "subtitle": "800W, 18,000 RPM Spindle | 10× Productivity | Auto Tool Changer | ±0.02mm Precision | 3D Probe | MQL Coolant | 4-Axis | Hard-Metal CNC。NestWorks 出品，来自 Hong Kong, Hong Kong。",
@@ -63,7 +63,7 @@
       ]
     ],
     "positioning": [
-      "它不是什么：不是一款成熟的消费级科技产品，而是一个众筹阶段的创新项目。",
+      "它不是什么：不是一款成熟的消费级DIY产品，而是一个众筹阶段的创新项目。",
       "真正解决的活：800W, 18,000 RPM Spindle | 10× Productivity | Auto Tool Changer | ±0.02mm Precision | 3D Probe | MQL Coolant | 4-Axis | 。",
       "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
     ],

@@ -1,6 +1,6 @@
 {
   "name": "MIRA Dial - The Focus Tool You Can't Cheat",
-  "cat": "other",
+  "cat": "smarthome",
   "status": "live",
   "raised": "$40",
   "heat": 0,
@@ -12,12 +12,12 @@
   "maker": "Indiegogo · MIRA Labs",
   "src": "https://www.indiegogo.com/zh/projects/miradial/miradial",
   "src_label": "Indiegogo",
-  "accent": "104,115,125",
+  "accent": "111,128,110",
   "date": "2026-07-01",
   "ai_native": false,
-  "card_verdict": "Indiegogo 众筹中的科技产品，达成率 37%。",
+  "card_verdict": "Indiegogo 众筹中的智能家居产品，达成率 37%。",
   "brief": {
-    "topbar": "MIRA Dial - The Focus Tool You Can't Che · 科技 · Indiegogo",
+    "topbar": "MIRA Dial - The Focus Tool You Can't Che · 智能家居 · Indiegogo",
     "eyebrow": "A physical dial that locks every screen ",
     "h1": "MIRA Dial - The Focus Tool You Can't Cheat by MIRA Labs - Indiegogo",
     "subtitle": "A physical dial that locks every screen you own into focus and won't let you quit early.",

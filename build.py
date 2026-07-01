@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Build radar system from Kickstarter, Indiegogo & Makuake data.
+"""Build radar system from Kickstarter, Indiegogo, Makuake & Wadiz data.
 
 Usage:
   python3 build.py <url1> <url2> ...          # scrape specific URLs
   python3 build.py --igg                      # auto-scrape Indiegogo trending tech
   python3 build.py --ks                       # auto-scrape Kickstarter trending tech
   python3 build.py --mk                       # auto-scrape Makuake trending tech
+  python3 build.py --wz                       # auto-scrape Wadiz trending tech
   python3 build.py --all                      # all platforms
 """
 
@@ -32,7 +33,7 @@ CAT_CN = {"photo":"摄影","diy":"DIY","craft":"DIY","print":"DIY","audio":"音�
           "health":"健康","gaming":"游戏","sport":"运动","other":"科技"}
 
 
-def build(urls=None, auto_igg=False, auto_ks=False, auto_mk=False):
+def build(urls=None, auto_igg=False, auto_ks=False, auto_mk=False, auto_wz=False):
     for d in ["data","briefs","images"]:
         os.makedirs(os.path.join(RADAR_DIR, d), exist_ok=True)
     _ensure_html()
@@ -42,7 +43,7 @@ def build(urls=None, auto_igg=False, auto_ks=False, auto_mk=False):
     with sync_playwright() as p:
         br = p.chromium.launch(headless=True, args=["--disable-blink-features=AutomationControlled"])
 
-        if auto_igg or auto_ks or auto_mk:
+        if auto_igg or auto_ks or auto_mk or auto_wz:
             ctx = br.new_context(user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36", viewport={"width":1440,"height":900}, locale="zh-CN")
             if auto_igg:
                 print("=== Discovering Indiegogo tech projects ===")
@@ -62,18 +63,29 @@ def build(urls=None, auto_igg=False, auto_ks=False, auto_mk=False):
                     print(f"  Found {len(mk_urls)} Makuake projects")
                 except Exception as e:
                     print(f"  Makuake discovery failed: {e}")
+            if auto_wz:
+                try:
+                    print("=== Discovering Wadiz tech projects ===")
+                    wz_urls = _discover_wz(ctx)
+                    all_urls.extend(wz_urls)
+                    print(f"  Found {len(wz_urls)} Wadiz projects")
+                except Exception as e:
+                    print(f"  Wadiz discovery failed: {e}")
             ctx.close()
 
         # Scrape each URL
         products = []
         for i, url in enumerate(all_urls):
-            if "makuake" in url: platform = "Makuake"
+            if "wadiz" in url: platform = "Wadiz"
+            elif "makuake" in url: platform = "Makuake"
             elif "indiegogo" in url: platform = "Indiegogo"
             else: platform = "Kickstarter"
             print(f"\n[{i+1}/{len(all_urls)}] [{platform}] {url.split('/')[-1][:60]}")
             ctx = br.new_context(user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36", viewport={"width":1440,"height":900}, locale="zh-CN")
             try:
-                if "makuake" in url:
+                if "wadiz" in url:
+                    prod = _scrape_wz(ctx, url)
+                elif "makuake" in url:
                     prod = _scrape_mk(ctx, url)
                 elif "indiegogo" in url:
                     prod = _scrape_igg(ctx, url)
@@ -97,12 +109,23 @@ def build(urls=None, auto_igg=False, auto_ks=False, auto_mk=False):
 
         br.close()
 
-    # Merge with existing products
-    existing = []
+    # Save today's products + keep history
+    today = datetime.now().strftime("%Y-%m-%d")
     pp = os.path.join(RADAR_DIR, "data", "products.json")
+    history_dir = os.path.join(RADAR_DIR, "data", "history")
+    os.makedirs(history_dir, exist_ok=True)
+
+    # Load existing products
+    existing = []
     if os.path.exists(pp):
         with open(pp) as f:
             existing = json.load(f)
+
+    # Save daily snapshot
+    snapshot_path = os.path.join(history_dir, f"{today}.json")
+    with open(snapshot_path, "w") as f:
+        json.dump(products, f, ensure_ascii=False, indent=2)
+
     # Merge: keep existing, add new (dedupe by slug)
     seen = {p["slug"] for p in existing}
     for prod in products:
@@ -113,7 +136,8 @@ def build(urls=None, auto_igg=False, auto_ks=False, auto_mk=False):
     with open(pp, "w") as f:
         json.dump(existing, f, ensure_ascii=False, indent=2)
     print(f"\n{'='*60}")
-    print(f"Total: {len(existing)} products ({len(products)} new)")
+    print(f"Today: {len(products)} products | Total: {len(existing)} products")
+    print(f"Snapshot: {snapshot_path}")
     print(f"Open: http://localhost:8765/")
 
 
@@ -513,6 +537,200 @@ def _ja_to_cn(text):
     return result if len(result) > 5 else text[:60]
 
 
+# ── Auto-discover Wadiz ──
+def _discover_wz(ctx):
+    page = ctx.new_page()
+    page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+    page.goto("https://www.wadiz.kr/", wait_until="domcontentloaded", timeout=45000)
+    time.sleep(5)
+    urls = page.evaluate("""() => {
+        const links = document.querySelectorAll("a[href*='/funding/']");
+        const seen = new Set(); const results = [];
+        for (const a of links) {
+            let href = a.href.split('?')[0];
+            const m = href.match(/\\/funding\\/(\\d+)/);
+            if (!m || seen.has(m[1])) continue;
+            seen.add(m[1]);
+            results.push(href);
+        }
+        return results.slice(0, 12);
+    }""")
+    page.close()
+    return urls
+
+
+# ── Scrape Wadiz ──
+def _scrape_wz(ctx, url):
+    page = ctx.new_page()
+    page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+    # First visit homepage to get cookies
+    page.goto("https://www.wadiz.kr/", wait_until="domcontentloaded", timeout=45000)
+    time.sleep(3)
+    # Click through to project page (avoids 403)
+    funding_id = re.search(r'/funding/(\d+)', url)
+    if funding_id:
+        fid = funding_id.group(1)
+        page.evaluate(f"""() => {{
+            const link = document.querySelector('a[href*="/funding/{fid}"]');
+            if (link) link.click();
+        }}""")
+        time.sleep(5)
+    else:
+        page.goto(url, wait_until="domcontentloaded", timeout=45000)
+        time.sleep(5)
+
+    # Check if we landed on the page
+    title = page.evaluate("document.title")
+    if "Access Denied" in title:
+        page.close()
+        return None
+
+    raw = page.evaluate("""() => {
+        const metas = {};
+        document.querySelectorAll('meta[property^="og:"], meta[name="description"]').forEach(m => {
+            const key = m.getAttribute('property') || m.getAttribute('name');
+            if (key && m.content) metas[key] = m.content;
+        });
+        const h1 = document.querySelector('h1');
+        const title = h1 ? h1.textContent.trim() : (metas['og:title'] || '');
+        const desc = metas['og:description'] || metas['description'] || '';
+        const img = metas['og:image'] || '';
+        const allText = document.body.innerText;
+        const moneyM = allText.match(/([\\d,]+)\\s*원/);
+        const pctM = allText.match(/(\\d+)%/);
+        const backerM = allText.match(/(\\d[\\d,]*)\\s*명/);
+        const dayM = allText.match(/(\\d+)\\s*일/);
+        const pathParts = window.location.pathname.split('/');
+        const slug = 'wz-' + pathParts[pathParts.length - 1];
+        // Try to find maker name
+        const makerEl = document.querySelector('[class*=maker] a, [class*=creator] a');
+        const maker = makerEl ? makerEl.textContent.trim() : '';
+        return {
+            title, desc: desc.slice(0, 500), img, slug,
+            raised_won: moneyM ? moneyM[1].replace(/,/g,'') : '0',
+            pct: pctM ? parseInt(pctM[1]) : 0,
+            backers: backerM ? backerM[1].replace(/,/g,'') : '0',
+            days_left: dayM ? dayM[1] : '',
+            maker,
+        };
+    }""")
+
+    if not raw or not raw.get("title") or raw["title"] == "Access Denied":
+        page.close()
+        return None
+
+    page.screenshot(path=os.path.join(RADAR_DIR, "images", f"{raw['slug']}_page.png"), full_page=False)
+    page.close()
+
+    # Download hero image
+    if raw.get("img"):
+        _dl(raw["img"], os.path.join(RADAR_DIR, "images"), f"{raw['slug']}.jpg", "https://www.wadiz.kr/")
+
+    # Translate Korean to Chinese
+    title_cn = _ko_to_cn(raw["title"])
+    desc_cn = _ko_to_cn(raw["desc"])
+
+    pl = int(raw.get("raised_won", 0))
+    bk = int(raw.get("backers", 0))
+    pct = raw.get("pct", 0)
+
+    prod = {
+        "name": title_cn.split("|")[0].strip()[:60] if "|" in title_cn else title_cn[:60],
+        "cat": _smart_cat(title_cn, desc_cn),
+        "status": "live",
+        "raised": f"₩{pl:,}",
+        "heat": min(100, int(pl / 1000000)) if pl else 0,
+        "tag": desc_cn[:60] if desc_cn else raw["slug"],
+        "slug": raw["slug"],
+        "img": raw["slug"],
+        "platform": "Wadiz",
+        "region": "韩国",
+        "maker": f"Wadiz · {raw.get('maker', '韩国')}",
+        "src": url,
+        "src_label": "Wadiz",
+        "accent": "89,113,135",
+        "date": datetime.now().strftime("%Y-%m-%d"),
+        "ai_native": any(k in f"{title_cn} {desc_cn}".lower() for k in ["ai", "gpt", "llm", "人工智能"]),
+        "card_verdict": f"Wadiz 众筹中的韩国科技产品，达成率 {pct}%。",
+        "brief": {
+            "topbar": f"{title_cn[:30]} · 科技 · Wadiz",
+            "eyebrow": desc_cn[:40] if desc_cn else "Wadiz 众筹",
+            "h1": title_cn[:80],
+            "subtitle": desc_cn[:200] if desc_cn else "",
+            "verdict": f"Wadiz 众筹达成率 {pct}%，已筹 ₩{pl:,}，{bk} 名支持者。",
+            "specs": [["平台", "Wadiz"], ["地区", "韩国"], ["货币", "韩元"]],
+            "kpis": [
+                ["已筹金额", f"₩{pl:,}", "在 Wadiz 上筹得"],
+                ["达成率", f"{pct}%", "众筹目标"],
+                ["支持者", str(bk), "名支持者"],
+                ["状态", "众筹中", f"剩余 {raw.get('days_left', '?')} 天" if raw.get('days_left') else ""],
+            ],
+            "positioning": [
+                "它不是什么：不是一款成熟的消费级产品，而是 Wadiz 上的众筹项目。",
+                f"真正解决的活：{desc_cn[:120] if desc_cn else '通过差异化设计满足特定需求'}。",
+                "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。",
+            ],
+            "why": [
+                ["差异化定位", desc_cn[:80] if desc_cn else "产品具有独特的差异化卖点"],
+                ["市场验证", f"众筹达成率 {pct}%" if pct > 0 else "众筹阶段"],
+                ["韩国品质", "Wadiz 平台上的韩国创新项目"],
+            ],
+            "opportunities": [
+                f"众筹达成率 {pct}%，市场需求得到初步验证" if pct > 100 else "众筹进行中",
+                f"{bk} 名支持者" if bk > 0 else "支持者数据待更新",
+                "韩国制造品质背书",
+            ],
+            "risks": [
+                "众筹产品交付风险高，量产质量与时间表不确定",
+                "跨境购买的物流和售后保障问题",
+                "韩元汇率波动可能影响最终价格",
+            ],
+            "conclusion": f"{title_cn[:30]} 在 Wadiz 上以 {pct}% 达成率获得了 {bk} 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+            "sources": url,
+        }
+    }
+
+    with open(os.path.join(RADAR_DIR, "briefs", f"{raw['slug']}.json"), "w") as f:
+        json.dump(prod, f, ensure_ascii=False, indent=2)
+    return prod
+
+
+# ── Korean to Chinese translation ──
+_KO_CN_DICT = {
+    "프로젝트": "项目", "성공": "成功", "마감": "截止", "남은": "剩余",
+    "일": "天", "명": "人", "원": "元", "달성": "达成",
+    "스마트": "智能", "무선": "无线", "충전": "充电", "배터리": "电池",
+    "디자인": "设计", "혁신": "创新", "세계 최초": "世界首创",
+    "가벼운": "轻量", "강력한": "强力", "편리한": "便捷",
+    "캠핑": "露营", "야외": "户外", "가정": "家庭",
+    "키보드": "键盘", "마우스": "鼠标", "스피커": "音箱",
+    "카메라": "相机", "이어폰": "耳机", "헤드폰": "耳机",
+    "프로젝터": "投影仪", "모니터": "显示器", "태블릿": "平板",
+    "로봇": "机器人", "드론": "无人机", "센서": "传感器",
+    "건강": "健康", "운동": "运动", "피트니스": "健身",
+    "요가": "瑜伽", "마사지": "按摩", "수면": "睡眠",
+    "홈": "家居", "주방": "厨房", "청소": "清洁",
+    "자동차": "汽车", "전동": "电动", "보조": "辅助",
+    "레저": "休闲", "여행": "旅行", "아웃도어": "户外",
+    "교육": "教育", "강의": "课程", "학습": "学习",
+    "완성": "完成", "누적": "累计", "최고": "最高",
+    "인기": "人气", "한정": "限量", "독점": "独家",
+    "선물": "礼物", "패키지": "套装", "에디션": "版",
+}
+
+def _ko_to_cn(text):
+    if not text:
+        return text
+    result = text
+    for ko, cn in sorted(_KO_CN_DICT.items(), key=lambda x: -len(x[0])):
+        result = result.replace(ko, cn)
+    # Remove remaining Korean characters
+    import re
+    result = re.sub(r'[가-힣]+', '', result)
+    result = re.sub(r'\s+', ' ', result).strip()
+    return result if len(result) > 5 else text[:60]
+
+
 # ── Scrape Kickstarter ──
 def _scrape_ks(ctx, url):
     page = ctx.new_page()
@@ -842,12 +1060,14 @@ CAT_MAP = {
 if __name__ == "__main__":
     args = sys.argv[1:]
     if not args or args == ["--all"]:
-        build(auto_igg=True, auto_ks=True, auto_mk=True)
+        build(auto_igg=True, auto_ks=True, auto_mk=True, auto_wz=True)
     elif args == ["--igg"]:
         build(auto_igg=True)
     elif args == ["--ks"]:
         build(auto_ks=True)
     elif args == ["--mk"]:
         build(auto_mk=True)
+    elif args == ["--wz"]:
+        build(auto_wz=True)
     else:
         build(urls=args)
