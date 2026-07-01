@@ -1,7 +1,7 @@
 [
   {
     "name": "Nemonic Gen 2: Print Ultra Sticky Notes Without Wires or Ink",
-    "cat": "other",
+    "cat": "print",
     "status": "funded",
     "raised": "$201,725",
     "heat": 100,
@@ -191,7 +191,7 @@
   },
   {
     "name": "XGIMI TITAN Noir Series: A Dual Iris 4K RGB Laser Projector",
-    "cat": "other",
+    "cat": "photo",
     "status": "funded",
     "raised": "$19,163,361",
     "heat": 100,
@@ -288,7 +288,7 @@
   },
   {
     "name": "NestWorks C500 - Next-Gen Smartest CNC with Industrial Power",
-    "cat": "other",
+    "cat": "print",
     "status": "funded",
     "raised": "$101,803,777",
     "heat": 100,
@@ -385,7 +385,7 @@
   },
   {
     "name": "Nebula X1 Pro: Mobile Theater with 4K Projector& 7.1.4 Sound",
-    "cat": "other",
+    "cat": "photo",
     "status": "funded",
     "raised": "$8,243,807",
     "heat": 100,
@@ -482,7 +482,7 @@
   },
   {
     "name": "BB-777: The Iconic Boombox, Perfectly Recreated",
-    "cat": "other",
+    "cat": "audio",
     "status": "funded",
     "raised": "$7,111,057",
     "heat": 100,
@@ -579,7 +579,7 @@
   },
   {
     "name": "xTool WonderPress: The Most Creative 3D Auto Heat Press Ever",
-    "cat": "craft",
+    "cat": "print",
     "status": "funded",
     "raised": "$5,108,026",
     "heat": 100,
@@ -676,7 +676,7 @@
   },
   {
     "name": "Lumos Ultra World's First One-stop UV+MOPA Laser",
-    "cat": "other",
+    "cat": "print",
     "status": "funded",
     "raised": "$4,899,928",
     "heat": 100,
@@ -773,7 +773,7 @@
   },
   {
     "name": "Gweike MCore Desktop 400W Fiber and 80W CO2 Laser Cutter",
-    "cat": "other",
+    "cat": "print",
     "status": "funded",
     "raised": "$4,693,444",
     "heat": 100,
@@ -967,7 +967,7 @@
   },
   {
     "name": "OneXPlayer 3: Next-Gen 3-in-1 AI Gaming and Productivity Handheld",
-    "cat": "other",
+    "cat": "gaming",
     "status": "live",
     "raised": "$11,655,107",
     "heat": 100,
@@ -1060,7 +1060,7 @@
   },
   {
     "name": "OneXPlayer X2 Mini Pro:The Ultimate 3-in-1 OLED Gaming Handheld",
-    "cat": "other",
+    "cat": "gaming",
     "status": "live",
     "raised": "$5,221,066",
     "heat": 100,
@@ -1246,7 +1246,7 @@
   },
   {
     "name": "Jovie Car Seat: Height-Adjustable Car Seat for Kids",
-    "cat": "other",
+    "cat": "mobility",
     "status": "live",
     "raised": "$500",
     "heat": 0,
@@ -1525,7 +1525,7 @@
   },
   {
     "name": "MIRA Dial - The Focus Tool You Can't Cheat",
-    "cat": "other",
+    "cat": "smarthome",
     "status": "live",
     "raised": "$40",
     "heat": 0,
@@ -1711,7 +1711,7 @@
   },
   {
     "name": "健康管理设备操作指尖实现全能一体AIー",
-    "cat": "other",
+    "cat": "health",
     "status": "live",
     "raised": "¥61,018,500",
     "heat": 100,
@@ -1897,7 +1897,7 @@
   },
   {
     "name": "AMKOV G01 — the world's first detachable kids print camera",
-    "cat": "other",
+    "cat": "photo",
     "status": "live",
     "raised": "$21,299",
     "heat": 21,
