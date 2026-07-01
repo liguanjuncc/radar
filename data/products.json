@@ -1,7 +1,7 @@
 [
   {
     "name": "Nemonic Gen 2: Print Ultra Sticky Notes Without Wires or Ink",
-    "cat": "print",
+    "cat": "diy",
     "status": "funded",
     "raised": "$201,725",
     "heat": 100,
@@ -288,7 +288,7 @@
   },
   {
     "name": "NestWorks C500 - Next-Gen Smartest CNC with Industrial Power",
-    "cat": "print",
+    "cat": "diy",
     "status": "funded",
     "raised": "$101,803,777",
     "heat": 100,
@@ -579,7 +579,7 @@
   },
   {
     "name": "xTool WonderPress: The Most Creative 3D Auto Heat Press Ever",
-    "cat": "print",
+    "cat": "diy",
     "status": "funded",
     "raised": "$5,108,026",
     "heat": 100,
@@ -676,7 +676,7 @@
   },
   {
     "name": "Lumos Ultra World's First One-stop UV+MOPA Laser",
-    "cat": "print",
+    "cat": "diy",
     "status": "funded",
     "raised": "$4,899,928",
     "heat": 100,
@@ -773,7 +773,7 @@
   },
   {
     "name": "Gweike MCore Desktop 400W Fiber and 80W CO2 Laser Cutter",
-    "cat": "print",
+    "cat": "diy",
     "status": "funded",
     "raised": "$4,693,444",
     "heat": 100,
@@ -870,7 +870,7 @@
   },
   {
     "name": "Pongbot Aura-The First Ultralight AI Coach Multi-Sport Robot",
-    "cat": "other",
+    "cat": "sport",
     "status": "live",
     "raised": "$26,634,468",
     "heat": 100,

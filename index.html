@@ -228,27 +228,24 @@
     </div>
     <div class="hero">
       <p class="eyebrow">Innovative Hardware Radar</p>
-      <h1 style="display:flex;align-items:center;gap:16px;">
-        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect width="48" height="48" rx="10" fill="#FF6900"/>
-          <path d="M14 14h20v3.5H14V14zm0 7h20v3.5H14V21zm0 7h12v3.5H14V28z" fill="white"/>
-        </svg>
+      <h1 style="display:flex;align-items:center;gap:20px;">
         智能硬件雷达
+        <img src="images/logo小米.jpeg" alt="小米" style="height:38px;width:auto;opacity:0.85;">
       </h1>
-      <p class="lede">团队内部追踪全球众筹与新发布的新奇智能硬件，重点品类<strong>摄影</strong>、<strong>打印</strong>与<strong>手工</strong>。可按品类、状态筛选，按热度或时间排序，点任意卡片进入产品简报。</p>
+      <p class="lede">每日追踪全球众筹与新发布的新奇智能消费类硬件洞察。可按品类、状态筛选、按热度或时间排序，点任意卡片进入产品简报，不断优化，如有错误多多包涵。</p>
     </div>
     <div class="toolbar">
       <div class="fgroup">
         <span class="lbl">品类</span>
         <button class="chip on" data-f="cat" data-v="all">全部</button>
         <button class="chip" data-f="cat" data-v="photo">📷 摄影</button>
-        <button class="chip" data-f="cat" data-v="print">🖨️ 打印</button>
-        <button class="chip" data-f="cat" data-v="craft">✂️ 手工</button>
+        <button class="chip" data-f="cat" data-v="diy">🔧 DIY</button>
         <button class="chip" data-f="cat" data-v="audio">🎧 音频</button>
         <button class="chip" data-f="cat" data-v="wearable">⌚ 穿戴</button>
         <button class="chip" data-f="cat" data-v="smarthome">🏠 智能家居</button>
         <button class="chip" data-f="cat" data-v="mobility">🛴 出行</button>
         <button class="chip" data-f="cat" data-v="health">💊 健康</button>
+        <button class="chip" data-f="cat" data-v="sport">⚽ 运动</button>
         <button class="chip" data-f="cat" data-v="gaming">🎮 游戏</button>
         <button class="chip" data-f="cat" data-v="other">📦 其他</button>
         <button class="chip" data-f="cat" data-v="ai">🤖 AI</button>
@@ -297,9 +294,9 @@ let PRODUCTS = [];
 /* ===== 渲染与交互 ===== */
 
 const CAT = {
-  photo:"📷 摄影", print:"🖨️ 打印", craft:"✂️ 手工", audio:"🎧 音频",
+  photo:"📷 摄影", diy:"🔧 DIY", craft:"🔧 DIY", print:"🔧 DIY", audio:"🎧 音频",
   wearable:"⌚ 穿戴", smarthome:"🏠 智能家居", mobility:"🛴 出行",
-  health:"💊 健康", gaming:"🎮 游戏", other:"📦 其他"
+  health:"💊 健康", sport:"⚽ 运动", gaming:"🎮 游戏", other:"📦 其他"
 };
 
 // 品类占位 svg 缓存：cat → { svgText, pending: [elements] }

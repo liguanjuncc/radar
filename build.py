@@ -27,8 +27,9 @@ IGG_CAT_MAP = {
 }
 ACCENT = {"photo":"89,113,135","print":"183,116,45","craft":"111,128,110",
           "audio":"89,113,135","wearable":"183,116,45","smarthome":"111,128,110","other":"104,115,125"}
-CAT_CN = {"photo":"摄影","print":"打印","craft":"手工","audio":"音频",
-          "wearable":"穿戴","smarthome":"智能家居","other":"科技"}
+CAT_CN = {"photo":"摄影","diy":"DIY","craft":"DIY","print":"DIY","audio":"音频",
+          "wearable":"穿戴","smarthome":"智能家居","mobility":"出行",
+          "health":"健康","gaming":"游戏","sport":"运动","other":"科技"}
 
 
 def build(urls=None, auto_igg=False, auto_ks=False, auto_mk=False):
@@ -765,9 +766,9 @@ def _smart_cat(name, desc=""):
     """Smart category detection based on product name and description."""
     text = f"{name} {desc}".lower()
 
-    # Print / 3D Print / Laser / CNC
-    if any(k in text for k in ["printer", "3d print", "laser cut", "laser engrave", "heat press", "cnc", "uv", "mopa", "fiber laser", "co2 laser", "切割", "打印", "印刷", "热压", "激光"]):
-        return "print"
+    # DIY (laser, CNC, 3D print, UV, inkjet, etc.)
+    if any(k in text for k in ["printer", "3d print", "laser cut", "laser engrave", "heat press", "cnc", "uv", "mopa", "fiber laser", "co2 laser", "切割", "打印", "印刷", "热压", "激光", "maker", "engraver"]):
+        return "diy"
 
     # Photo / Camera / Projector
     if any(k in text for k in ["camera", "projector", "lens", "photo", "video", "gimbal", "tripod", "drone", "无人机", "相机", "投影", "镜头", "运动相机", "action cam"]):
@@ -792,8 +793,12 @@ def _smart_cat(name, desc=""):
         return "mobility"
 
     # Health
-    if any(k in text for k in ["health", "fitness", "sleep", "massager", "healthcare", "健康", "健身", "按摩", "医疗"]):
+    if any(k in text for k in ["health", "sleep", "massager", "healthcare", "健康", "按摩", "医疗"]):
         return "health"
+
+    # Sport / Fitness
+    if any(k in text for k in ["sport", "fitness", "gym", "ball", "bike", "run", "yoga", "exercise", "workout", "运动", "健身", "球", "瑜伽", "跑步", "训练", "锻炼"]):
+        return "sport"
 
     # Gaming
     if any(k in text for k in ["gaming", "game", "console", "handheld", "controller", "游戏", "手柄", "掌机"]):
