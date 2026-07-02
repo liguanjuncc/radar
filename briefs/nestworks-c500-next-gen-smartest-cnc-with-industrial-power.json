@@ -2,7 +2,7 @@
   "name": "NestWorks C500 - Next-Gen Smartest CNC with Industrial Power",
   "cat": "diy",
   "status": "funded",
-  "raised": "$101,803,777",
+  "raised": "$101,866,735",
   "heat": 100,
   "tag": "800W, 18,000 RPM 主轴 | 10× 生产力 | Auto Tool Chan",
   "slug": "nestworks-c500-next-gen-smartest-cnc-with-industrial-power",
@@ -13,7 +13,7 @@
   "src": "https://www.kickstarter.com/projects/959480926/nestworks-c500-next-gen-smartest-cnc-with-industrial-power",
   "src_label": "Kickstarter",
   "accent": "104,115,125",
-  "date": "2026-07-01",
+  "date": "2026-07-02",
   "ai_native": false,
   "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
   "brief": {
@@ -21,7 +21,7 @@
     "eyebrow": "800W, 18,000 RPM Spindle",
     "h1": "800W, 18,000 RPM Spindle | 10× Productivity | Auto Tool Changer | ±0.02mm Precis",
     "subtitle": "800W, 18,000 RPM Spindle | 10× Productivity | Auto Tool Changer | ±0.02mm Precision | 3D Probe | MQL Coolant | 4-Axis | Hard-Metal CNC。NestWorks 出品，来自 Hong Kong, Hong Kong。",
-    "verdict": "众筹达成率 26195%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "verdict": "众筹达成率 26211%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
     "specs": [
       [
         "平台",
@@ -43,17 +43,17 @@
     "kpis": [
       [
         "已筹金额",
-        "$101,803,777",
+        "$101,866,735",
         "在 Kickstarter 上筹得"
       ],
       [
         "达成率",
-        "26,195%",
+        "26,211%",
         "目标 $388,633"
       ],
       [
         "支持者",
-        "3486",
+        "3489",
         "名支持者"
       ],
       [
@@ -74,7 +74,7 @@
       ],
       [
         "市场验证",
-        "众筹达成率 26195%，市场兴趣得到验证"
+        "众筹达成率 26211%，市场兴趣得到验证"
       ],
       [
         "团队背景",
@@ -82,8 +82,8 @@
       ]
     ],
     "opportunities": [
-      "众筹达成率 26195%，市场需求得到初步验证",
-      "3486 名支持者显示了一定的市场热度",
+      "众筹达成率 26211%，市场需求得到初步验证",
+      "3489 名支持者显示了一定的市场热度",
       "若能按时交付并保证品质，可建立早期用户口碑"
     ],
     "risks": [
@@ -91,7 +91,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 尚可，但仍需观察"
     ],
-    "conclusion": "NestWorks C500 - Next-Gen Smartest CNC with Industrial Power 在 Kickstarter 上以 26195% 达成率获得了 3486 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "NestWorks C500 - Next-Gen Smartest CNC with Industrial Power 在 Kickstarter 上以 26211% 达成率获得了 3489 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
     "sources": "https://www.kickstarter.com/projects/959480926/nestworks-c500-next-gen-smartest-cnc-with-industrial-power"
   }
 }

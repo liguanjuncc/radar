@@ -13,15 +13,15 @@
   "src": "https://www.indiegogo.com/zh/projects/cccentertainmentgroup/the-stranger-western",
   "src_label": "Indiegogo",
   "accent": "104,115,125",
-  "date": "2026-07-01",
+  "date": "2026-07-02",
   "ai_native": false,
-  "card_verdict": "Indiegogo 众筹中的科技产品，达成率 97%。",
+  "card_verdict": "Indiegogo 众筹中的科技产品，达成率 130%。",
   "brief": {
     "topbar": "The Stranger by CCC STUDIOS - Indiegogo · 科技 · Indiegogo",
     "eyebrow": "In the lawless west, a gunslinger - half",
     "h1": "The Stranger by CCC STUDIOS - Indiegogo",
     "subtitle": "In the lawless west, a gunslinger - half legend, half ghost rides into a town at war over a new kind of rush.",
-    "verdict": "Indiegogo 众筹达成率 97%，已筹 $5,000，38 名支持者。",
+    "verdict": "Indiegogo 众筹达成率 130%，已筹 $5,000，51 名支持者。",
     "specs": [
       [
         "平台",
@@ -44,12 +44,12 @@
       ],
       [
         "达成率",
-        "97%",
+        "130%",
         "众筹目标"
       ],
       [
         "支持者",
-        "38",
+        "51",
         "名支持者"
       ],
       [
@@ -70,7 +70,7 @@
       ],
       [
         "市场验证",
-        "众筹达成率 97%"
+        "众筹达成率 130%"
       ],
       [
         "平台背书",
@@ -78,8 +78,8 @@
       ]
     ],
     "opportunities": [
-      "众筹进行中",
-      "38 名支持者",
+      "众筹达成率 130%，市场需求得到初步验证",
+      "51 名支持者",
       "若能按时交付，可建立早期用户口碑"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
       "硬件产品的供应链和品控挑战巨大"
     ],
-    "conclusion": "The Stranger by CCC STUDIOS -  在 Indiegogo 上以 97% 达成率获得了 38 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "The Stranger by CCC STUDIOS -  在 Indiegogo 上以 130% 达成率获得了 51 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
     "sources": "https://www.indiegogo.com/zh/projects/cccentertainmentgroup/the-stranger-western"
   }
 }

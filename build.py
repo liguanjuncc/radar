@@ -145,7 +145,7 @@ def build(urls=None, auto_igg=False, auto_ks=False, auto_mk=False, auto_wz=False
 def _discover_igg(ctx):
     page = ctx.new_page()
     page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
-    page.goto("https://www.indiegogo.com/zh/explore/technology?sort=trending", wait_until="domcontentloaded", timeout=45000)
+    page.goto("https://www.indiegogo.com/zh/explore/technology?sort=most_funded", wait_until="domcontentloaded", timeout=45000)
     time.sleep(5)
     urls = page.evaluate("""() => {
         const links = document.querySelectorAll("a[href*='/projects/']");
@@ -167,9 +167,9 @@ def _discover_igg(ctx):
 def _discover_ks(ctx):
     # Search multiple categories: Technology (16), Design (338), Photography (17)
     category_urls = [
-        "https://www.kickstarter.com/discover/advanced?category_id=16&sort=most_funded&page=1",  # Technology
-        "https://www.kickstarter.com/discover/advanced?category_id=338&sort=most_funded&page=1",  # Design
-        "https://www.kickstarter.com/discover/advanced?category_id=17&sort=most_funded&page=1",   # Photography
+        "https://www.kickstarter.com/discover/advanced?category_id=16&sort=newest&page=1",  # Technology
+        "https://www.kickstarter.com/discover/advanced?category_id=338&sort=newest&page=1",  # Design
+        "https://www.kickstarter.com/discover/advanced?category_id=17&sort=newest&page=1",   # Photography
     ]
     all_urls = []
     seen = set()
