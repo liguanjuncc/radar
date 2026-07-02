@@ -203,6 +203,11 @@ def _discover_mk(ctx):
     page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
     page.goto("https://www.makuake.com/", wait_until="domcontentloaded", timeout=45000)
     time.sleep(5)
+    # Scroll to load more projects
+    for y in range(0, 8000, 500):
+        page.evaluate(f"window.scrollTo(0, {y})")
+        time.sleep(0.3)
+    time.sleep(2)
     urls = page.evaluate("""() => {
         const links = document.querySelectorAll("a[href*='/project/']");
         const seen = new Set(); const results = [];
@@ -212,7 +217,7 @@ def _discover_mk(ctx):
             seen.add(href);
             results.push(href);
         }
-        return results.slice(0, 8);
+        return results.slice(0, 15);
     }""")
     page.close()
     return urls
