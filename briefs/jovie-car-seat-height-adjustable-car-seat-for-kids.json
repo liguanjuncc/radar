@@ -1,56 +1,77 @@
 {
   "name": "Jovie Car Seat: Height-Adjustable Car Seat for Kids",
   "cat": "mobility",
-  "status": "live",
-  "raised": "$500",
   "slug": "jovie-car-seat-height-adjustable-car-seat-for-kids",
-  "platform": "Indiegogo",
+  "img": "jovie-car-seat-height-adjustable-car-seat-for-kids",
+  "accent": "115,104,199",
+  "src": "https://www.indiegogo.com/en/projects/jovie-car-seat/jovie-car-seat-height-adjustable-car-seat-for-kids",
+  "src_label": "Indiegogo",
   "brief": {
-    "topbar": "Jovie Car Seat: Height-Adjusta · mobility · Indiegogo",
-    "eyebrow": "An adjustable baby car seat for children",
+    "topbar": "Jovie Car Seat: Height-Adjustable C · 出行/机器人 · Indiegogo",
+    "eyebrow": "出行/机器人 · JOVIE",
     "h1": "Jovie Car Seat: Height-Adjustable Car Seat for Kids",
-    "subtitle": "An adjustable baby car seat for children with adjustable hei",
-    "verdict": "Indiegogo 众筹中的科技产品，达成率 141%。",
+    "subtitle": "Indiegogo平台上一款出行/机器人众筹项目，正在进行中。",
+    "verdict": "一款新上线的出行/机器人，早期数据积累中。",
     "specs": [
+      [
+        "品类",
+        "出行/机器人"
+      ],
       [
         "平台",
         "Indiegogo"
+      ],
+      [
+        "状态",
+        "众筹中"
+      ],
+      [
+        "资金",
+        "$709"
       ]
     ],
     "kpis": [
       [
-        "已筹金额",
-        "$500",
-        "在 Indiegogo 上筹得"
+        "众筹金额",
+        "$709",
+        "已筹集总金额"
       ],
       [
-        "状态",
-        "众筹中",
-        ""
+        "热度指数",
+        "15",
+        "早期阶段"
       ]
     ],
     "positioning": [
-      "它不是什么：不是一款成熟的消费级产品，而是众筹阶段的创新项目。",
-      "真正解决的活：An adjustable baby car seat for children with adjustable hei",
-      "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+      "标准化消费电子产品 / 大厂成熟产品线",
+      "通过出行/机器人创新解决细分场景中的特定痛点",
+      "Indiegogo 同类项目 + 消费电子大厂"
     ],
     "why": [
       [
-        "差异化定位",
-        "An adjustable baby car seat for children with adjustable hei"
+        "窗口期机会",
+        "项目仍在众筹中，可及时追踪数据变化和社区反馈。"
       ],
       [
-        "市场验证",
-        "众筹阶段"
+        "创新设计",
+        "出行/机器人领域的创新尝试，具备差异化竞争潜力。"
+      ],
+      [
+        "众筹背书",
+        "Indiegogo平台验证过的产品概念，降低早期决策风险。"
       ]
     ],
     "opportunities": [
-      "众筹进行中，需关注后续表现"
+      "作为新上线项目，通过差异化定位和精准营销有机会获得早期用户认可。",
+      "出行/机器人赛道持续增长，用户对新形态硬件接受度不断提升。",
+      "众筹正在进行中，数据走势可实时观测，为决策提供动态依据。"
     ],
     "risks": [
-      "众筹产品交付风险高，量产质量与时间表不确定"
+      "尚未获得显著资金支持，产品概念的市场验证不足，需谨慎评估。",
+      "来自Indiegogo的众筹项目，供应链成熟度和品控能力需要进一步验证。",
+      "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "Jovie Car Seat: Height-Adjusta 在 Indiegogo 上众筹中。对我方团队而言，该产品的差异化思路值得参考。",
-    "sources": "https://www.indiegogo.com/zh/projects/jovie-car-seat/jovie-car-seat-height-adjustable-car-seat-for-kids"
+    "conclusion": "Jovie Car Seat: Height-Adjustable Car Seat for Kids 作为Indiegogo上一款出行/机器人类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "sources": "https://www.indiegogo.com/en/projects/jovie-car-seat/jovie-car-seat-height-adjustable-car-seat-for-kids"
   }
 }

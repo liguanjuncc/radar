@@ -1,0 +1,93 @@
+{
+  "name": "Budget Friendly travel",
+  "cat": "other",
+  "status": "live",
+  "raised": "$398",
+  "heat": 0,
+  "tag": "Every 旅行 app starts 搭载 a destination. Roam智能 starts",
+  "slug": "budget-friendly-travel",
+  "img": "budget-friendly-travel",
+  "platform": "Kickstarter",
+  "region": "美国洛杉矶",
+  "maker": "Kickstarter · 美国洛杉矶",
+  "src": "https://www.kickstarter.com/projects/roamsmarttravel/budget-friendly-travel",
+  "src_label": "Kickstarter",
+  "accent": "104,115,125",
+  "date": "2026-07-14",
+  "ai_native": false,
+  "card_verdict": "一款主打差异化的科技，成败取决于量产交付与市场接受度。",
+  "brief": {
+    "topbar": "Budget Friendly travel · 科技 · Kickstarter",
+    "eyebrow": "Every travel app starts with a destinati",
+    "h1": "Every travel app starts with a destination. RoamSmart starts with your budget, t",
+    "subtitle": "Every travel app starts with a destination. RoamSmart starts with your budget, then tells you where you can afford to go.。Yusef-Andre Wiley 出品，来自 Los Angeles, CA。",
+    "verdict": "众筹达成率 1%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "specs": [
+      [
+        "平台",
+        "Kickstarter"
+      ],
+      [
+        "品类",
+        "應用程式"
+      ],
+      [
+        "地区",
+        "Los Angeles, CA"
+      ]
+    ],
+    "kpis": [
+      [
+        "已筹金额",
+        "$398",
+        "在 Kickstarter 上筹得"
+      ],
+      [
+        "达成率",
+        "1%",
+        "目标 $34,840"
+      ],
+      [
+        "支持者",
+        "2",
+        "名支持者"
+      ],
+      [
+        "状态",
+        "众筹中",
+        ""
+      ]
+    ],
+    "positioning": [
+      "它不是什么：不是一款成熟的消费级科技产品，而是一个众筹阶段的创新项目。",
+      "真正解决的活：Every travel app starts with a destination. RoamSmart starts with your budget, then tells you where you can afford to go。",
+      "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+    ],
+    "why": [
+      [
+        "差异化定位",
+        "Every travel app starts with a destination. RoamSmart starts with your budget, t"
+      ],
+      [
+        "市场验证",
+        "众筹阶段，市场验证中"
+      ],
+      [
+        "团队背景",
+        "Yusef-Andre Wiley 出品，来自 Los Angeles, CA"
+      ]
+    ],
+    "opportunities": [
+      "众筹进行中，需关注后续表现",
+      "支持者数量较少，需观察增长",
+      "若能按时交付并保证品质，可建立早期用户口碑"
+    ],
+    "risks": [
+      "众筹产品交付风险高，量产质量与时间表不确定",
+      "硬件产品的供应链和品控对初创团队挑战巨大",
+      "支持者规模 偏小，市场验证不足"
+    ],
+    "conclusion": "Budget Friendly travel 在 Kickstarter 上以 1% 达成率获得了 2 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "sources": "https://www.kickstarter.com/projects/roamsmarttravel/budget-friendly-travel"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Photo Pro Launch",
+  "cat": "photo",
+  "status": "live",
+  "raised": "$10,000",
+  "heat": 10,
+  "tag": "Help us launch Photo 专业版 与 make it into a 家居 面向 photogr",
+  "slug": "photo-pro-launch",
+  "img": "photo-pro-launch",
+  "platform": "Indiegogo",
+  "region": "海外",
+  "maker": "Indiegogo · Photo Pro",
+  "src": "https://www.indiegogo.com/zh/projects/photo-pro/photo-pro-launch",
+  "src_label": "Indiegogo",
+  "accent": "89,113,135",
+  "date": "2026-12-14",
+  "ai_native": false,
+  "card_verdict": "Indiegogo 众筹中的摄影产品，达成率 60%。",
+  "brief": {
+    "topbar": "Photo Pro Launch by Photo Pro - Indiegog · 摄影 · Indiegogo",
+    "eyebrow": "Help us launch Photo Pro and make it int",
+    "h1": "Photo Pro Launch by Photo Pro - Indiegogo",
+    "subtitle": "Help us launch Photo Pro and make it into a home for photographers in New England and beyond. ",
+    "verdict": "Indiegogo 众筹达成率 60%，已筹 $10,000，35 名支持者。",
+    "specs": [
+      [
+        "平台",
+        "Indiegogo"
+      ],
+      [
+        "品类",
+        ""
+      ],
+      [
+        "创作者",
+        "Photo Pro"
+      ]
+    ],
+    "kpis": [
+      [
+        "已筹金额",
+        "$10,000",
+        "在 Indiegogo 上筹得"
+      ],
+      [
+        "达成率",
+        "60%",
+        "众筹目标"
+      ],
+      [
+        "支持者",
+        "35",
+        "名支持者"
+      ],
+      [
+        "状态",
+        "众筹中",
+        ""
+      ]
+    ],
+    "positioning": [
+      "它不是什么：不是一款成熟的消费级产品，而是 Indiegogo 上的众筹项目。",
+      "真正解决的活：Help us launch Photo Pro and make it into a home for photographers in New England and beyond. 。",
+      "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+    ],
+    "why": [
+      [
+        "差异化定位",
+        "Help us launch Photo Pro and make it into a home for photographers in New Englan"
+      ],
+      [
+        "市场验证",
+        "众筹达成率 60%"
+      ],
+      [
+        "平台背书",
+        "Indiegogo 平台上的创新项目"
+      ]
+    ],
+    "opportunities": [
+      "众筹进行中",
+      "35 名支持者",
+      "若能按时交付，可建立早期用户口碑"
+    ],
+    "risks": [
+      "众筹产品交付风险高，量产质量与时间表不确定",
+      "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
+      "硬件产品的供应链和品控挑战巨大"
+    ],
+    "conclusion": "Photo Pro Launch by Photo Pro  在 Indiegogo 上以 60% 达成率获得了 35 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "sources": "https://www.indiegogo.com/zh/projects/photo-pro/photo-pro-launch"
+  }
+}

@@ -9,25 +9,25 @@
 <title>智能硬件雷达 · Innovative Hardware Radar</title>
 <style>
   :root {
-    --ink: #1a1a1a; --ink-rgb: 26, 26, 26;
-    --muted: #888888; --muted-rgb: 136, 136, 136;
-    --paper: #f5f5f5; --paper-rgb: 245, 245, 245;
+    --ink: #182027; --ink-rgb: 24, 32, 39;
+    --muted: #68737d; --muted-rgb: 104, 115, 125;
+    --paper: #fbfaf7; --paper-rgb: 251, 250, 247;
     --panel: #ffffff; --panel-rgb: 255, 255, 255;
-    --line: #e5e5e5; --line-rgb: 229, 229, 229;
-    --charcoal: #1a1a1a;
-    --amber: #FF6900; --amber-rgb: 255, 105, 0;
-    --sage: #4CAF50; --sage-rgb: 76, 175, 80;
-    --steel: #2196F3; --steel-rgb: 33, 150, 243;
-    --red: #F44336; --red-rgb: 244, 67, 54;
-    --shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    --line: #dad6cb; --line-rgb: 218, 214, 203;
+    --charcoal: #2a2e31;
+    --amber: #b7742d; --amber-rgb: 183, 116, 45;
+    --sage: #6f806e; --sage-rgb: 111, 128, 110;
+    --steel: #597187; --steel-rgb: 89, 113, 135;
+    --red: #a25045; --red-rgb: 162, 80, 69;
+    --shadow: 0 18px 48px rgba(var(--ink-rgb), 0.11);
     --font: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", Arial, sans-serif;
   }
   /* ---- 暗色模式 ---- */
   body.dark {
-    --ink: #f0f0f0; --ink-rgb: 240, 240, 240;
-    --muted: #999999; --muted-rgb: 153, 153, 153;
-    --paper: #121212; --paper-rgb: 18, 18, 18;
-    --panel: #1e1e1e; --panel-rgb: 30, 30, 30;
+    --ink: #e9e5db; --ink-rgb: 233, 229, 219;
+    --muted: #9aa4ac; --muted-rgb: 154, 164, 172;
+    --paper: #14181b; --paper-rgb: 20, 24, 27;
+    --panel: #1c2226; --panel-rgb: 28, 34, 38;
     --line: #333b41; --line-rgb: 51, 59, 65;
     --charcoal: #e9e5db;
     --amber: #d39450; --amber-rgb: 211, 148, 80;
@@ -71,8 +71,8 @@
   .topbar .right { display: flex; align-items: center; gap: 14px; }
   .tag {
     display: inline-flex; align-items: center; min-height: 28px; padding: 3px 12px;
-    border: 1px solid var(--amber); border-radius: 999px;
-    color: var(--amber); font-weight: 700; background: rgba(var(--amber-rgb), 0.08);
+    border: 1px solid rgba(var(--ink-rgb), 0.16); border-radius: 999px;
+    color: var(--ink); font-weight: 700; background: rgba(var(--paper-rgb), 0.75);
     letter-spacing: 0.08em; font-size: 12px;
   }
   .theme-btn {
@@ -105,7 +105,7 @@
     font-size: 13px; font-weight: 650; font-family: inherit; transition: .15s; white-space: nowrap;
   }
   .chip:hover { border-color: rgba(var(--amber-rgb), 0.5); color: var(--ink); }
-  .chip.on { background: var(--amber); color: #fff; border-color: var(--amber); }
+  .chip.on { background: var(--charcoal); color: var(--panel); border-color: var(--charcoal); }
 
   .search {
     display: flex; align-items: center; gap: 8px; padding: 6px 14px;
@@ -171,8 +171,8 @@
     color: #fff; display: inline-flex; align-items: center; gap: 5px;
   }
   .badge-status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,0.9); }
-  .st-live { background: #FF6900; }
-  .st-funded { background: #4CAF50; }
+  .st-live { background: rgba(var(--amber-rgb), 0.95); }
+  .st-funded { background: rgba(var(--sage-rgb), 0.95); }
   .st-upcoming { background: rgba(var(--steel-rgb), 0.95); }
   .st-onsale { background: rgba(var(--muted-rgb), 0.9); }
   .body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
@@ -222,30 +222,27 @@
     <div class="topbar">
       <div class="tag">TEAM RADAR</div>
       <div class="right">
-        <span>仅供小米内部洞察参考 · 持续更新</span>
+        <span>内部选品参考 · 持续更新</span>
         <button class="theme-btn" id="theme" title="切换深浅色">🌙 <span id="theme-label">暗色</span></button>
       </div>
     </div>
     <div class="hero">
       <p class="eyebrow">Innovative Hardware Radar</p>
-      <h1 style="display:flex;align-items:center;gap:20px;">
-        智能硬件雷达
-        <img src="images/logo小米.jpeg" alt="小米" style="height:38px;width:auto;opacity:0.85;">
-      </h1>
-      <p class="lede">每日追踪全球众筹与新发布的新奇智能消费类硬件洞察。可按品类、状态筛选、按热度或时间排序，点任意卡片进入产品简报，不断优化，如有错误多多包涵。</p>
+      <h1>智能硬件雷达</h1>
+      <p class="lede">团队内部追踪全球众筹与新发布的新奇智能硬件，重点品类<strong>摄影</strong>、<strong>打印</strong>与<strong>手工</strong>。可按品类、状态筛选，按热度或时间排序，点任意卡片进入产品简报。</p>
     </div>
     <div class="toolbar">
       <div class="fgroup">
         <span class="lbl">品类</span>
         <button class="chip on" data-f="cat" data-v="all">全部</button>
         <button class="chip" data-f="cat" data-v="photo">📷 摄影</button>
-        <button class="chip" data-f="cat" data-v="diy">🔧 DIY</button>
+        <button class="chip" data-f="cat" data-v="print">🖨️ 打印</button>
+        <button class="chip" data-f="cat" data-v="craft">✂️ 手工</button>
         <button class="chip" data-f="cat" data-v="audio">🎧 音频</button>
         <button class="chip" data-f="cat" data-v="wearable">⌚ 穿戴</button>
         <button class="chip" data-f="cat" data-v="smarthome">🏠 智能家居</button>
         <button class="chip" data-f="cat" data-v="mobility">🛴 出行</button>
         <button class="chip" data-f="cat" data-v="health">💊 健康</button>
-        <button class="chip" data-f="cat" data-v="sport">⚽ 运动</button>
         <button class="chip" data-f="cat" data-v="gaming">🎮 游戏</button>
         <button class="chip" data-f="cat" data-v="other">📦 其他</button>
         <button class="chip" data-f="cat" data-v="ai">🤖 AI</button>
@@ -281,8 +278,8 @@
   <div class="loader hidden" id="loader">加载更多…</div>
 
   <div class="footer">
-    <div>数据来源：Kickstarter / Indiegogo / Makuake / 摩点 等公开报道 · <span id="updated-at">更新时间：加载中</span></div>
-    <div>仅供小米内部洞察参考 · 众筹有交付风险，下单前请看实拍</div>
+    <div>数据来源：Kickstarter / Indiegogo / Makuake / Wadiz 等公开报道 · <span id="updated-at">更新时间：加载中</span></div>
+    <div>内部选品参考 · 众筹有交付风险，下单前请看实拍</div>
   </div>
 
 </div>
@@ -294,9 +291,9 @@ let PRODUCTS = [];
 /* ===== 渲染与交互 ===== */
 
 const CAT = {
-  photo:"📷 摄影", diy:"🔧 DIY", craft:"🔧 DIY", print:"🔧 DIY", audio:"🎧 音频",
+  photo:"📷 摄影", print:"🖨️ 打印", craft:"✂️ 手工", audio:"🎧 音频",
   wearable:"⌚ 穿戴", smarthome:"🏠 智能家居", mobility:"🛴 出行",
-  health:"💊 健康", sport:"⚽ 运动", gaming:"🎮 游戏", other:"📦 其他"
+  health:"💊 健康", gaming:"🎮 游戏", other:"📦 其他"
 };
 
 // 品类占位 svg 缓存：cat → { svgText, pending: [elements] }
@@ -350,7 +347,7 @@ board.addEventListener('click', e => {
   if (card) e.preventDefault();
 });
 
-const PAGE_SIZE = 50;
+const PAGE_SIZE = 9;
 let renderedList = [];
 let renderedCount = 0;
 let renderedDates = new Set();

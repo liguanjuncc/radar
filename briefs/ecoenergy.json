@@ -1,0 +1,72 @@
+{
+  "name": "EcoEnergy",
+  "cat": "mobility",
+  "slug": "ecoenergy",
+  "img": "ecoenergy",
+  "accent": "89,91,179",
+  "src": "https://www.kickstarter.com/projects/ecoenergy/ecoenergy",
+  "src_label": "Kickstarter",
+  "brief": {
+    "topbar": "EcoEnergy · 出行/机器人 · Kickstarter",
+    "eyebrow": "出行/机器人 · Pouria Mahmoudi",
+    "h1": "EcoEnergy",
+    "subtitle": "创作者：Pouria Mahmoudi",
+    "verdict": "一款新上线的出行/机器人，早期数据尚在积累中。",
+    "specs": [
+      [
+        "品类",
+        "出行/机器人"
+      ],
+      [
+        "平台",
+        "Kickstarter"
+      ],
+      [
+        "状态",
+        "众筹中"
+      ],
+      [
+        "资金",
+        "--"
+      ]
+    ],
+    "kpis": [
+      [
+        "热度指数",
+        "15",
+        "早期阶段"
+      ]
+    ],
+    "positioning": [
+      "标准化消费电子产品 / 大厂成熟产品线",
+      "创作者：Pouria Mahmoudi",
+      "Kickstarter 同类硬件项目 + 已有市场竞品"
+    ],
+    "why": [
+      [
+        "窗口期机会",
+        "项目仍在众筹中，可及时追踪数据变化和社区反馈。"
+      ],
+      [
+        "创新设计",
+        "出行/机器人领域的创新尝试，具备差异化竞争潜力。"
+      ],
+      [
+        "众筹背书",
+        "Kickstarter平台验证过的产品概念，降低早期决策风险。"
+      ]
+    ],
+    "opportunities": [
+      "作为新上线项目，通过差异化定位和精准营销有机会获得早期用户认可。",
+      "出行/机器人赛道持续增长，用户对新形态硬件接受度不断提升。",
+      "众筹正在进行中，数据走势可实时观测，为决策提供动态依据。"
+    ],
+    "risks": [
+      "尚未获得显著资金支持，产品概念的市场验证不足，需谨慎评估。",
+      "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
+      "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
+    ],
+    "conclusion": "EcoEnergy 作为Kickstarter上一款出行/机器人类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "sources": "https://www.kickstarter.com/projects/ecoenergy/ecoenergy"
+  }
+}

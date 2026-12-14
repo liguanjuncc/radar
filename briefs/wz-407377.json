@@ -1,6 +1,6 @@
 {
-  "name": "XTPE，夏日限定，专为品味生活打造的瑜伽垫",
-  "cat": "sport",
+  "name": "wadiz",
+  "cat": "other",
   "status": "live",
   "raised": "₩0",
   "heat": 0,
@@ -13,15 +13,15 @@
   "src": "https://www.wadiz.kr/funding/407377",
   "src_label": "Wadiz",
   "accent": "89,113,135",
-  "date": "2026-07-01",
+  "date": "2026-07-12",
   "ai_native": false,
-  "card_verdict": "Wadiz 众筹中的韩国科技产品，达成率 39%。",
+  "card_verdict": "Wadiz 众筹中的韩国科技产品，达成率 0%。",
   "brief": {
-    "topbar": "XTPE，夏日限定，专为品味生活打造的瑜伽垫 · 科技 · Wadiz",
+    "topbar": "wadiz · 科技 · Wadiz",
     "eyebrow": "唯有在 Wadiz，才能邂逅亚洲最具创新的产品与创作者。",
-    "h1": "XTPE，夏日限定，专为品味生活打造的瑜伽垫",
+    "h1": "wadiz",
     "subtitle": "唯有在 Wadiz，才能邂逅亚洲最具创新的产品与创作者。",
-    "verdict": "Wadiz 众筹达成率 39%，已筹 ₩0，0 名支持者。",
+    "verdict": "Wadiz 众筹达成率 0%，已筹 ₩0，0 名支持者。",
     "specs": [
       [
         "平台",
@@ -44,7 +44,7 @@
       ],
       [
         "达成率",
-        "39%",
+        "0%",
         "众筹目标"
       ],
       [
@@ -70,7 +70,7 @@
       ],
       [
         "市场验证",
-        "众筹达成率 39%"
+        "众筹阶段"
       ],
       [
         "韩国品质",
@@ -87,7 +87,7 @@
       "跨境购买的物流和售后保障问题",
       "韩元汇率波动可能影响最终价格"
     ],
-    "conclusion": "XTPE，夏日限定，专为品味生活打造的瑜伽垫 在 Wadiz 上以 39% 达成率获得了 0 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "wadiz 在 Wadiz 上以 0% 达成率获得了 0 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
     "sources": "https://www.wadiz.kr/funding/407377"
   }
 }

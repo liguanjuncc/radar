@@ -1,0 +1,653 @@
+[
+  {
+    "name": "RetroPilot – ESP32-S3 Gaming & Wireless Controller",
+    "cat": "gaming",
+    "status": "live",
+    "raised": "€302",
+    "heat": 0,
+    "tag": "动力ed by ESP32-S3-WROOM-1 | LCD 显示屏 | Wi-Fi | Bluetoot",
+    "slug": "retropilot-esp32-s3-gaming-and-wireless-controller",
+    "img": "images/retropilot-esp32-s3-gaming-and-wireless-controller.jpg",
+    "platform": "Kickstarter",
+    "region": "德国柏林",
+    "maker": "Kickstarter · 德国柏林",
+    "src": "https://www.kickstarter.com/projects/tinycore/retropilot-esp32-s3-gaming-and-wireless-controller",
+    "src_label": "Kickstarter",
+    "accent": "104,115,125",
+    "date": "2026-08-19",
+    "ai_native": false,
+    "card_verdict": "一款主打差异化的游戏，成败取决于量产交付与市场接受度。",
+    "brief": {
+      "topbar": "RetroPilot – ESP32-S3 Gaming & Wireless Controller · 游戏 · Kickstarter",
+      "eyebrow": "Powered by ESP32-S3-WROOM-1",
+      "h1": "Powered by ESP32-S3-WROOM-1 | LCD Display | Wi-Fi | Bluetooth | Open Source | US",
+      "subtitle": "Powered by ESP32-S3-WROOM-1 | LCD Display | Wi-Fi | Bluetooth | Open Source | USB-C。TinyCore 出品，来自 Berlin, Germany。",
+      "verdict": "众筹达成率 41%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+      "specs": [
+        [
+          "平台",
+          "Kickstarter"
+        ],
+        [
+          "品类",
+          "電子類 DIY"
+        ],
+        [
+          "地区",
+          "Berlin, Germany"
+        ]
+      ],
+      "kpis": [
+        [
+          "已筹金额",
+          "€302",
+          "在 Kickstarter 上筹得"
+        ],
+        [
+          "达成率",
+          "41%",
+          "目标 €721"
+        ],
+        [
+          "支持者",
+          "5",
+          "名支持者"
+        ],
+        [
+          "状态",
+          "众筹中",
+          ""
+        ]
+      ],
+      "positioning": [
+        "它不是什么：不是一款成熟的消费级游戏产品，而是一个众筹阶段的创新项目。",
+        "真正解决的活：Powered by ESP32-S3-WROOM-1 | LCD Display | Wi-Fi | Bluetooth | Open Source | USB-C。",
+        "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+      ],
+      "why": [
+        [
+          "差异化定位",
+          "Powered by ESP32-S3-WROOM-1 | LCD Display | Wi-Fi | Bluetooth | Open Source | US"
+        ],
+        [
+          "市场验证",
+          "众筹阶段，市场验证中"
+        ],
+        [
+          "团队背景",
+          "TinyCore 出品，来自 Berlin, Germany"
+        ]
+      ],
+      "opportunities": [
+        "众筹进行中，需关注后续表现",
+        "支持者数量较少，需观察增长",
+        "若能按时交付并保证品质，可建立早期用户口碑"
+      ],
+      "risks": [
+        "众筹产品交付风险高，量产质量与时间表不确定",
+        "硬件产品的供应链和品控对初创团队挑战巨大",
+        "支持者规模 偏小，市场验证不足"
+      ],
+      "conclusion": "RetroPilot – ESP32-S3 Gaming & Wireless Controller 在 Kickstarter 上以 41% 达成率获得了 5 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+      "sources": "https://www.kickstarter.com/projects/tinycore/retropilot-esp32-s3-gaming-and-wireless-controller"
+    }
+  },
+  {
+    "name": "Nimbo X1：World’s Lightest SiC Color Display AR Glasses",
+    "cat": "wearable",
+    "status": "live",
+    "raised": "$20,198",
+    "heat": 20,
+    "tag": "49g 极致 Light｜Full Color 显示屏｜Micro LED｜OPEN SDK｜Silico",
+    "slug": "nimbo-x1-worlds-lightest-sic-color-display-ar-glasses",
+    "img": "images/nimbo-x1-worlds-lightest-sic-color-display-ar-glasses.jpg",
+    "platform": "Kickstarter",
+    "region": "中国香港",
+    "maker": "Kickstarter · 中国香港",
+    "src": "https://www.kickstarter.com/projects/nimbopearl/nimbo-x1-worlds-lightest-sic-color-display-ar-glasses",
+    "src_label": "Kickstarter",
+    "accent": "183,116,45",
+    "date": "2026-08-19",
+    "ai_native": true,
+    "card_verdict": "一款主打差异化的穿戴，成败取决于量产交付与市场接受度。",
+    "brief": {
+      "topbar": "Nimbo X1：World’s Lightest SiC Color Display AR Glasses · 穿戴 · Kickstarter",
+      "eyebrow": "49g Ultra Light｜Full Color Display｜Micro",
+      "h1": "49g Ultra Light｜Full Color Display｜Micro LED｜OPEN SDK｜Silicon Carbide Waveguide｜",
+      "subtitle": "49g Ultra Light｜Full Color Display｜Micro LED｜OPEN SDK｜Silicon Carbide Waveguide｜All Day Battery｜AI-Powered｜GPS｜AI Translation。Nimbopearl 出品，来自 Hong Kong, Hong Kong。",
+      "verdict": "众筹达成率 25%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+      "specs": [
+        [
+          "平台",
+          "Kickstarter"
+        ],
+        [
+          "品类",
+          "穿戴式裝置"
+        ],
+        [
+          "地区",
+          "Hong Kong, Hong Kong"
+        ]
+      ],
+      "kpis": [
+        [
+          "已筹金额",
+          "$20,198",
+          "在 Kickstarter 上筹得"
+        ],
+        [
+          "达成率",
+          "25%",
+          "目标 $80,000"
+        ],
+        [
+          "支持者",
+          "2",
+          "名支持者"
+        ],
+        [
+          "状态",
+          "众筹中",
+          ""
+        ]
+      ],
+      "positioning": [
+        "它不是什么：不是一款成熟的消费级穿戴产品，而是一个众筹阶段的创新项目。",
+        "真正解决的活：49g Ultra Light｜Full Color Display｜Micro LED｜OPEN SDK｜Silicon Carbide Waveguide｜All Day Battery｜AI-Powered｜GPS｜AI Transl。",
+        "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+      ],
+      "why": [
+        [
+          "差异化定位",
+          "49g Ultra Light｜Full Color Display｜Micro LED｜OPEN SDK｜Silicon Carbide Waveguide｜"
+        ],
+        [
+          "市场验证",
+          "众筹阶段，市场验证中"
+        ],
+        [
+          "团队背景",
+          "Nimbopearl 出品，来自 Hong Kong, Hong Kong"
+        ]
+      ],
+      "opportunities": [
+        "众筹进行中，需关注后续表现",
+        "支持者数量较少，需观察增长",
+        "若能按时交付并保证品质，可建立早期用户口碑"
+      ],
+      "risks": [
+        "众筹产品交付风险高，量产质量与时间表不确定",
+        "硬件产品的供应链和品控对初创团队挑战巨大",
+        "支持者规模 偏小，市场验证不足"
+      ],
+      "conclusion": "Nimbo X1：World’s Lightest SiC Color Display AR Glasses 在 Kickstarter 上以 25% 达成率获得了 2 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+      "sources": "https://www.kickstarter.com/projects/nimbopearl/nimbo-x1-worlds-lightest-sic-color-display-ar-glasses"
+    }
+  },
+  {
+    "name": "LumiMask - The Expandable Enclosure System For EufyMake E1",
+    "cat": "diy",
+    "status": "live",
+    "raised": "£2,124",
+    "heat": 2,
+    "tag": "Reduce odor 与 紫外线 light leakage while keeping your workspac",
+    "slug": "lumimask-the-expandable-enclosure-system-for-eufymake-e1",
+    "img": "images/lumimask-the-expandable-enclosure-system-for-eufymake-e1.jpg",
+    "platform": "Kickstarter",
+    "region": "英国",
+    "maker": "Kickstarter · 英国",
+    "src": "https://www.kickstarter.com/projects/lumimask/lumimask-the-expandable-enclosure-system-for-eufymake-e1",
+    "src_label": "Kickstarter",
+    "accent": "104,115,125",
+    "date": "2026-08-19",
+    "ai_native": false,
+    "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+    "brief": {
+      "topbar": "LumiMask - The Expandable Enclosure System For EufyMake E1 · DIY · Kickstarter",
+      "eyebrow": "Reduce odor and UV light leakage while k",
+      "h1": "Reduce odor and UV light leakage while keeping your workspace free from bulky en",
+      "subtitle": "Reduce odor and UV light leakage while keeping your workspace free from bulky enclosures.。X05 Labs 出品，来自 Fulbeck, UK。",
+      "verdict": "众筹达成率 114%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+      "specs": [
+        [
+          "平台",
+          "Kickstarter"
+        ],
+        [
+          "品类",
+          "3D 列印"
+        ],
+        [
+          "地区",
+          "Fulbeck, UK"
+        ]
+      ],
+      "kpis": [
+        [
+          "已筹金额",
+          "£2,124",
+          "在 Kickstarter 上筹得"
+        ],
+        [
+          "达成率",
+          "114%",
+          "目标 £1,850"
+        ],
+        [
+          "支持者",
+          "7",
+          "名支持者"
+        ],
+        [
+          "状态",
+          "众筹中",
+          ""
+        ]
+      ],
+      "positioning": [
+        "它不是什么：不是一款成熟的消费级DIY产品，而是一个众筹阶段的创新项目。",
+        "真正解决的活：Reduce odor and UV light leakage while keeping your workspace free from bulky enclosures.。",
+        "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+      ],
+      "why": [
+        [
+          "差异化定位",
+          "Reduce odor and UV light leakage while keeping your workspace free from bulky en"
+        ],
+        [
+          "市场验证",
+          "众筹达成率 114%，市场兴趣得到验证"
+        ],
+        [
+          "团队背景",
+          "X05 Labs 出品，来自 Fulbeck, UK"
+        ]
+      ],
+      "opportunities": [
+        "众筹达成率 114%，市场需求得到初步验证",
+        "支持者数量较少，需观察增长",
+        "若能按时交付并保证品质，可建立早期用户口碑"
+      ],
+      "risks": [
+        "众筹产品交付风险高，量产质量与时间表不确定",
+        "硬件产品的供应链和品控对初创团队挑战巨大",
+        "支持者规模 偏小，市场验证不足"
+      ],
+      "conclusion": "LumiMask - The Expandable Enclosure System For EufyMake E1 在 Kickstarter 上以 114% 达成率获得了 7 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+      "sources": "https://www.kickstarter.com/projects/lumimask/lumimask-the-expandable-enclosure-system-for-eufymake-e1"
+    }
+  },
+  {
+    "name": "Seratone: Studio-Quality Karaoke With Your Existing Speakers",
+    "cat": "audio",
+    "status": "live",
+    "raised": "$120,926",
+    "heat": 100,
+    "tag": "音箱 专业版tection | Real-time Mixing 与 Maste戒指 | Zero L",
+    "slug": "seratone-karaoke-studio-quality-with-your-existing-speakers",
+    "img": "images/seratone-karaoke-studio-quality-with-your-existing-speakers.jpg",
+    "platform": "Kickstarter",
+    "region": "Delaware, OH",
+    "maker": "Kickstarter · Delaware, OH",
+    "src": "https://www.kickstarter.com/projects/seratone/seratone-karaoke-studio-quality-with-your-existing-speakers",
+    "src_label": "Kickstarter",
+    "accent": "89,113,135",
+    "date": "2026-08-19",
+    "ai_native": false,
+    "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+    "brief": {
+      "topbar": "Seratone: Studio-Quality Karaoke With Your Existing Speakers · 音频 · Kickstarter",
+      "eyebrow": "Speaker Protection",
+      "h1": "Speaker Protection | Real-time Mixing and Mastering | Zero Latency | Plug-and-Pl",
+      "subtitle": "Speaker Protection | Real-time Mixing and Mastering | Zero Latency | Plug-and-Play| Use Your Home Speakers | Sound Like a Pro。Jean-Pierre Villeneuve 出品，来自 Delaware, OH。",
+      "verdict": "众筹达成率 1209%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+      "specs": [
+        [
+          "平台",
+          "Kickstarter"
+        ],
+        [
+          "品类",
+          "聲音"
+        ],
+        [
+          "地区",
+          "Delaware, OH"
+        ]
+      ],
+      "kpis": [
+        [
+          "已筹金额",
+          "$120,926",
+          "在 Kickstarter 上筹得"
+        ],
+        [
+          "达成率",
+          "1,209%",
+          "目标 $10,000"
+        ],
+        [
+          "支持者",
+          "313",
+          "名支持者"
+        ],
+        [
+          "状态",
+          "众筹中",
+          ""
+        ]
+      ],
+      "positioning": [
+        "它不是什么：不是一款成熟的消费级音频产品，而是一个众筹阶段的创新项目。",
+        "真正解决的活：Speaker Protection | Real-time Mixing and Mastering | Zero Latency | Plug-and-Play| Use Your Home Speakers | Sound Like 。",
+        "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+      ],
+      "why": [
+        [
+          "差异化定位",
+          "Speaker Protection | Real-time Mixing and Mastering | Zero Latency | Plug-and-Pl"
+        ],
+        [
+          "市场验证",
+          "众筹达成率 1209%，市场兴趣得到验证"
+        ],
+        [
+          "团队背景",
+          "Jean-Pierre Villeneuve 出品，来自 Delaware, OH"
+        ]
+      ],
+      "opportunities": [
+        "众筹达成率 1209%，市场需求得到初步验证",
+        "313 名支持者显示了一定的市场热度",
+        "若能按时交付并保证品质，可建立早期用户口碑"
+      ],
+      "risks": [
+        "众筹产品交付风险高，量产质量与时间表不确定",
+        "硬件产品的供应链和品控对初创团队挑战巨大",
+        "支持者规模 尚可，但仍需观察"
+      ],
+      "conclusion": "Seratone: Studio-Quality Karaoke With Your Existing Speakers 在 Kickstarter 上以 1209% 达成率获得了 313 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+      "sources": "https://www.kickstarter.com/projects/seratone/seratone-karaoke-studio-quality-with-your-existing-speakers"
+    }
+  },
+  {
+    "name": "Millie Bot – The Open-Source 3D-Printed AI Robot",
+    "cat": "diy",
+    "status": "live",
+    "raised": "$0",
+    "heat": 0,
+    "tag": "Designed 面向 makers, developers, educators, 与 机器人ics ent",
+    "slug": "millie-bot-the-open-source-3d-printed-ai-robot",
+    "img": "images/millie-bot-the-open-source-3d-printed-ai-robot.jpg",
+    "platform": "Kickstarter",
+    "region": "Palm Springs, CA",
+    "maker": "Kickstarter · Palm Springs, CA",
+    "src": "https://www.kickstarter.com/projects/dream-cloud/millie-bot-the-open-source-3d-printed-ai-robot",
+    "src_label": "Kickstarter",
+    "accent": "104,115,125",
+    "date": "2026-08-19",
+    "ai_native": true,
+    "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+    "brief": {
+      "topbar": "Millie Bot – The Open-Source 3D-Printed AI Robot · DIY · Kickstarter",
+      "eyebrow": "Designed for makers, developers, educato",
+      "h1": "Designed for makers, developers, educators, and robotics enthusiasts.",
+      "subtitle": "Designed for makers, developers, educators, and robotics enthusiasts.。Dream Cloud 出品，来自 Palm Springs, CA。",
+      "verdict": "众筹达成率 0%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+      "specs": [
+        [
+          "平台",
+          "Kickstarter"
+        ],
+        [
+          "品类",
+          "機器人"
+        ],
+        [
+          "地区",
+          "Palm Springs, CA"
+        ]
+      ],
+      "kpis": [
+        [
+          "已筹金额",
+          "$0",
+          "在 Kickstarter 上筹得"
+        ],
+        [
+          "达成率",
+          "0%",
+          "目标 $9,998"
+        ],
+        [
+          "支持者",
+          "0",
+          "名支持者"
+        ],
+        [
+          "状态",
+          "众筹中",
+          ""
+        ]
+      ],
+      "positioning": [
+        "它不是什么：不是一款成熟的消费级DIY产品，而是一个众筹阶段的创新项目。",
+        "真正解决的活：Designed for makers, developers, educators, and robotics enthusiasts.。",
+        "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+      ],
+      "why": [
+        [
+          "差异化定位",
+          "Designed for makers, developers, educators, and robotics enthusiasts."
+        ],
+        [
+          "市场验证",
+          "众筹阶段，市场验证中"
+        ],
+        [
+          "团队背景",
+          "Dream Cloud 出品，来自 Palm Springs, CA"
+        ]
+      ],
+      "opportunities": [
+        "众筹进行中，需关注后续表现",
+        "支持者数量较少，需观察增长",
+        "若能按时交付并保证品质，可建立早期用户口碑"
+      ],
+      "risks": [
+        "众筹产品交付风险高，量产质量与时间表不确定",
+        "硬件产品的供应链和品控对初创团队挑战巨大",
+        "支持者规模 偏小，市场验证不足"
+      ],
+      "conclusion": "Millie Bot – The Open-Source 3D-Printed AI Robot 在 Kickstarter 上以 0% 达成率获得了 0 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+      "sources": "https://www.kickstarter.com/projects/dream-cloud/millie-bot-the-open-source-3d-printed-ai-robot"
+    }
+  },
+  {
+    "name": "PlutoPAD: Open-Source Wireless Controller",
+    "cat": "gaming",
+    "status": "live",
+    "raised": "$156",
+    "heat": 0,
+    "tag": "A Do-It-Yourself 蓝牙 & Wi-Fi 无线 PCB 控制ler f",
+    "slug": "plutopad",
+    "img": "images/plutopad.jpg",
+    "platform": "Kickstarter",
+    "region": "Newcastle, AU",
+    "maker": "Kickstarter · Newcastle, AU",
+    "src": "https://www.kickstarter.com/projects/plutolabs/plutopad",
+    "src_label": "Kickstarter",
+    "accent": "104,115,125",
+    "date": "2026-08-19",
+    "ai_native": false,
+    "card_verdict": "一款主打差异化的游戏，成败取决于量产交付与市场接受度。",
+    "brief": {
+      "topbar": "PlutoPAD: Open-Source Wireless Controller · 游戏 · Kickstarter",
+      "eyebrow": "A Do-It-Yourself Bluetooth & Wi-Fi Wirel",
+      "h1": "A Do-It-Yourself Bluetooth & Wi-Fi Wireless PCB Controller for Everyone.",
+      "subtitle": "A Do-It-Yourself Bluetooth & Wi-Fi Wireless PCB Controller for Everyone.。plutolabs 出品，来自 Newcastle, AU。",
+      "verdict": "众筹达成率 1%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+      "specs": [
+        [
+          "平台",
+          "Kickstarter"
+        ],
+        [
+          "品类",
+          "電子類 DIY"
+        ],
+        [
+          "地区",
+          "Newcastle, AU"
+        ]
+      ],
+      "kpis": [
+        [
+          "已筹金额",
+          "$156",
+          "在 Kickstarter 上筹得"
+        ],
+        [
+          "达成率",
+          "1%",
+          "目标 $15,000"
+        ],
+        [
+          "支持者",
+          "2",
+          "名支持者"
+        ],
+        [
+          "状态",
+          "众筹中",
+          ""
+        ]
+      ],
+      "positioning": [
+        "它不是什么：不是一款成熟的消费级游戏产品，而是一个众筹阶段的创新项目。",
+        "真正解决的活：A Do-It-Yourself Bluetooth & Wi-Fi Wireless PCB Controller for Everyone.。",
+        "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+      ],
+      "why": [
+        [
+          "差异化定位",
+          "A Do-It-Yourself Bluetooth & Wi-Fi Wireless PCB Controller for Everyone."
+        ],
+        [
+          "市场验证",
+          "众筹阶段，市场验证中"
+        ],
+        [
+          "团队背景",
+          "plutolabs 出品，来自 Newcastle, AU"
+        ]
+      ],
+      "opportunities": [
+        "众筹进行中，需关注后续表现",
+        "支持者数量较少，需观察增长",
+        "若能按时交付并保证品质，可建立早期用户口碑"
+      ],
+      "risks": [
+        "众筹产品交付风险高，量产质量与时间表不确定",
+        "硬件产品的供应链和品控对初创团队挑战巨大",
+        "支持者规模 偏小，市场验证不足"
+      ],
+      "conclusion": "PlutoPAD: Open-Source Wireless Controller 在 Kickstarter 上以 1% 达成率获得了 2 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+      "sources": "https://www.kickstarter.com/projects/plutolabs/plutopad"
+    }
+  },
+  {
+    "name": "高輝度影像美新境地超短焦点4K RGB投影仪",
+    "cat": "other",
+    "status": "live",
+    "raised": "¥213,435,000",
+    "heat": 100,
+    "tag": "Aetherion壁数cm距離設置80〜2004K大画面投写65比100显示面積約2.37倍120約3.41倍限ー迫力没",
+    "slug": "awol-vision-aetherion",
+    "img": "images/awol-vision-aetherion.jpg",
+    "platform": "Makuake",
+    "region": "日本",
+    "maker": "Makuake · 日本",
+    "src": "https://www.makuake.com/project/awol-vision-aetherion/",
+    "src_label": "Makuake",
+    "accent": "89,113,135",
+    "date": "2026-08-19",
+    "ai_native": false,
+    "card_verdict": "Makuake 众筹中的日本科技产品，达成率 21343%。",
+    "brief": {
+      "topbar": "高輝度影像美新境地超短焦点4K RGB投影仪｜Aetheri · 科技 · Makuake",
+      "eyebrow": "Aetherion壁数cm距離設置80〜2004K大画面投写65比100显示面積",
+      "h1": "高輝度影像美新境地超短焦点4K RGB投影仪｜Aetherion",
+      "subtitle": "Aetherion壁数cm距離設置80〜2004K大画面投写65比100显示面積約2.37倍120約3.41倍限ー迫力没入感影像体験楽※投写比設置距離詳知方FAQ投写距離ーー利用100超大型",
+      "verdict": "Makuake 众筹达成率 21343%，已筹 ¥213,435,000，524 名支持者。",
+      "specs": [
+        [
+          "平台",
+          "Makuake"
+        ],
+        [
+          "地区",
+          "日本"
+        ],
+        [
+          "货币",
+          "日元"
+        ]
+      ],
+      "kpis": [
+        [
+          "已筹金额",
+          "¥213,435,000",
+          "在 Makuake 上筹得"
+        ],
+        [
+          "达成率",
+          "21343%",
+          "众筹目标"
+        ],
+        [
+          "支持者",
+          "524",
+          "名支持者"
+        ],
+        [
+          "状态",
+          "众筹中",
+          ""
+        ]
+      ],
+      "positioning": [
+        "它不是什么：不是一款成熟的消费级产品，而是 Makuake 上的众筹项目。",
+        "真正解决的活：Aetherion壁数cm距離設置80〜2004K大画面投写65比100显示面積約2.37倍120約3.41倍限ー迫力没入感影像体験楽※投写比設置距離詳知方FAQ投写距離ーー利用100超大型。",
+        "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+      ],
+      "why": [
+        [
+          "差异化定位",
+          "Aetherion壁数cm距離設置80〜2004K大画面投写65比100显示面積約2.37倍120約3.41倍限ー迫力没入感影像体験楽※投写比設置距離詳知方FA"
+        ],
+        [
+          "市场验证",
+          "众筹达成率 21343%"
+        ],
+        [
+          "日本品质",
+          "Makuake 平台上的日本创新项目"
+        ]
+      ],
+      "opportunities": [
+        "众筹达成率 21343%，市场需求得到初步验证",
+        "524 名支持者",
+        "日本制造品质背书"
+      ],
+      "risks": [
+        "众筹产品交付风险高，量产质量与时间表不确定",
+        "跨境购买的物流和售后保障问题",
+        "日元汇率波动可能影响最终价格"
+      ],
+      "conclusion": "高輝度影像美新境地超短焦点4K RGB投影仪｜Aetheri 在 Makuake 上以 21343% 达成率获得了 524 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+      "sources": "https://www.makuake.com/project/awol-vision-aetherion/"
+    }
+  }
+]

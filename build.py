@@ -33,28 +33,76 @@ CAT_CN = {"photo":"摄影","diy":"DIY","craft":"DIY","print":"DIY","audio":"音�
           "health":"健康","gaming":"游戏","sport":"运动","other":"科技"}
 
 
+def _wait_for_network(timeout=60):
+    """Wait for network connectivity before scraping. Returns True if connected."""
+    import socket
+    hosts = [("www.google.com", 443), ("www.kickstarter.com", 443), ("www.makuake.com", 443)]
+    deadline = time.time() + timeout
+    while time.time() < deadline:
+        for host, port in hosts:
+            try:
+                socket.create_connection((host, port), timeout=5).close()
+                print(f"  Network OK (connected to {host})")
+                return True
+            except:
+                pass
+        print(f"  Network not ready, waiting 10s...")
+        time.sleep(10)
+    print("  Network timeout, proceeding anyway...")
+    return False
+
+
+def _ensure_server():
+    """Start HTTP server on port 8765 if not already running."""
+    import socket, subprocess
+    sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    try:
+        sock.connect(("127.0.0.1", 8765))
+        sock.close()
+        return  # Server already running
+    except:
+        pass
+    # Start server in background
+    subprocess.Popen(
+        [sys.executable, "-m", "http.server", "8765", "--bind", "0.0.0.0", "--directory", RADAR_DIR],
+        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
+    )
+    print("  HTTP server started on port 8765")
+
+
 def build(urls=None, auto_igg=False, auto_ks=False, auto_mk=False, auto_wz=False):
     for d in ["data","briefs","images"]:
         os.makedirs(os.path.join(RADAR_DIR, d), exist_ok=True)
     _ensure_html()
 
+    # Wait for network before scraping
+    if auto_igg or auto_ks or auto_mk or auto_wz:
+        print("=== Checking network connectivity ===")
+        _wait_for_network()
+
     # Auto-discover URLs
     all_urls = list(urls or [])
     with sync_playwright() as p:
-        br = p.chromium.launch(headless=True, args=["--disable-blink-features=AutomationControlled"])
+        br = p.chromium.launch(headless=True, args=["--disable-blink-features=AutomationControlled", "--ignore-certificate-errors"])
 
         if auto_igg or auto_ks or auto_mk or auto_wz:
-            ctx = br.new_context(user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36", viewport={"width":1440,"height":900}, locale="zh-CN")
+            ctx = br.new_context(user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36", viewport={"width":1440,"height":900}, locale="zh-CN", ignore_https_errors=True)
             if auto_igg:
-                print("=== Discovering Indiegogo tech projects ===")
-                igg_urls = _discover_igg(ctx)
-                all_urls.extend(igg_urls)
-                print(f"  Found {len(igg_urls)} Indiegogo projects")
+                try:
+                    print("=== Discovering Indiegogo tech projects ===")
+                    igg_urls = _discover_igg(ctx)
+                    all_urls.extend(igg_urls)
+                    print(f"  Found {len(igg_urls)} Indiegogo projects")
+                except Exception as e:
+                    print(f"  Indiegogo discovery failed: {e}")
             if auto_ks:
-                print("=== Discovering Kickstarter tech projects ===")
-                ks_urls = _discover_ks(ctx)
-                all_urls.extend(ks_urls)
-                print(f"  Found {len(ks_urls)} Kickstarter projects")
+                try:
+                    print("=== Discovering Kickstarter tech projects ===")
+                    ks_urls = _discover_ks(ctx)
+                    all_urls.extend(ks_urls)
+                    print(f"  Found {len(ks_urls)} Kickstarter projects")
+                except Exception as e:
+                    print(f"  Kickstarter discovery failed: {e}")
             if auto_mk:
                 try:
                     print("=== Discovering Makuake tech projects ===")
@@ -81,7 +129,7 @@ def build(urls=None, auto_igg=False, auto_ks=False, auto_mk=False, auto_wz=False
             elif "indiegogo" in url: platform = "Indiegogo"
             else: platform = "Kickstarter"
             print(f"\n[{i+1}/{len(all_urls)}] [{platform}] {url.split('/')[-1][:60]}")
-            ctx = br.new_context(user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36", viewport={"width":1440,"height":900}, locale="zh-CN")
+            ctx = br.new_context(user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36", viewport={"width":1440,"height":900}, locale="zh-CN", ignore_https_errors=True)
             try:
                 if "wadiz" in url:
                     prod = _scrape_wz(ctx, url)
@@ -92,6 +140,10 @@ def build(urls=None, auto_igg=False, auto_ks=False, auto_mk=False, auto_wz=False
                 else:
                     prod = _scrape_ks(ctx, url)
                 if prod:
+                    # Filter: skip non-live Kickstarter projects
+                    if platform == "Kickstarter" and prod.get("status") != "live":
+                        print(f"  SKIP: not live (status={prod.get('status')})")
+                        continue
                     # Filter: only consumer hardware
                     hw_name = prod.get("name", "")
                     hw_tag = prod.get("tag", "")
@@ -102,7 +154,7 @@ def build(urls=None, auto_igg=False, auto_ks=False, auto_mk=False, auto_wz=False
                     products.append(prod)
                     print(f"  OK: {prod['name'][:50]}")
                 else:
-                    print(f"  SKIP")
+                    print(f"  SKIP (no data)")
             except Exception as e:
                 print(f"  FAIL: {e}")
             ctx.close()
@@ -135,18 +187,31 @@ def build(urls=None, auto_igg=False, auto_ks=False, auto_mk=False, auto_wz=False
 
     with open(pp, "w") as f:
         json.dump(existing, f, ensure_ascii=False, indent=2)
+
+    # Update run timestamp (frontend shows this as 更新时间)
+    with open(os.path.join(RADAR_DIR, "data", "meta.json"), "w") as f:
+        json.dump({"last_run_at": datetime.now().strftime("%Y-%m-%dT%H:%M:%S")}, f)
+
     print(f"\n{'='*60}")
     print(f"Today: {len(products)} products | Total: {len(existing)} products")
     print(f"Snapshot: {snapshot_path}")
     print(f"Open: http://localhost:8765/")
+
+    # Ensure HTTP server is running
+    _ensure_server()
 
 
 # ── Auto-discover Indiegogo ──
 def _discover_igg(ctx):
     page = ctx.new_page()
     page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
-    page.goto("https://www.indiegogo.com/zh/explore/technology?sort=most_funded", wait_until="domcontentloaded", timeout=45000)
+    page.goto("https://www.indiegogo.com/explore/technology?sort=newest", wait_until="domcontentloaded", timeout=45000)
     time.sleep(5)
+    # Scroll to load more
+    for y in range(0, 4000, 400):
+        page.evaluate(f"window.scrollTo(0, {y})")
+        time.sleep(0.3)
+    time.sleep(1)
     urls = page.evaluate("""() => {
         const links = document.querySelectorAll("a[href*='/projects/']");
         const seen = new Set(); const results = [];
@@ -165,37 +230,57 @@ def _discover_igg(ctx):
 
 # ── Auto-discover Kickstarter ──
 def _discover_ks(ctx):
-    # Search multiple categories: Technology (16), Design (338), Photography (17)
-    category_urls = [
-        "https://www.kickstarter.com/discover/advanced?category_id=16&sort=newest&page=1",  # Technology
-        "https://www.kickstarter.com/discover/advanced?category_id=338&sort=newest&page=1",  # Design
-        "https://www.kickstarter.com/discover/advanced?category_id=17&sort=newest&page=1",   # Photography
-    ]
+    """Discover live hardware projects from 8 hardware-specific Technology subcategories."""
+    # Category IDs: Gadgets(16), Hardware(338), Wearables(341),
+    # Camera Equipment(339), Robots(337), DIY Electronics(340), Sound(342), 3D Printing(343)
+    CATEGORY_IDS = [16, 338, 341, 339, 337, 340, 342, 343]
     all_urls = []
     seen = set()
-    for cat_url in category_urls:
-        page = ctx.new_page()
-        page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
-        page.goto(cat_url, wait_until="domcontentloaded", timeout=45000)
-        time.sleep(4)
-        urls = page.evaluate("""() => {
-            const links = document.querySelectorAll("a[href*='/projects/']");
-            const seen = new Set(); const results = [];
-            for (const a of links) {
-                let href = a.href.split('?')[0];
-                if (seen.has(href) || !href.match(/\\/projects\\/[\\w-]+\\/[\\w-]+$/)) continue;
-                seen.add(href);
-                results.push(href);
-            }
-            return results.slice(0, 6);
-        }""")
-        page.close()
-        for u in urls:
-            if u not in seen:
-                seen.add(u)
-                all_urls.append(u)
-    return all_urls[:12]
+    for cat_id in CATEGORY_IDS:
+        cat_url = f"https://www.kickstarter.com/discover/advanced?category_id={cat_id}&sort=newest&state=live&page=1"
+        try:
+            page = ctx.new_page()
+            page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+            page.goto(cat_url, wait_until="domcontentloaded", timeout=45000)
+            time.sleep(4)
 
+            # Cloudflare challenge detection
+            html = page.content()
+            if "challenge-platform" in html and len(html) < 80000:
+                print(f"    Cloudflare challenge, retrying...")
+                time.sleep(8)
+                page.goto(cat_url, wait_until="domcontentloaded", timeout=45000)
+                time.sleep(4)
+
+            # Scroll to load more
+            for y in range(0, 4000, 400):
+                page.evaluate(f"window.scrollTo(0, {y})")
+                time.sleep(0.3)
+            time.sleep(1)
+
+            urls = page.evaluate("""() => {
+                const links = document.querySelectorAll("a[href*='/projects/']");
+                const seen = new Set(); const results = [];
+                for (const a of links) {
+                    let href = a.href.split('?')[0];
+                    if (seen.has(href) || !href.match(/\\/projects\\/[\\w-]+\\/[\\w-]+$/)) continue;
+                    seen.add(href);
+                    results.push(href);
+                }
+                return results.slice(0, 8);
+            }""")
+            page.close()
+            for u in urls:
+                if u not in seen:
+                    seen.add(u)
+                    all_urls.append(u)
+        except Exception as e:
+            print(f"  Kickstarter category {cat_id} failed: {e}")
+            try:
+                page.close()
+            except:
+                pass
+    return all_urls[:20]
 
 # ── Auto-discover Makuake ──
 def _discover_mk(ctx):
@@ -258,12 +343,18 @@ def _scrape_mk(ctx, url):
             days_left: dayM ? dayM[1] : '',
         };
     }""")
-    page.screenshot(path=os.path.join(RADAR_DIR, "images", f"{raw['slug']}_page.png"), full_page=False)
+    try:
+        page.screenshot(path=os.path.join(RADAR_DIR, "images", f"{raw['slug']}_page.png"), full_page=False)
+    except:
+        pass
     page.close()
 
     # Download hero image
     if raw.get("img"):
-        _dl(raw["img"], os.path.join(RADAR_DIR, "images"), f"{raw['slug']}.jpg", "https://www.makuake.com/")
+        try:
+            _dl(raw["img"], os.path.join(RADAR_DIR, "images"), f"{raw['slug']}.jpg", "https://www.makuake.com/")
+        except:
+            pass
 
     # Translate Japanese to Chinese
     title_cn = _ja_to_cn(raw["title"])
@@ -281,7 +372,7 @@ def _scrape_mk(ctx, url):
         "heat": min(100, int(pl / 100000)) if pl else 0,
         "tag": desc_cn[:60] if desc_cn else raw["slug"],
         "slug": raw["slug"],
-        "img": raw["slug"],
+        "img": raw['slug'],
         "platform": "Makuake",
         "region": "日本",
         "maker": f"Makuake · 日本",
@@ -334,68 +425,60 @@ def _scrape_mk(ctx, url):
     return prod
 
 
-# ── Hardware filter: exclude non-hardware projects ──
-_NON_HW_KEYWORDS = [
-    "film", "movie", "short film", "documentary", "album", "music", "song",
-    "bar", "pub", "restaurant", "cafe", "venue", "studio",
-    "book", "novel", "manga", "comic", "poetry",
-    "game", "board game", "card game", "rpg",
-    "art", "painting", "sculpture", "photography book",
-    "fashion", "clothing", "dress", "jewelry",
-    "charity", "nonprofit", "fund", "donation",
-    "wedding", "baby", "family",
-    "queer", "lgbtq", "pride",
-    "vinyl", "cassette",
+# ── Hardware filter: consumer hardware PM perspective ──
+# Exclude: courses, digital products, e-books, food, beauty, fashion, etc.
+_EXCLUDE_KEYWORDS = [
+    # Education / Digital
+    "课程", "笔记", "秘籍", "教材", "电子书", "ebook", "masterclass",
+    "course", "lesson", "tutorial", "guide", "攻略", "指南", "入门",
+    "讲座", "培训", "学习", "会话", "日语", "英语", "数学",
+    # Food / Beauty / Health supplements
+    "食品", "零食", "饮料", "咖啡", "茶", "酒", "护肤", "化妆",
+    "保健品", "维生素", "蛋白粉", "益生菌", "胶原蛋白",
+    # Fashion / Accessories (non-smart)
+    "服装", "衬衫", "裙子", "裤子", "鞋", "包", "帽子", "围巾",
+    # Digital / Software
+    "软件", "APP", "应用", "平台", "服务", "订阅", "会员",
+    "模板", "素材", "图标", "字体",
+    # Home decor (non-smart)
+    "装饰", "花瓶", "画框", "窗帘", "地毯",
+    # Books / Media
+    "书", "漫画", "小说", "杂志", "唱片", "专辑",
+    # Services
+    "服务", "维修", "保养", "清洁服务",
+]
+
+# Must-have: physical product with electronic/mechanical components
+_HARDWARE_MUST = [
+    # Electronics
+    "电池", "充电", "蓝牙", "wifi", "usb", "芯片", "传感器",
+    "屏幕", "显示", "摄像头", "麦克风", "扬声器",
+    # Mechanical
+    "马达", "电机", "齿轮", "轴承", "机械",
+    # Printing / Manufacturing
+    "打印", "切割", "雕刻", "压制", "焊接",
+    # Optics
+    "镜头", "光学", "激光", "投影",
 ]
 
 def _is_hardware(name, desc, cat=""):
-    """Check if a project is consumer hardware."""
+    """Check if a project is consumer hardware (PM perspective)."""
     text = f"{name} {desc} {cat}".lower()
-    # Exclude non-hardware by keyword
-    for kw in _NON_HW_KEYWORDS:
+
+    # Hard exclude: courses, digital, food, fashion
+    for kw in _EXCLUDE_KEYWORDS:
         if kw in text:
             return False
-    # Hardware indicators
-    hw_kw = [
-        "camera", "printer", "speaker", "headphone", "earbuds", "keyboard", "mouse",
-        "projector", "display", "monitor", "drone", "robot", "sensor", "cnc",
-        "laser", "3d print", "heat press", "scanner", "charger", "power bank",
-        "adapter", "cable", "stand", "case", "cover", "glasses", "watch", "ring",
-        "scooter", "bike", "car", "vehicle", "seat",
-        "projector", "soundbar", "earphone", "microphone", "amplifier",
-        "gadget", "device", "hardware", "tool", "appliance",
-        "camera", "lens", "filter", "tripod", "gimbal",
-        "wifi", "bluetooth", "usb", "hdmi", "thunderbolt",
-        "battery", "solar", "power", "energy",
-        "smart", "ai", "iot", "sensor", "tracker",
-        "cleaner", "vacuum", "washer", "purifier",
-        "light", "lamp", "led", "bulb",
-        "lock", "bell", "camera", "alarm",
-        "speaker", "audio", "sound",
-        "printer", "scanner", "copier",
-        "keyboard", "mouse", "trackpad",
-        "monitor", "display", "screen",
-        "headset", "earbuds", "headphones",
-        "watch", "band", "ring", "glasses",
-        "drone", "robot", "arm", "bot",
-        "cnc", "laser", "3d", "print", "press",
-        "camera", "lens", "flash", "tripod",
-        "charger", "cable", "adapter", "dock",
-        "case", "cover", "stand", "mount",
-        "router", "switch", "hub", "extender",
-        "thermostat", "sensor", "detector", "alarm",
-        "purifier", "humidifier", "diffuser",
-        "vacuum", "mop", "cleaner", "sweeper",
-        "blender", "mixer", "grinder", "brewer",
-        "mattress", "pillow", "blanket",
-        "shoe", "insole", "orthotic",
-    ]
-    for kw in hw_kw:
+
+    # Must have at least one hardware indicator
+    for kw in _HARDWARE_MUST:
         if kw in text:
             return True
-    # If category is tech/hardware related, allow it
-    if cat and any(k in cat.lower() for k in ["tech", "gadget", "hardware", "design", "camera", "audio"]):
+
+    # Also allow by category
+    if cat and any(k in cat.lower() for k in ["tech", "gadget", "hardware", "design", "camera", "audio", "diy"]):
         return True
+
     return False
 
 
@@ -624,12 +707,18 @@ def _scrape_wz(ctx, url):
         page.close()
         return None
 
-    page.screenshot(path=os.path.join(RADAR_DIR, "images", f"{raw['slug']}_page.png"), full_page=False)
+    try:
+        page.screenshot(path=os.path.join(RADAR_DIR, "images", f"{raw['slug']}_page.png"), full_page=False)
+    except:
+        pass
     page.close()
 
     # Download hero image
     if raw.get("img"):
-        _dl(raw["img"], os.path.join(RADAR_DIR, "images"), f"{raw['slug']}.jpg", "https://www.wadiz.kr/")
+        try:
+            _dl(raw["img"], os.path.join(RADAR_DIR, "images"), f"{raw['slug']}.jpg", "https://www.wadiz.kr/")
+        except:
+            pass
 
     # Translate Korean to Chinese
     title_cn = _ko_to_cn(raw["title"])
@@ -647,7 +736,7 @@ def _scrape_wz(ctx, url):
         "heat": min(100, int(pl / 1000000)) if pl else 0,
         "tag": desc_cn[:60] if desc_cn else raw["slug"],
         "slug": raw["slug"],
-        "img": raw["slug"],
+        "img": raw['slug'],
         "platform": "Wadiz",
         "region": "韩国",
         "maker": f"Wadiz · {raw.get('maker', '韩国')}",
@@ -743,33 +832,99 @@ def _scrape_ks(ctx, url):
     page.goto(url, wait_until="domcontentloaded", timeout=45000)
     time.sleep(8)
 
+    # Try window.current_project first (legacy), fall back to DOM/OG extraction
     raw = page.evaluate("""() => {
+        // Method 1: window.current_project (may not exist on newer KS pages)
         const p = window.current_project;
-        if (!p || !p.data) return null;
-        const d = p.data;
+        if (p && p.data) {
+            const d = p.data;
+            return {
+                name: d.name||'', blurb: d.blurb||'', slug: d.slug||'',
+                state: d.state||'', goal: d.goal||0, pledged: d.pledged||0,
+                backers_count: d.backers_count||0, currency: d.currency||'USD',
+                currency_symbol: d.currency_symbol||'$',
+                photo: d.photo||null, video: d.video||null,
+                creator: d.creator||null, category: d.category||null,
+                location: d.location||null, staff_pick: d.staff_pick||false,
+            };
+        }
+
+        // Method 2: OG meta tags + DOM scraping (fallback)
+        const metas = {};
+        document.querySelectorAll('meta[property^="og:"], meta[name="description"]').forEach(m => {
+            const key = m.getAttribute('property') || m.getAttribute('name');
+            if (key && m.content) metas[key] = m.content;
+        });
+
+        const title = (metas['og:title'] || document.title || '').replace(' by Kickstarter', '').trim();
+        const desc = (metas['og:description'] || metas['description'] || '');
+        const img = metas['og:image'] || '';
+        const allText = document.body ? document.body.innerText : '';
+
+        // Extract money amounts
+        const pledgedM = allText.match(/pledged of[\\s$€£¥]*([\\d,]+)/i) || allText.match(/\\$([\\d,]+)\\s*pledged/i);
+        const goalM = allText.match(/pledged of[\\s$€£¥]*[\\d,]+[\\s$€£¥]*([\\d,]+)/i) || allText.match(/goal[\\s$€£¥]*([\\d,]+)/i);
+        const backerM = allText.match(/(\\d[\\d,]*)\\s*(?:backers|支持者)/i);
+        const pctM = allText.match(/(\\d+)%/);
+
+        // Extract location
+        const locEl = document.querySelector('[class*="location"], [data-test="location"]');
+        const locText = locEl ? locEl.textContent.trim() : '';
+
+        // Extract creator
+        const creatorEl = document.querySelector('[class*="creator"] a, [class*="Created by"] a, [class*="maker"] a');
+        const creatorName = creatorEl ? creatorEl.textContent.trim() : '';
+
+        // Extract category
+        const catEl = document.querySelector('[class*="category"] a, a[href*="/discover/categories/"]');
+        const catText = catEl ? catEl.textContent.trim() : '';
+
+        // Extract slug from URL
+        const pathParts = window.location.pathname.split('/');
+        const slug = pathParts[pathParts.length - 1].split('?')[0];
+
+        // State: check for live/ended indicators
+        const isEnded = allText.includes('Funding period ended') || allText.includes('Successfully funded');
+        const isCanceled = allText.includes('Funding Canceled') || allText.includes('canceled');
+        const stateText = isCanceled ? 'canceled' : (isEnded ? 'successful' : 'live');
+
         return {
-            name: d.name||'', blurb: d.blurb||'', slug: d.slug||'',
-            state: d.state||'', goal: d.goal||0, pledged: d.pledged||0,
-            backers_count: d.backers_count||0, currency: d.currency||'USD',
-            currency_symbol: d.currency_symbol||'$',
-            photo: d.photo||null, video: d.video||null,
-            creator: d.creator||null, category: d.category||null,
-            location: d.location||null, staff_pick: d.staff_pick||false,
+            name: title, blurb: desc.split('. ')[0], slug: slug,
+            state: stateText,
+            goal: goalM ? parseInt(goalM[1].replace(/,/g,'')) : 0,
+            pledged: pledgedM ? parseInt(pledgedM[1].replace(/,/g,'')) : 0,
+            backers_count: backerM ? parseInt(backerM[1].replace(/,/g,'')) : 0,
+            currency: 'USD', currency_symbol: '$',
+            photo: img ? {full: img, '1024x576': img, '1536x864': img} : null,
+            video: null,
+            creator: creatorName ? {name: creatorName} : null,
+            category: catText ? {name: catText} : null,
+            location: locText ? {displayable_name: locText} : null,
+            staff_pick: allText.includes('Project We Love'),
         };
     }""")
-    if not raw: page.close(); return None
+    if not raw or (not raw.get("name") and raw.get("blurb","") == ""):
+        page.close()
+        return None
 
-    slug = raw["slug"]
+    slug = raw.get("slug", "")
     for y in range(0, 8000, 300):
         page.evaluate(f"window.scrollTo(0, {y})"); time.sleep(0.1)
     time.sleep(2)
-    page.screenshot(path=os.path.join(RADAR_DIR, "images", f"{slug}_page.png"), full_page=False)
+    try:
+        page.screenshot(path=os.path.join(RADAR_DIR, "images", f"{slug}_page.png"), full_page=False)
+    except:
+        pass
     page.close()
 
     # Download hero
-    if raw.get("photo"):
+    if raw.get("photo") and isinstance(raw["photo"], dict):
         hu = raw["photo"].get("1536x864") or raw["photo"].get("1024x576") or raw["photo"].get("full")
-        if hu: _dl(hu, os.path.join(RADAR_DIR, "images"), f"{slug}.jpg", "https://www.kickstarter.com/")
+        if hu:
+            try:
+                _dl(hu, os.path.join(RADAR_DIR, "images"), f"{slug}.jpg", "https://www.kickstarter.com/")
+            except:
+                pass
 
     return _build_product(raw, "Kickstarter", url, slug)
 
@@ -812,12 +967,18 @@ def _scrape_igg(ctx, url):
             category: catText, creator,
         };
     }""")
-    page.screenshot(path=os.path.join(RADAR_DIR, "images", f"{raw['slug']}_page.png"), full_page=False)
+    try:
+        page.screenshot(path=os.path.join(RADAR_DIR, "images", f"{raw['slug']}_page.png"), full_page=False)
+    except:
+        pass
     page.close()
 
     # Download hero image
     if raw.get("img"):
-        _dl(raw["img"], os.path.join(RADAR_DIR, "images"), f"{raw['slug']}.jpg", "https://www.indiegogo.com/")
+        try:
+            _dl(raw["img"], os.path.join(RADAR_DIR, "images"), f"{raw['slug']}.jpg", "https://www.indiegogo.com/")
+        except:
+            pass
 
     # Build product in KS-compatible format
     igg_cat = _smart_cat(raw.get("title",""), raw.get("desc",""))
@@ -837,7 +998,7 @@ def _scrape_igg(ctx, url):
         "heat": min(100, int(pl/1000)) if pl else 0,
         "tag": tag_cn,
         "slug": raw["slug"],
-        "img": raw["slug"],
+        "img": raw['slug'],
         "platform": "Indiegogo",
         "region": "海外",
         "maker": f"Indiegogo · {raw.get('creator','未知')}",
@@ -986,8 +1147,7 @@ def _cat(c):
 
 
 def _gen_verdict_smart(name, desc, tag, platform, pct, backers, cat):
-    """Generate a specific, informative one-line verdict."""
-    # Extract key product features from title
+    """Generate a specific, informative one-line verdict from PM perspective."""
     text = f"{name} {tag} {desc}"
 
     # Find what the product IS
@@ -1102,9 +1262,9 @@ def _smart_cat(name, desc=""):
     """Smart category detection based on product name and description."""
     text = f"{name} {desc}".lower()
 
-    # DIY (laser, CNC, 3D print, UV, inkjet, etc.)
+    # Craft/DIY (laser, CNC, 3D print, UV, inkjet, etc.) — template taxonomy has craft only
     if any(k in text for k in ["printer", "3d print", "laser cut", "laser engrave", "heat press", "cnc", "uv", "mopa", "fiber laser", "co2 laser", "切割", "打印", "印刷", "热压", "激光", "maker", "engraver"]):
-        return "diy"
+        return "craft"
 
     # Photo / Camera / Projector
     if any(k in text for k in ["camera", "projector", "lens", "photo", "video", "gimbal", "tripod", "drone", "无人机", "相机", "投影", "镜头", "运动相机", "action cam"]):
