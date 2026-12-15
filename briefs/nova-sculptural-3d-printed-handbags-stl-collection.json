@@ -1,10 +1,10 @@
 {
   "name": "NOVA – Sculptural 3D Printed Handbags STL Collection",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "€160",
   "heat": 0,
-  "tag": "STL-COMMERCIAL",
+  "tag": "3D 打印手袋 STL 模型合集",
   "slug": "nova-sculptural-3d-printed-handbags-stl-collection",
   "img": "nova-sculptural-3d-printed-handbags-stl-collection",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-08-01",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "3D 打印手袋 STL 模型合集：买的是打印文件，自己打印雕塑感手袋。",
   "brief": {
-    "topbar": "NOVA – Sculptural 3D Printed Handbags STL Collection · DIY · Kickstarter",
-    "eyebrow": "STL-COMMERCIAL",
-    "h1": "STL-COMMERCIAL",
-    "subtitle": "STL-COMMERCIAL。Angela 出品，来自 New York, NY。",
-    "verdict": "众筹达成率 160%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "NOVA · 雕塑感 3D 打印手袋 STL 模型集 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · 美国纽约",
+    "h1": "NOVA · 雕塑感 3D 打印手袋 STL 模型集",
+    "subtitle": "一套雕塑风格手袋的 3D 打印 STL 文件包，买家自行打印成型，含商用授权。",
+    "verdict": "仅筹 €160，纯数字商品模式轻、风险小，但需求有限，先看模型设计质量与打印难度。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "NOVA – Sculptural 3D Printed Handbags STL Collection 在 Kickstarter 上以 160% 达成率获得了 3 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 仅筹 €160 的 STL 模型集，属于数字内容型项目。可作打印文件商业化的选品观察样本。",
     "sources": "https://www.kickstarter.com/projects/933152098/nova-sculptural-3d-printed-handbags-stl-collection"
   }
 }

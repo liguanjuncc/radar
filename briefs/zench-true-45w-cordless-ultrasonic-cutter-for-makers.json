@@ -1,17 +1,27 @@
 {
   "name": "ZENCH: True 45W Cordless Ultrasonic Cutter for Makers",
   "cat": "craft",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "45W 无线超声波切割刀",
   "slug": "zench-true-45w-cordless-ultrasonic-cutter-for-makers",
   "img": "zench-true-45w-cordless-ultrasonic-cutter-for-makers",
-  "accent": "68,134,164",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "ZENCH",
   "src": "https://www.kickstarter.com/projects/zench/zench-real-45w-wireless-ultrasonic-cutter",
   "src_label": "Kickstarter",
+  "accent": "68,134,164",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "真 45W 无线超声波切割刀：创客切塑料、复合材料不费劲",
   "brief": {
-    "topbar": "ZENCH: True 45W Cordless Ultrasonic · 创客工具 · Kickstarter",
-    "eyebrow": "创客工具 · ZENCH",
-    "h1": "ZENCH: True 45W Cordless Ultrasonic Cutter for Makers",
-    "subtitle": "ZENCH",
-    "verdict": "一款新上线的创客工具，早期数据尚在积累中。",
+    "topbar": "ZENCH 45W 无线超声波切割刀 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · 美国",
+    "h1": "ZENCH 45W 无线超声波切割刀",
+    "subtitle": "面向创客的无线超声波切割刀，45W 功率切割塑料、复合材料等，免插电随取随用。",
+    "verdict": "无线超声波切割填补桌面工具空档；尚无筹款数据，切割厚度与续航是硬指标。",
     "specs": [
       [
         "品类",
@@ -66,7 +76,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "ZENCH: True 45W Cordless Ultrasonic Cutter for Makers 作为Kickstarter上一款创客工具类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "ZENCH 2026-06-30 上线 Kickstarter，暂无筹款数据。超声波切割是创客新工具，可关注实测切割厚度、刀头寿命与电池续航。",
     "sources": "https://www.kickstarter.com/projects/zench/zench-real-45w-wireless-ultrasonic-cutter"
   }
 }

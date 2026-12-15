@@ -1,17 +1,27 @@
 {
   "name": "軽さと6時間保冷を両立！燕三条生まれの純チタン保冷剤 Air Chill",
   "cat": "other",
+  "status": "live",
+  "raised": "¥233,568,046",
+  "heat": 40,
+  "tag": "纯钛6小时保冷块",
   "slug": "6-air-chill",
   "img": "6-air-chill",
-  "accent": "112,103,115",
+  "platform": "Makuake",
+  "region": "日本",
+  "maker": "Makuake · 日本",
   "src": "https://www.makuake.com/project/manai_3/",
   "src_label": "Makuake",
+  "accent": "112,103,115",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "Air Chill纯钛保冷块：比冰袋轻，保冷约6小时，便当户外通用",
   "brief": {
-    "topbar": "軽さと6時間保冷を両立！燕三条生まれの純チタン保冷剤 Air Chil · 创新硬件 · Makuake",
-    "eyebrow": "创新硬件 · Makuake · 日本",
-    "h1": "軽さと6時間保冷を両立！燕三条生まれの純チタン保冷剤 Air Chill",
-    "subtitle": "Makuake平台上一款创新硬件众筹项目，正在进行中。",
-    "verdict": "一款AI驱动的创新产品，有待进一步验证。",
+    "topbar": "Air Chill · 纯钛保冷剂（6小时保冷） · 其他 · Makuake",
+    "eyebrow": "其他 · Makuake · 日本",
+    "h1": "Air Chill · 纯钛保冷剂（6小时保冷）",
+    "subtitle": "燕三条工艺纯钛保冷块，轻量与约6小时保冷兼顾，适合便当与户外冷藏。",
+    "verdict": "筹¥2.34亿，钛轻量卖点清晰，复购看实测保冷表现。",
     "specs": [
       [
         "品类",
@@ -76,7 +86,7 @@
       "来自Makuake的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "軽さと6時間保冷を両立！燕三条生まれの純チタン保冷剤 Air Chill 作为Makuake上一款创新硬件类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Makuake众筹¥2.34亿，'燕三条钛'品质叙事强，户外/母婴便当场景。",
     "sources": "https://www.makuake.com/project/manai_3/"
   }
 }

@@ -1,17 +1,27 @@
 {
   "name": "The Inflator That Never Dies: 4 Tesla Tires on One Charge",
   "cat": "gaming",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "一充打满四条特斯拉胎",
   "slug": "the-inflator-that-never-dies-4-tesla-tires-on-one-charge",
   "img": "the-inflator-that-never-dies-4-tesla-tires-on-one-charge",
-  "accent": "98,122,175",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "PulseAire",
   "src": "https://www.kickstarter.com/projects/1853516407/pulseaire-the-mega-cylinder-portable-inflator",
   "src_label": "Kickstarter",
+  "accent": "98,122,175",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "PulseAire充气泵：一次充电可给4条特斯拉轮胎充气，应急补气",
   "brief": {
-    "topbar": "The Inflator That Never Dies: 4 Tes · 游戏硬件 · Kickstarter",
-    "eyebrow": "游戏硬件 · PulseAire",
-    "h1": "The Inflator That Never Dies: 4 Tesla Tires on One Charge",
-    "subtitle": "创作者：PulseAire",
-    "verdict": "一款AI驱动的游戏硬件，有待观察，AI应用值得关注。",
+    "topbar": "PulseAire · 长续航车载充气泵 · 游戏 · Kickstarter",
+    "eyebrow": "游戏 · Kickstarter · 美国",
+    "h1": "PulseAire · 长续航车载充气泵",
+    "subtitle": "车载便携充气泵，官方称一次充电可为4条特斯拉轮胎充气，适合电动车主应急。",
+    "verdict": "Kickstarter数据未出，续航数据亮眼，充气速度与噪音待实测。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "The Inflator That Never Dies: 4 Tesla Tires on One Charge 作为Kickstarter上一款游戏硬件类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Kickstarter新项目，电动车主应急刚需，续航是核心卖点。",
     "sources": "https://www.kickstarter.com/projects/1853516407/pulseaire-the-mega-cylinder-portable-inflator"
   }
 }

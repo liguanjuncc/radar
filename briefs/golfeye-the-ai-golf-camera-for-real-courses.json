@@ -1,17 +1,27 @@
 {
   "name": "Golfeye: The AI Golf Camera for Real Courses",
   "cat": "photo",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "高尔夫球场 AI 摄像机",
   "slug": "golfeye-the-ai-golf-camera-for-real-courses",
   "img": "golfeye-the-ai-golf-camera-for-real-courses",
-  "accent": "149,138,144",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "Golfeye",
   "src": "https://www.kickstarter.com/projects/golfeye/golfeye-the-ai-golf-camera-for-real-courses",
   "src_label": "Kickstarter",
+  "accent": "149,138,144",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "AI 高尔夫摄像机：架在真实球场记录并分析打球过程",
   "brief": {
-    "topbar": "Golfeye: The AI Golf Camera for Rea · 摄影影像 · Kickstarter",
-    "eyebrow": "摄影影像 · Golfeye",
-    "h1": "Golfeye: The AI Golf Camera for Real Courses",
-    "subtitle": "创作者：Golfeye",
-    "verdict": "一款AI驱动的影像产品，有待观察，AI应用值得关注。",
+    "topbar": "Golfeye AI 高尔夫摄像机 · 摄影 · Kickstarter",
+    "eyebrow": "摄影 · Kickstarter · 美国",
+    "h1": "Golfeye AI 高尔夫摄像机",
+    "subtitle": "面向真实高尔夫球场的 AI 摄像机，自动记录打球过程并提供画面分析，适合球友复盘。",
+    "verdict": "高尔夫+AI 影像切高净值人群，场景成立；尚无筹款数据，识别准确度决定口碑。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "Golfeye: The AI Golf Camera for Real Courses 作为Kickstarter上一款摄影影像类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Golfeye 2026-06-30 上线 Kickstarter，暂无筹款数据。高尔夫人群客单价高，可关注动作识别能力、球场安装方式与订阅模式。",
     "sources": "https://www.kickstarter.com/projects/golfeye/golfeye-the-ai-golf-camera-for-real-courses"
   }
 }

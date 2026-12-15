@@ -2,9 +2,9 @@
   "name": "Saccater aéra: Integrated 9.6mm Planar Magnetic HiFi IEMs",
   "cat": "audio",
   "status": "live",
-  "raised": "$294,621",
+  "raised": "$145,593",
   "heat": 100,
-  "tag": "Hea戒指-Friendly 耳机s | Dual-戒指 Push-Pull | 4g Lightw",
+  "tag": "4 克平板振膜入耳耳机",
   "slug": "saccater-aera-integrated-planar-driver-hi-fi-iem",
   "img": "saccater-aera-integrated-planar-driver-hi-fi-iem",
   "platform": "Kickstarter",
@@ -13,15 +13,15 @@
   "src": "https://www.kickstarter.com/projects/saccater/saccater-aera-integrated-planar-driver-hi-fi-iem",
   "src_label": "Kickstarter",
   "accent": "89,113,135",
-  "date": "2026-08-20",
+  "date": "2026-08-07",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "平板振膜入耳耳机：9.6mm 平板单元单只仅 4 克，主打护耳听感。",
   "brief": {
-    "topbar": "Saccater aéra: Integrated 9.6mm Planar Magnetic HiFi IEMs · 音频 · Kickstarter",
-    "eyebrow": "Hearing-Friendly Earphones",
-    "h1": "Hearing-Friendly Earphones | Dual-Ring Push-Pull | 4g Lightweight | 13Ω/103dB | ",
-    "subtitle": "Hearing-Friendly Earphones | Dual-Ring Push-Pull | 4g Lightweight | 13Ω/103dB | 3.5 & USB-C 2-Pin Cables | 24bit/96kHz DAC | 20Hz-20kHz。Saccater 出品，来自 Hong Kong, Hong Kong。",
-    "verdict": "众筹达成率 982%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Saccater aéra · 9.6mm 平板磁路 HiFi 入耳耳机 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · 中国香港",
+    "h1": "Saccater aéra · 9.6mm 平板磁路 HiFi 入耳耳机",
+    "subtitle": "一款 9.6mm 平板振膜入耳式耳机，单只约 4 克、13Ω 易推，主打长时间佩戴的护耳听感。",
+    "verdict": "已筹 $145,593，轻量加平板单元在发烧圈有号召力，成败在调音与品控一致性。",
     "specs": [
       [
         "平台",
@@ -39,17 +39,17 @@
     "kpis": [
       [
         "已筹金额",
-        "$294,621",
+        "$145,593",
         "在 Kickstarter 上筹得"
       ],
       [
         "达成率",
-        "982%",
+        "485%",
         "目标 $30,000"
       ],
       [
         "支持者",
-        "330",
+        "177",
         "名支持者"
       ],
       [
@@ -70,7 +70,7 @@
       ],
       [
         "市场验证",
-        "众筹达成率 982%，市场兴趣得到验证"
+        "众筹达成率 485%，市场兴趣得到验证"
       ],
       [
         "团队背景",
@@ -78,16 +78,16 @@
       ]
     ],
     "opportunities": [
-      "众筹达成率 982%，市场需求得到初步验证",
-      "330 名支持者显示了一定的市场热度",
+      "众筹达成率 485%，市场需求得到初步验证",
+      "177 名支持者显示了一定的市场热度",
       "若能按时交付并保证品质，可建立早期用户口碑"
     ],
     "risks": [
       "众筹产品交付风险高，量产质量与时间表不确定",
       "硬件产品的供应链和品控对初创团队挑战巨大",
-      "支持者规模 尚可，但仍需观察"
+      "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Saccater aéra: Integrated 9.6mm Planar Magnetic HiFi IEMs 在 Kickstarter 上以 982% 达成率获得了 330 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 已筹 $145,593 的平板振膜 IEM，技术卖点清晰（9.6mm 平板/4g）。音频选品可重点研究其单元方案。",
     "sources": "https://www.kickstarter.com/projects/saccater/saccater-aera-integrated-planar-driver-hi-fi-iem"
   }
 }

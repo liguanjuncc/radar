@@ -1,17 +1,27 @@
 {
   "name": "“電気を持ち歩く時代”へ！高速充電でアウトドアも災害時も活躍するポータブル電源",
   "cat": "smarthome",
+  "status": "live",
+  "raised": "¥30",
+  "heat": 15,
+  "tag": "户外与灾害应急便携电源",
   "slug": "portable-power-station",
   "img": "",
-  "accent": "136,163,123",
+  "platform": "Makuake",
+  "region": "日本",
+  "maker": "Makuake · 日本",
   "src": "https://www.makuake.com/project/marstek_japan/",
   "src_label": "Makuake",
+  "accent": "136,163,123",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "便携式储能电源：高速充电，户外露营和停电灾害场景都能供电。",
   "brief": {
-    "topbar": "“電気を持ち歩く時代”へ！高速充電でアウトドアも災害時も活躍するポータ · 智能家居 · Makuake",
+    "topbar": "MARSTEK 便携电源 · 高速充电户外移动电源 · 智能家居 · Makuake",
     "eyebrow": "智能家居 · Makuake · 日本",
-    "h1": "“電気を持ち歩く時代”へ！高速充電でアウトドアも災害時も活躍するポータブル電源",
-    "subtitle": "リターン品の発送が完了するまで、MARSTEK JAPANはMARSTEKの日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下部のリスク＆チャレンジをご確...",
-    "verdict": "一款新上线的智能家居产品，众筹数据尚在积累。",
+    "h1": "MARSTEK 便携电源 · 高速充电户外移动电源",
+    "subtitle": "一款支持高速充电的便携电源，主打户外露营和灾害停电时的移动供电。",
+    "verdict": "仅筹 ¥30 起步，便携电源赛道竞争激烈，先看其充电速度与容量参数。",
     "specs": [
       [
         "品类",
@@ -76,7 +86,7 @@
       "同类竞品众多，差异化优势能否持续需观察后续迭代和用户口碑。",
       "众筹项目的售后和长期维护存在不确定性，海外产品尤其如此。"
     ],
-    "conclusion": "“電気を持ち歩く時代”へ！高速充電でアウトドアも災害時も活躍するポータブル電源 作为Makuake上一款智能家居类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Makuake 在筹的便携电源，场景定位清晰（户外+灾害）。目前近乎零起步，市场验证极早期，建议观察后续爬坡再决定。",
     "sources": "https://www.makuake.com/project/marstek_japan/"
   }
 }

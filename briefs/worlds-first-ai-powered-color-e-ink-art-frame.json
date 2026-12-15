@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$274,286",
   "heat": 100,
-  "tag": "Create AI art 搭载 text or voice, n 显示屏 it beautifull",
+  "tag": "说话就换画的电子画框",
   "slug": "worlds-first-ai-powered-color-e-ink-art-frame",
   "img": "worlds-first-ai-powered-color-e-ink-art-frame",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-09-04",
   "ai_native": true,
-  "card_verdict": "一款主打差异化的科技，成败取决于量产交付与市场接受度。",
+  "card_verdict": "彩色电子墨水 AI 画框：说出想法自动生成画作，纸质感显示随时换画",
   "brief": {
-    "topbar": "This E-Ink Canvas Breathes Living Art from Your Whispers · 科技 · Kickstarter",
-    "eyebrow": "Create AI art with text or voice, then d",
-    "h1": "Create AI art with text or voice, then display it beautifully on a paper-like co",
-    "subtitle": "Create AI art with text or voice, then display it beautifully on a paper-like color E-Ink frame.。Jitrainno 出品，来自 Hong Kong, Hong Kong。",
-    "verdict": "众筹达成率 700%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "AI 彩色电子墨水画框 · 语音生成艺术 · 其他 · Kickstarter",
+    "eyebrow": "其他 · Kickstarter · 中国香港",
+    "h1": "AI 彩色电子墨水画框 · 语音生成艺术",
+    "subtitle": "用文字或语音生成 AI 画作，展示在纸质感的彩色电子墨水画框上：一幅画不满意，说句话就能换下一张。",
+    "verdict": "$274,286 大额验证，AI 生成+电子纸组合新意足，内容可持续性是关键。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "This E-Ink Canvas Breathes Living Art from Your Whispers 在 Kickstarter 上以 700% 达成率获得了 52 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "\"生成式艺术硬件化\"的典型案例。已筹 $274,286，关注彩色电子纸刷新率与生成质量，礼品属性强。",
     "sources": "https://www.kickstarter.com/projects/jitrainno/worlds-first-ai-powered-color-e-ink-art-frame"
   }
 }

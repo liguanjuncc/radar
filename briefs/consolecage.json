@@ -1,10 +1,10 @@
 {
   "name": "Console Cage",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "$24,206",
   "heat": 24,
-  "tag": "Design, Customize & 3D Print Your Own Console 保护壳!",
+  "tag": "定制3D打印游戏主机壳",
   "slug": "consolecage",
   "img": "consolecage",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-11-25",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "游戏主机外壳定制：自己设计外观、3D打印专属主机壳，给主机换装的个性化方案。",
   "brief": {
-    "topbar": "Console Cage · DIY · Kickstarter",
-    "eyebrow": "Design, Customize & 3D Print Your Own Co",
-    "h1": "Design, Customize & 3D Print Your Own Console Case!",
-    "subtitle": "Design, Customize & 3D Print Your Own Console Case!。FantasyDesigns 出品，来自 New York, NY。",
-    "verdict": "众筹达成率 806%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Console Cage · 定制3D打印游戏主机外壳 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · 美国纽约",
+    "h1": "Console Cage · 定制3D打印游戏主机外壳",
+    "subtitle": "游戏主机个性化外壳：在线设计、3D打印自己的主机保护壳，给主机穿上独一无二的外衣。",
+    "verdict": "已筹 $24,206，主机个性化配件需求真实，模型适配覆盖度决定市场大小。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 尚可，但仍需观察"
     ],
-    "conclusion": "Console Cage 在 Kickstarter 上以 806% 达成率获得了 292 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 $24,206，主机壳定制+3D打印验证了游戏外观个性化需求，是配件定制化参考案例。",
     "sources": "https://www.kickstarter.com/projects/fantasydesigns/consolecage"
   }
 }

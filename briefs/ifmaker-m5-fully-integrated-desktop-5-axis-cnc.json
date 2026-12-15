@@ -1,10 +1,10 @@
 {
   "name": "IFMAKER M5: Fully Integrated Desktop 5-Axis CNC",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "$423,395",
   "heat": 100,
-  "tag": "135kg Cast-Iron Rigidity | 2.2kW 主轴 | True 5-Axis Preci",
+  "tag": "能切钢和钛的桌面五轴 CNC",
   "slug": "ifmaker-m5-fully-integrated-desktop-5-axis-cnc",
   "img": "ifmaker-m5-fully-integrated-desktop-5-axis-cnc",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-07-31",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "桌面五轴 CNC：135kg 铸铁机身、2.2kW 主轴，钢和钛都能切，新手 CAM 友好。",
   "brief": {
-    "topbar": "IFMAKER M5: Fully Integrated Desktop 5-Axis CNC · DIY · Kickstarter",
-    "eyebrow": "135kg Cast-Iron Rigidity",
-    "h1": "135kg Cast-Iron Rigidity | 2.2kW Spindle | True 5-Axis Precision | Steel & Titan",
-    "subtitle": "135kg Cast-Iron Rigidity | 2.2kW Spindle | True 5-Axis Precision | Steel & Titanium Cutting | Beginner-Friendly CAM | Safety Assist。IFMAKER 出品，来自 New York, NY。",
-    "verdict": "众筹达成率 846%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "IFMAKER M5 · 全集成桌面五轴 CNC 加工中心 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · 美国纽约",
+    "h1": "IFMAKER M5 · 全集成桌面五轴 CNC 加工中心",
+    "subtitle": "一台桌面级五轴 CNC，铸铁机身保证刚性，宣称可加工钢与钛合金，配套对新手友好的 CAM 软件。",
+    "verdict": "已筹 $423,395，桌面五轴切金属属高难度突破，实测精度与稳定性决定口碑。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "IFMAKER M5: Fully Integrated Desktop 5-Axis CNC 在 Kickstarter 上以 846% 达成率获得了 76 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 已筹 $42 万的桌面五轴 CNC，金属加工能力是核心卖点。桌面制造选品重点关注，跟踪其精度实测与售后体系。",
     "sources": "https://www.kickstarter.com/projects/ifmaker/ifmaker-m5-fully-integrated-desktop-5-axis-cnc"
   }
 }

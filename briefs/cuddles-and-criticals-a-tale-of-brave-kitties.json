@@ -1,10 +1,10 @@
 {
   "name": "Cuddles & Criticals: A Tale of Brave Kitties",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "€870",
   "heat": 0,
-  "tag": "3D Printable Cat Heroes & Quick-Start Adventures: Turning a ",
+  "tag": "猫咪英雄桌游打印套件",
   "slug": "cuddles-and-criticals-a-tale-of-brave-kitties",
   "img": "cuddles-and-criticals-a-tale-of-brave-kitties",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-09-02",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "3D 打印猫咪英雄桌游：猫战士模型+新手剧本，由真实救猫故事改编",
   "brief": {
-    "topbar": "Cuddles & Criticals: A Tale of Brave Kitties · DIY · Kickstarter",
-    "eyebrow": "3D Printable Cat Heroes & Quick-Start Ad",
-    "h1": "3D Printable Cat Heroes & Quick-Start Adventures: Turning a real-life feline eme",
-    "subtitle": "3D Printable Cat Heroes & Quick-Start Adventures: Turning a real-life feline emergency into tabletop magic.。Lady of Geeks 出品，来自 San Remo, Italy。",
-    "verdict": "众筹达成率 174%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Cuddles & Criticals · 猫咪英雄 3D 打印桌游 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · San Remo, Italy",
+    "h1": "Cuddles & Criticals · 猫咪英雄 3D 打印桌游",
+    "subtitle": "桌面 RPG 套件：自己打印猫咪英雄微缩模型，附快速上手冒险剧本，灵感来自一次真实的猫咪救援行动。",
+    "verdict": "€870 粉丝众筹，故事性强于产品力，适合宠物+桌游交叉人群。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Cuddles & Criticals: A Tale of Brave Kitties 在 Kickstarter 上以 174% 达成率获得了 30 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "情感叙事是核心卖点（真实救猫故事）。体量太小不宜跟进，可借鉴\"宠物拟人桌游\"的内容打法。",
     "sources": "https://www.kickstarter.com/projects/ladyofgeeks/cuddles-and-criticals-a-tale-of-brave-kitties"
   }
 }

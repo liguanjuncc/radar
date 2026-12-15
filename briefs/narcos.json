@@ -1,17 +1,27 @@
 {
   "name": "NARCOS",
   "cat": "gaming",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "NARCOS 主题游戏新品",
   "slug": "narcos",
   "img": "narcos",
-  "accent": "72,98,193",
+  "platform": "Indiegogo",
+  "region": "美国",
+  "maker": "Smartup Games",
   "src": "https://gamefound.com/en/projects/smartup/narcos",
   "src_label": "Indiegogo",
+  "accent": "72,98,193",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "NARCOS：游戏类众筹新品，主题向内容，具体玩法待项目页披露。",
   "brief": {
-    "topbar": "NARCOS · 游戏硬件 · Indiegogo",
-    "eyebrow": "游戏硬件 · Smartup Games",
-    "h1": "NARCOS",
-    "subtitle": "Indiegogo平台上一款游戏硬件众筹项目，正在进行中。",
-    "verdict": "一款新上线的游戏硬件，早期数据积累中。",
+    "topbar": "NARCOS · 游戏众筹新品 · 游戏 · Indiegogo",
+    "eyebrow": "游戏 · Indiegogo · 美国",
+    "h1": "NARCOS · 游戏众筹新品",
+    "subtitle": "Indiegogo 众筹的游戏类项目 NARCOS，目前公开信息有限。",
+    "verdict": "信息过少无法评估玩法与差异点，建议列入观察名单。",
     "specs": [
       [
         "品类",
@@ -66,7 +76,7 @@
       "来自Indiegogo的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "NARCOS 作为Indiegogo上一款游戏硬件类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Indiegogo 游戏项目，信息公开度低。建议待玩法与形态披露后再评估选品价值。",
     "sources": "https://gamefound.com/en/projects/smartup/narcos"
   }
 }

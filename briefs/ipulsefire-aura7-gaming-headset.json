@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$2,718",
   "heat": 2,
-  "tag": "Aura7 Headset | V-shaped 4-driver dual-chamber acoustic desi",
+  "tag": "四单元双腔游戏耳机",
   "slug": "ipulsefire-aura7-gaming-headset",
   "img": "ipulsefire-aura7-gaming-headset",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-11-29",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "游戏耳机：V型四单元双腔声学设计，4种连接模式，游戏听声辨位和听歌两用。",
   "brief": {
-    "topbar": "iPulsefire Aura7 Gaming Headset · 音频 · Kickstarter",
-    "eyebrow": "Aura7 Headset",
-    "h1": "Aura7 Headset | V-shaped 4-driver dual-chamber acoustic design, 4-mode connectio",
-    "subtitle": "Aura7 Headset | V-shaped 4-driver dual-chamber acoustic design, 4-mode connection for precise in-game or music audio & comfort。ipulsefire 出品，来自 Hong Kong, Hong Kong。",
-    "verdict": "众筹达成率 27%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "iPulsefire Aura7 · 四单元双腔游戏耳机 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · 中国香港",
+    "h1": "iPulsefire Aura7 · 四单元双腔游戏耳机",
+    "subtitle": "游戏头戴耳机：V型四单元双腔声学结构，支持4种连接模式，兼顾游戏听声辨位与音乐。",
+    "verdict": "已筹 $2,718，堆料参数漂亮，但耳机赛道红海，需音质实测背书。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "iPulsefire Aura7 Gaming Headset 在 Kickstarter 上以 27% 达成率获得了 3 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 $2,718，四单元双腔是差异点，游戏耳机红海竞争，建议观望实测评测再决定。",
     "sources": "https://www.kickstarter.com/projects/1576612630/ipulsefire-aura7-gaming-headset"
   }
 }

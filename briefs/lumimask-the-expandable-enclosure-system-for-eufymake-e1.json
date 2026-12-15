@@ -1,10 +1,10 @@
 {
   "name": "LumiMask - The Expandable Enclosure System For EufyMake E1",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "£2,124",
   "heat": 2,
-  "tag": "Reduce odor 与 紫外线 light leakage while keeping your workspac",
+  "tag": "EufyMake E1 专用防护罩",
   "slug": "lumimask-the-expandable-enclosure-system-for-eufymake-e1",
   "img": "lumimask-the-expandable-enclosure-system-for-eufymake-e1",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-08-19",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "EufyMake E1 扩展防护罩：减少异味与紫外光外泄，桌面不被大罩子占满。",
   "brief": {
-    "topbar": "LumiMask - The Expandable Enclosure System For EufyMake E1 · DIY · Kickstarter",
-    "eyebrow": "Reduce odor and UV light leakage while k",
-    "h1": "Reduce odor and UV light leakage while keeping your workspace free from bulky en",
-    "subtitle": "Reduce odor and UV light leakage while keeping your workspace free from bulky enclosures.。X05 Labs 出品，来自 Fulbeck, UK。",
-    "verdict": "众筹达成率 114%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "LumiMask · EufyMake E1 扩展式防护罩系统 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · 英国",
+    "h1": "LumiMask · EufyMake E1 扩展式防护罩系统",
+    "subtitle": "一套面向 EufyMake E1 的扩展式防护罩，减少打印异味与紫外光泄漏，兼顾桌面空间整洁。",
+    "verdict": "已筹 £2,124，属爆款机器的配件生态生意，销量依赖 EufyMake E1 用户基数增长。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "LumiMask - The Expandable Enclosure System For EufyMake E1 在 Kickstarter 上以 114% 达成率获得了 7 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 已筹 £2,124 的 E1 配件，爆款设备第三方配件模式轻。可作配件选品思路参考，关注其卡扣兼容性。",
     "sources": "https://www.kickstarter.com/projects/lumimask/lumimask-the-expandable-enclosure-system-for-eufymake-e1"
   }
 }

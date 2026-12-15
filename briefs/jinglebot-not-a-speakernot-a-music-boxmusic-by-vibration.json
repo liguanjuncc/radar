@@ -1,10 +1,10 @@
 {
   "name": "Jinglebot: 3D Printable Arduino Christmas Music Box STL",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "€180",
   "heat": 0,
-  "tag": "Jinglebot turns mechanical vibrations into melodies. It comb",
+  "tag": "3D打印机械振动音乐盒",
   "slug": "jinglebot-not-a-speakernot-a-music-boxmusic-by-vibration",
   "img": "jinglebot-not-a-speakernot-a-music-boxmusic-by-vibration",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-11-21",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "3D打印机械音乐盒：Arduino驱动机械振动奏出旋律，打印+电子+音乐的圣诞手工项目。",
   "brief": {
-    "topbar": "Jinglebot: 3D Printable Arduino Christmas Music Box STL · DIY · Kickstarter",
-    "eyebrow": "Jinglebot turns mechanical vibrations in",
-    "h1": "Jinglebot turns mechanical vibrations into melodies. It combines Arduino, 3D pri",
-    "subtitle": "Jinglebot turns mechanical vibrations into melodies. It combines Arduino, 3D printing and music. Perfect for a Christmas project!。Simone 出品，来自 Brescia, Italy。",
-    "verdict": "众筹达成率 36%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Jinglebot · 3D打印Arduino机械音乐盒 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Brescia, Italy",
+    "h1": "Jinglebot · 3D打印Arduino机械音乐盒",
+    "subtitle": "可3D打印的机械音乐盒：Arduino把机械振动变成旋律，融合3D打印与电子制作的圣诞手工套件。",
+    "verdict": "已筹 €180，创客手工礼物定位应节，销量天花板低但教学演示价值不错。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Jinglebot: 3D Printable Arduino Christmas Music Box STL 在 Kickstarter 上以 36% 达成率获得了 7 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 €180，“打印+Arduino+音乐”是典型创客教育组合，节日属性强，适合作为DIY内容样本。",
     "sources": "https://www.kickstarter.com/projects/sc96/jinglebot-not-a-speakernot-a-music-boxmusic-by-vibration"
   }
 }

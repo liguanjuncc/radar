@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$1,793",
   "heat": 1,
-  "tag": " 音频 innovation designed 面向 natural listening while st",
+  "tag": "开放听音不隔绝环境",
   "slug": "created-in-michigan-rethinking-headphones-and-personal-audio",
   "img": "created-in-michigan-rethinking-headphones-and-personal-audio",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-08-20",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "开放式耳机：听歌同时能听见周围声音，通勤运动更安全",
   "brief": {
-    "topbar": "Created in Michigan: Rethinking Headphones & Personal Audio · 音频 · Kickstarter",
-    "eyebrow": "The audio innovation designed for natura",
-    "h1": "The audio innovation designed for natural listening while staying connected to t",
-    "subtitle": "The audio innovation designed for natural listening while staying connected to the world around you.。Kiran Kumar 出品，来自 Northville, MI。",
-    "verdict": "众筹达成率 3%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Created in Michigan · 开放式耳机与个人音频 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · Northville, MI",
+    "h1": "Created in Michigan · 开放式耳机与个人音频",
+    "subtitle": "密歇根团队重做耳机的听音方式，声音不堵耳道，听音乐时仍能感知周围环境，适合通勤和户外使用。",
+    "verdict": "概念贴合\"安全聆听\"趋势，但仅 $1,793 预热金额，市场认知待验证。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Created in Michigan: Rethinking Headphones & Personal Audio 在 Kickstarter 上以 3% 达成率获得了 9 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "差异点是\"不隔绝环境音\"的佩戴体验。金额仅 $1,793 属早期小众项目，可关注音质实测后再决定是否跟进。",
     "sources": "https://www.kickstarter.com/projects/yapello/created-in-michigan-rethinking-headphones-and-personal-audio"
   }
 }

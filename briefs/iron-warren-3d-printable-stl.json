@@ -1,10 +1,10 @@
 {
   "name": "Iron Warren - 3D Printable STL",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "£117",
   "heat": 0,
-  "tag": "Premium resin-printable STL files 面向 tabletop games, RPGs, ",
+  "tag": "桌游棋子树脂打印 STL 文件",
   "slug": "iron-warren-3d-printable-stl",
   "img": "iron-warren-3d-printable-stl",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-08-11",
   "ai_native": true,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "桌游模型 STL 文件包：树脂打印棋子与摆件，含 35、75、150mm 多尺寸。",
   "brief": {
-    "topbar": "Iron Warren - 3D Printable STL · DIY · Kickstarter",
-    "eyebrow": "Premium resin-printable STL files for ta",
-    "h1": "Premium resin-printable STL files for tabletop games, RPGs, painters, and collec",
-    "subtitle": "Premium resin-printable STL files for tabletop games, RPGs, painters, and collectors. Includes 35mm, 75mm and 150mm versions.。My mini-realm 出品，来自 Oxford, UK。",
-    "verdict": "众筹达成率 156%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Iron Warren · 桌游树脂打印 STL 模型集 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · 英国",
+    "h1": "Iron Warren · 桌游树脂打印 STL 模型集",
+    "subtitle": "一套面向桌游、跑团与涂装爱好者的树脂打印 STL 文件，提供 35mm、75mm、150mm 多规格。",
+    "verdict": "仅筹 £117，桌游 STL 属垂直小众内容，靠模型设计力驱动，难破圈。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Iron Warren - 3D Printable STL 在 Kickstarter 上以 156% 达成率获得了 13 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 仅筹 £117 的桌游 STL 项目，数字模型商品。可作桌游周边与 3D 打印内容选品的观察。",
     "sources": "https://www.kickstarter.com/projects/jfrs/iron-warren-3d-printable-stl"
   }
 }

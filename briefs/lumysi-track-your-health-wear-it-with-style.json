@@ -1,17 +1,27 @@
 {
   "name": "Lumysi: Track Your Health. Wear It With Style.",
   "cat": "wearable",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "颜值向健康追踪穿戴",
   "slug": "lumysi-track-your-health-wear-it-with-style",
   "img": "lumysi-track-your-health-wear-it-with-style",
-  "accent": "148,150,107",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "Lumysi",
   "src": "https://www.kickstarter.com/projects/lumysi/lumysi-the-luxury-fitness-bracelet",
   "src_label": "Kickstarter",
+  "accent": "148,150,107",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "时尚健康追踪穿戴：把日常健康监测做进饰品化外观",
   "brief": {
-    "topbar": "Lumysi: Track Your Health. Wear It  · 可穿戴 · Kickstarter",
-    "eyebrow": "可穿戴 · Lumysi",
-    "h1": "Lumysi: Track Your Health. Wear It With Style.",
-    "subtitle": "创作者：Lumysi",
-    "verdict": "一款新上线的可穿戴设备，早期数据尚在积累中。",
+    "topbar": "Lumysi 时尚健康追踪穿戴 · 穿戴 · Kickstarter",
+    "eyebrow": "穿戴 · Kickstarter · 美国",
+    "h1": "Lumysi 时尚健康追踪穿戴",
+    "subtitle": "主打「好看好戴」的健康追踪可穿戴，日常监测身体数据，适合在意颜值的用户。",
+    "verdict": "饰品化健康穿戴是成熟赛道；尚无筹款数据，监测精度与续航是硬指标。",
     "specs": [
       [
         "品类",
@@ -66,7 +76,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "Lumysi: Track Your Health. Wear It With Style. 作为Kickstarter上一款可穿戴类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Lumysi 2026-06-30 上线 Kickstarter，暂无筹款数据。健康穿戴拼颜值+精度，可关注传感器方案、续航与实机佩戴效果。",
     "sources": "https://www.kickstarter.com/projects/lumysi/lumysi-the-luxury-fitness-bracelet"
   }
 }

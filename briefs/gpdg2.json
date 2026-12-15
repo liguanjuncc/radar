@@ -1,27 +1,27 @@
 {
-  "name": "www.indiegogo.com",
-  "cat": "other",
+  "name": "GPD G2 eGPU: The World's First Mini PC Featuring MCIO 8i and USB4 v2.0 Connectivity",
+  "cat": "gaming",
   "status": "live",
-  "raised": "$0",
-  "heat": 0,
-  "tag": "gpdg2",
+  "raised": "$194,581",
+  "heat": 100,
+  "tag": "256Gbps 双接口 eGPU 扩展坞",
   "slug": "gpdg2",
   "img": "gpdg2",
   "platform": "Indiegogo",
   "region": "海外",
-  "maker": "Indiegogo · ",
+  "maker": "Indiegogo · GPD HK",
   "src": "https://www.indiegogo.com/zh/projects/gpdhk/gpdg2",
   "src_label": "Indiegogo",
   "accent": "104,115,125",
-  "date": "2026-07-31",
+  "date": "2026-07-24",
   "ai_native": false,
-  "card_verdict": "Indiegogo 众筹中的科技产品，达成率 0%。",
+  "card_verdict": "GPD G2 迷你显卡坞：巴掌大的外置显卡，小主机也能跑大游戏",
   "brief": {
-    "topbar": "www.indiegogo.com · 科技 · Indiegogo",
-    "eyebrow": "Indiegogo 众筹",
-    "h1": "www.indiegogo.com",
-    "subtitle": "",
-    "verdict": "Indiegogo 众筹达成率 0%，已筹 $0，0 名支持者。",
+    "topbar": "GPD G2 · MCIO 8i + USB4 v2.0 eGPU 扩展坞 · 游戏 · Indiegogo",
+    "eyebrow": "游戏 · Indiegogo · 海外",
+    "h1": "GPD G2 · MCIO 8i + USB4 v2.0 eGPU 扩展坞",
+    "subtitle": "一款外置显卡扩展设备，配 MCIO 8i 与 USB4 v2.0 双接口，宣称 256Gbps 全对称带宽，给迷你主机和笔记本扩展高性能显卡。",
+    "verdict": "已筹 $194,581，接口规格走在前面，成败在于兼容性与显卡适配表现。",
     "specs": [
       [
         "平台",
@@ -33,23 +33,23 @@
       ],
       [
         "创作者",
-        ""
+        "GPD HK"
       ]
     ],
     "kpis": [
       [
         "已筹金额",
-        "$0",
+        "$194,581",
         "在 Indiegogo 上筹得"
       ],
       [
         "达成率",
-        "0%",
+        "20%",
         "众筹目标"
       ],
       [
         "支持者",
-        "0",
+        "48",
         "名支持者"
       ],
       [
@@ -60,17 +60,17 @@
     ],
     "positioning": [
       "它不是什么：不是一款成熟的消费级产品，而是 Indiegogo 上的众筹项目。",
-      "真正解决的活：通过差异化设计满足特定需求。",
+      "真正解决的活：MCIO 8i + USB4® 2.0 dual-port architecture with 256Gbps full-symmetric bandwidth and perfect fit support, instantly tran。",
       "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
     ],
     "why": [
       [
         "差异化定位",
-        "产品具有独特的差异化卖点"
+        "MCIO 8i + USB4® 2.0 dual-port architecture with 256Gbps full-symmetric bandwidth"
       ],
       [
         "市场验证",
-        "众筹阶段"
+        "众筹达成率 20%"
       ],
       [
         "平台背书",
@@ -79,7 +79,7 @@
     ],
     "opportunities": [
       "众筹进行中",
-      "支持者数据待更新",
+      "48 名支持者",
       "若能按时交付，可建立早期用户口碑"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
       "硬件产品的供应链和品控挑战巨大"
     ],
-    "conclusion": "www.indiegogo.com 在 Indiegogo 上以 0% 达成率获得了 0 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "Indiegogo 已筹 $194,581 的 eGPU 扩展坞，MCIO 8i + USB4 v2.0 属前瞻接口组合。对迷你主机用户有明确价值，建议跟踪实测带宽与兼容列表。",
     "sources": "https://www.indiegogo.com/zh/projects/gpdhk/gpdg2"
   }
 }

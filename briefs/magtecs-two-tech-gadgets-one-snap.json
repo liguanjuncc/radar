@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$7,869",
   "heat": 7,
-  "tag": "无线 游戏 鼠标 + ANC 耳塞 — A Magnetic 2-in-1 Kit ",
+  "tag": "鼠标耳机磁吸二合一",
   "slug": "magtecs-two-tech-gadgets-one-snap",
   "img": "magtecs-two-tech-gadgets-one-snap",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-11-17",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "游戏鼠标+降噪耳机二合一：磁吸拼成一套，出差打游戏一套搞定，工作游戏旅行都带它。",
   "brief": {
-    "topbar": "MAGTECS：Two Tech Gadgets, One Snap · 音频 · Kickstarter",
-    "eyebrow": "Wireless Gaming Mouse + ANC Earbuds — A ",
-    "h1": "Wireless Gaming Mouse + ANC Earbuds — A Magnetic 2-in-1 Kit for Work, Gaming & T",
-    "subtitle": "Wireless Gaming Mouse + ANC Earbuds — A Magnetic 2-in-1 Kit for Work, Gaming & Travel。MAGTECS 出品，来自 Hong Kong, Hong Kong。",
-    "verdict": "众筹达成率 65%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "MAGTECS · 无线游戏鼠标+降噪耳机磁吸套装 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · 中国香港",
+    "h1": "MAGTECS · 无线游戏鼠标+降噪耳机磁吸套装",
+    "subtitle": "磁吸二合一外设套装：无线游戏鼠标和主动降噪耳塞拼装成一套，面向游戏、办公和出差场景。",
+    "verdict": "已筹 $7,869，组合便携思路讨巧，成败在鼠标手感和耳机音质不能缩水。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "MAGTECS：Two Tech Gadgets, One Snap 在 Kickstarter 上以 65% 达成率获得了 7 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 $7,869，“鼠标+耳机”磁吸合体是差异点，建议重点考察两项单品的真实性能表现。",
     "sources": "https://www.kickstarter.com/projects/1518250351/magtecs-two-tech-gadgets-one-snap"
   }
 }

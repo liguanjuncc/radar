@@ -1,17 +1,27 @@
 {
   "name": "The Light Meter Watch: LMW-V1",
   "cat": "photo",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "自带测光表的腕表",
   "slug": "the-light-meter-watch-lmw-v1",
   "img": "the-light-meter-watch-lmw-v1",
-  "accent": "177,129,119",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "Edward Wells",
   "src": "https://www.kickstarter.com/projects/light-meter-watch/the-light-meter-watch-lmw-v1",
   "src_label": "Kickstarter",
+  "accent": "177,129,119",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "测光表腕表：表里装测光元件，抬腕测环境光，摄影师随身工具",
   "brief": {
-    "topbar": "The Light Meter Watch: LMW-V1 · 摄影影像 · Kickstarter",
-    "eyebrow": "摄影影像 · Edward Wells",
-    "h1": "The Light Meter Watch: LMW-V1",
-    "subtitle": "创作者：Edward Wells",
-    "verdict": "一款新上线的影像产品，早期数据尚在积累中。",
+    "topbar": "The Light Meter Watch LMW-V1 测光腕表 · 摄影 · Kickstarter",
+    "eyebrow": "摄影 · Kickstarter · 美国",
+    "h1": "The Light Meter Watch LMW-V1 测光腕表",
+    "subtitle": "内置测光表功能的腕表，抬腕测量环境光，为摄影曝光参数提供参考，摄影师随身工具。",
+    "verdict": "测光+腕表精准切摄影师人群；尚无筹款数据，测光精度是唯一硬指标。",
     "specs": [
       [
         "品类",
@@ -66,7 +76,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "The Light Meter Watch: LMW-V1 作为Kickstarter上一款摄影影像类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "LMW-V1 2026-06-30 上线 Kickstarter，暂无筹款数据。摄影配件人群精准，可关注测光范围/精度、校准方式与日常佩戴续航。",
     "sources": "https://www.kickstarter.com/projects/light-meter-watch/the-light-meter-watch-lmw-v1"
   }
 }

@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$40,000",
   "heat": 40,
-  "tag": "JERI 是一款 传感器y wellness br与 trans面向ming Pilates 与\nmo",
+  "tag": "普拉提感官香氛套装",
   "slug": "product-launch",
   "img": "product-launch",
   "platform": "Indiegogo",
@@ -13,15 +13,15 @@
   "src": "https://www.indiegogo.com/zh/projects/jeri/product-launch",
   "src_label": "Indiegogo",
   "accent": "104,115,125",
-  "date": "2026-11-23",
+  "date": "2026-11-16",
   "ai_native": false,
-  "card_verdict": "Indiegogo 众筹中的科技产品，达成率 17%。",
+  "card_verdict": "普拉提感官训练套装：用香氛、触感和仪式感改造运动体验，JERI的感官训练路线。",
   "brief": {
-    "topbar": "JERI – Re-imagining the Way You Move by  · 科技 · Indiegogo",
-    "eyebrow": "JERI is a sensory wellness brand transfo",
-    "h1": "JERI – Re-imagining the Way You Move by Barbara and Heather - Indiegogo",
-    "subtitle": "JERI is a sensory wellness brand transforming Pilates and\nmovement practice through scent, touch and ritual.",
-    "verdict": "Indiegogo 众筹达成率 17%，已筹 $40,000，19 名支持者。",
+    "topbar": "JERI · 普拉提感官训练套装 · 其他 · Indiegogo",
+    "eyebrow": "其他 · Indiegogo · 海外",
+    "h1": "JERI · 普拉提感官训练套装",
+    "subtitle": "运动wellness品牌JERI的产品：通过香氛、触感与仪式感设计，把普拉提和运动练习变成感官体验。",
+    "verdict": "目标 $40,000、达成率 4%，感官运动概念小众，众筹遇冷说明需求待验证。",
     "specs": [
       [
         "平台",
@@ -44,12 +44,12 @@
       ],
       [
         "达成率",
-        "17%",
+        "4%",
         "众筹目标"
       ],
       [
         "支持者",
-        "19",
+        "9",
         "名支持者"
       ],
       [
@@ -70,7 +70,7 @@
       ],
       [
         "市场验证",
-        "众筹达成率 17%"
+        "众筹达成率 4%"
       ],
       [
         "平台背书",
@@ -79,7 +79,7 @@
     ],
     "opportunities": [
       "众筹进行中",
-      "19 名支持者",
+      "9 名支持者",
       "若能按时交付，可建立早期用户口碑"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
       "硬件产品的供应链和品控挑战巨大"
     ],
-    "conclusion": "JERI – Re-imagining the Way Yo 在 Indiegogo 上以 17% 达成率获得了 19 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "达成率仅 4%、目标 $40,000；感官wellness是新概念但市场教育成本高，非硬件，谨慎参考。",
     "sources": "https://www.indiegogo.com/zh/projects/jeri/product-launch"
   }
 }

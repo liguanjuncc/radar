@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "¥1,384,408",
   "heat": 13,
-  "tag": "项目実行者株式会社山善",
+  "tag": "全固态安全大容量充电宝",
   "slug": "yamazen_bigblue1",
   "img": "yamazen_bigblue1",
   "platform": "Makuake",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-09-26",
   "ai_native": false,
-  "card_verdict": "Makuake 众筹中的日本科技产品，达成率 461%。",
+  "card_verdict": "山善全固态大容量充电宝：固态电芯主打安全，大容量兜底续航",
   "brief": {
-    "topbar": "全固体安全性追求大容量电池 · 科技 · Makuake",
-    "eyebrow": "项目実行者株式会社山善",
-    "h1": "全固体安全性追求大容量电池",
-    "subtitle": "项目実行者株式会社山善",
-    "verdict": "Makuake 众筹达成率 461%，已筹 ¥1,384,408，168 名支持者。",
+    "topbar": "山善 全固态电池大容量移动电源 · 其他 · Makuake",
+    "eyebrow": "其他 · Makuake · 日本",
+    "h1": "山善 全固态电池大容量移动电源",
+    "subtitle": "老牌山善出品的全固态移动电源：以固态电芯的安全性为核心卖点，大容量满足日常和出行的续航兜底。",
+    "verdict": "¥138 万达成 461%，全固态安全叙事好，但页面信息少需核验电芯规格。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "跨境购买的物流和售后保障问题",
       "日元汇率波动可能影响最终价格"
     ],
-    "conclusion": "全固体安全性追求大容量电池 在 Makuake 上以 461% 达成率获得了 168 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "\"全固态\"是电池升级的主线叙事，山善渠道稳。落地前重点核验真固态还是半固态，避免概念溢价。",
     "sources": "https://www.makuake.com/project/yamazen_bigblue1/"
   }
 }

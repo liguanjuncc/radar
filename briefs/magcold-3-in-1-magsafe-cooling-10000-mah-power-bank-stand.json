@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$2,320",
   "heat": 2,
-  "tag": "Cooling | 10000 mAh 充电宝 | Foladable 支架 | 15W MagSa",
+  "tag": "散热磁吸三合一充电宝",
   "slug": "magcold-3-in-1-magsafe-cooling-10000-mah-power-bank-stand",
   "img": "magcold-3-in-1-magsafe-cooling-10000-mah-power-bank-stand",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "183,116,45",
   "date": "2026-09-03",
   "ai_native": true,
-  "card_verdict": "一款主打差异化的穿戴，成败取决于量产交付与市场接受度。",
+  "card_verdict": "带主动散热的三合一磁吸充电宝支架：10000mAh，手机手表耳机齐充",
   "brief": {
-    "topbar": "MagCold: Active-Cooling MagSafe Power Bank Stand for Cooler · 穿戴 · Kickstarter",
-    "eyebrow": "Cooling",
-    "h1": "Cooling | 10000 mAh Power Bank | Foladable Stand | 15W MagSafe Charger | 3-in-1 ",
-    "subtitle": "Cooling | 10000 mAh Power Bank | Foladable Stand | 15W MagSafe Charger | 3-in-1 for Apple iPhone, Watch, AirPods & Samsung Buds。Korllo 出品，来自 San Jose, CA。",
-    "verdict": "众筹达成率 231%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "MagCold · 主动散热三合一磁吸充电宝支架 · 穿戴 · Kickstarter",
+    "eyebrow": "穿戴 · Kickstarter · San Jose, CA",
+    "h1": "MagCold · 主动散热三合一磁吸充电宝支架",
+    "subtitle": "给苹果全家桶准备的三合一充电宝：10000mAh 电量、15W 磁吸充电、可折叠支架，自带主动散热边充边玩不烫手。",
+    "verdict": "$2,320 早期验证，\"散热+磁吸\"直击边充边玩痛点，规格卷但差异化真实。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "MagCold: Active-Cooling MagSafe Power Bank Stand for Cooler 在 Kickstarter 上以 231% 达成率获得了 20 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "散热是磁吸充电宝的真痛点。体量尚小，建议跟进出货后的温控实测和 15W 磁吸兼容表现。",
     "sources": "https://www.kickstarter.com/projects/korllo/magcold-3-in-1-magsafe-cooling-10000-mah-power-bank-stand"
   }
 }

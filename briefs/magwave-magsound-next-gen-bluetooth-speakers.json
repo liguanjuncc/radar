@@ -1,17 +1,27 @@
 {
   "name": "MagWave + MagSound: Next Gen Bluetooth Speakers",
   "cat": "audio",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "双款蓝牙音箱组合",
   "slug": "magwave-magsound-next-gen-bluetooth-speakers",
   "img": "magwave-magsound-next-gen-bluetooth-speakers",
-  "accent": "165,147,146",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "MagBeat",
   "src": "https://www.kickstarter.com/projects/magbeat/magwave-magsound-next-gen-bluetooth-speakers",
   "src_label": "Kickstarter",
+  "accent": "165,147,146",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "MagWave 与 MagSound 蓝牙音箱组合：两款示放音设备，主打新一代无线播放体验。",
   "brief": {
-    "topbar": "MagWave + MagSound: Next Gen Blueto · 音频设备 · Kickstarter",
-    "eyebrow": "音频设备 · MagBeat",
-    "h1": "MagWave + MagSound: Next Gen Bluetooth Speakers",
-    "subtitle": "创作者：MagBeat",
-    "verdict": "一款新上线的音频产品，早期数据尚在积累中。",
+    "topbar": "MagWave + MagSound · 新一代蓝牙音箱组合 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · 美国",
+    "h1": "MagWave + MagSound · 新一代蓝牙音箱组合",
+    "subtitle": "MagBeat 推出的蓝牙音箱组合，一次众筹上新 MagWave 与 MagSound 两款无线放音设备。",
+    "verdict": "蓝牙音箱红海市场，双款齐发少见；金额未披露，关键看音质与差异化功能。",
     "specs": [
       [
         "品类",
@@ -66,7 +76,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "MagWave + MagSound: Next Gen Bluetooth Speakers 作为Kickstarter上一款音频设备类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Kickstarter 音频新项目，两款蓝牙音箱同台众筹，金额未披露。红海品类需有硬差异，建议跟进音质评测与定价再决定。",
     "sources": "https://www.kickstarter.com/projects/magbeat/magwave-magsound-next-gen-bluetooth-speakers"
   }
 }

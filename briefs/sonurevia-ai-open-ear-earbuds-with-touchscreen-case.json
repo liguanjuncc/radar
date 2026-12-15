@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$1,625",
   "heat": 1,
-  "tag": "6-Mic AI Clear Calls | AI Translation | 智能 Touchscreen Ca",
+  "tag": "带触屏充电仓的开放耳机",
   "slug": "sonurevia-ai-open-ear-earbuds-with-touchscreen-case",
   "img": "sonurevia-ai-open-ear-earbuds-with-touchscreen-case",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-12-10",
   "ai_native": true,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "开放式耳机+触屏充电仓：6麦克风AI通话、AI翻译、50小时续航，仓上直接操作。",
   "brief": {
-    "topbar": "Sonurevia: AI Open-Ear Earbuds with Touchscreen Case · 音频 · Kickstarter",
-    "eyebrow": "6-Mic AI Clear Calls",
-    "h1": "6-Mic AI Clear Calls | AI Translation | Smart Touchscreen Case | Directional Aud",
-    "subtitle": "6-Mic AI Clear Calls | AI Translation | Smart Touchscreen Case | Directional Audio | 13mm Drivers | BT 5.4 | Up to 50H | IPX5。Sonurevia 出品，来自 California City, CA。",
-    "verdict": "众筹达成率 162%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Sonurevia · 触屏充电仓AI开放式耳机 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · California City, CA",
+    "h1": "Sonurevia · 触屏充电仓AI开放式耳机",
+    "subtitle": "开放式耳塞：6麦克风AI通话、AI翻译、定向音频，充电仓自带触控屏，续航最长50小时。",
+    "verdict": "已筹 $1,625，触屏仓有新鲜感，开放式耳机红海里靠翻译功能突围难度不小。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Sonurevia: AI Open-Ear Earbuds with Touchscreen Case 在 Kickstarter 上以 162% 达成率获得了 27 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 $1,625，“触屏仓+AI翻译”是差异组合，建议关注翻译实用性与开放式音质表现。",
     "sources": "https://www.kickstarter.com/projects/1352332493/sonurevia-ai-open-ear-earbuds-with-touchscreen-case"
   }
 }

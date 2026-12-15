@@ -1,17 +1,27 @@
 {
   "name": "brizzz - Daily Nasal Wellness Device",
   "cat": "health",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "日常鼻腔护理仪",
   "slug": "brizzz-daily-nasal-wellness-device",
   "img": "brizzz-daily-nasal-wellness-device",
-  "accent": "123,88,173",
+  "platform": "Indiegogo",
+  "region": "美国",
+  "maker": "brizzz",
   "src": "https://www.indiegogo.com/en/projects/aliixtech-lab/brizzz",
   "src_label": "Indiegogo",
+  "accent": "123,88,173",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "brizzz 鼻腔护理仪：每天用的鼻腔健康护理设备。",
   "brief": {
-    "topbar": "brizzz - Daily Nasal Wellness Devic · 健康科技 · Indiegogo",
-    "eyebrow": "健康科技 · brizzz",
-    "h1": "brizzz - Daily Nasal Wellness Device",
-    "subtitle": "Indiegogo平台上一款健康科技众筹项目，正在进行中。",
-    "verdict": "一款AI驱动的健康科技，有待观察。",
+    "topbar": "brizzz · 日常鼻腔护理设备 · 健康 · Indiegogo",
+    "eyebrow": "健康 · Indiegogo · 美国",
+    "h1": "brizzz · 日常鼻腔护理设备",
+    "subtitle": "面向日常使用的鼻腔健康护理设备，主打温和的每日鼻腔护理。",
+    "verdict": "鼻腔护理是细分日常需求，关键在体感舒适度与清洁效果。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Indiegogo的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "brizzz - Daily Nasal Wellness Device 作为Indiegogo上一款健康科技类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Indiegogo 健康项目，鼻腔护理细分品类。建议核实护理原理与用户实测反馈。",
     "sources": "https://www.indiegogo.com/en/projects/aliixtech-lab/brizzz"
   }
 }

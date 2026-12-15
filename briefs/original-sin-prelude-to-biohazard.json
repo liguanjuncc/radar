@@ -1,93 +1,87 @@
 {
   "name": "ORIGINAL SIN: Prelude to Biohazard",
-  "cat": "other",
+  "cat": "gaming",
   "status": "live",
-  "raised": "$100,000",
-  "heat": 100,
-  "tag": "原罪: 序章 to 生化危机 是一款 粉丝 电影tic preque",
+  "raised": "$99,944",
+  "heat": 35,
+  "tag": "生化题材恐怖生存游戏",
   "slug": "original-sin-prelude-to-biohazard",
   "img": "original-sin-prelude-to-biohazard",
   "platform": "Indiegogo",
-  "region": "海外",
-  "maker": "Indiegogo · ROE Network",
-  "src": "https://www.indiegogo.com/zh/projects/roe-network/original-sin-prelude-to-biohazard",
+  "region": "美国",
+  "maker": "ROE Network",
+  "src": "https://www.indiegogo.com/en/projects/roe-network/original-sin-prelude-to-biohazard",
   "src_label": "Indiegogo",
-  "accent": "104,115,125",
-  "date": "2026-07-28",
-  "ai_native": true,
-  "card_verdict": "Indiegogo 众筹中的科技产品，达成率 137%。",
+  "accent": "97,157,132",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "ORIGINAL SIN：'Biohazard'式生化恐怖题材的生存游戏新作",
   "brief": {
-    "topbar": "ORIGINAL SIN: Prelude to Biohazard by RO · 科技 · Indiegogo",
-    "eyebrow": "Original Sin: Prelude to Biohazard is a ",
-    "h1": "ORIGINAL SIN: Prelude to Biohazard by ROE Network - Indiegogo",
-    "subtitle": "Original Sin: Prelude to Biohazard is a Fan cinematic prequel to the 1996 classic that defined survival horror, an opportunity to return to the origins of the Arklay Mountain incident and tell the sto",
-    "verdict": "Indiegogo 众筹达成率 137%，已筹 $100,000，542 名支持者。",
+    "topbar": "ORIGINAL SIN: Prelude to Biohazard · 生存游戏 · 游戏 · Indiegogo",
+    "eyebrow": "游戏 · Indiegogo · 美国",
+    "h1": "ORIGINAL SIN: Prelude to Biohazard · 生存游戏",
+    "subtitle": "生化恐怖题材的生存游戏，故事围绕'Biohazard'式世界观展开（玩法信息有限）。",
+    "verdict": "筹$10万，游戏众筹体量小，完成度与发行平台是关键。",
     "specs": [
+      [
+        "品类",
+        "游戏硬件"
+      ],
       [
         "平台",
         "Indiegogo"
       ],
       [
-        "品类",
-        ""
+        "状态",
+        "众筹中"
       ],
       [
-        "创作者",
-        "ROE Network"
+        "资金",
+        "$99,944"
       ]
     ],
     "kpis": [
       [
-        "已筹金额",
-        "$100,000",
-        "在 Indiegogo 上筹得"
+        "众筹金额",
+        "$99,944",
+        "已筹集总金额"
       ],
       [
-        "达成率",
-        "137%",
-        "众筹目标"
-      ],
-      [
-        "支持者",
-        "542",
-        "名支持者"
-      ],
-      [
-        "状态",
-        "众筹中",
-        ""
+        "热度指数",
+        "35",
+        "早期阶段"
       ]
     ],
     "positioning": [
-      "它不是什么：不是一款成熟的消费级产品，而是 Indiegogo 上的众筹项目。",
-      "真正解决的活：Original Sin: Prelude to Biohazard is a Fan cinematic prequel to the 1996 classic that defined survival horror, an oppor。",
-      "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+      "传统游戏主机 / 标准PC外设",
+      "通过游戏硬件创新解决细分场景中的特定痛点",
+      "Indiegogo 同类项目 + 消费电子大厂"
     ],
     "why": [
       [
-        "差异化定位",
-        "Original Sin: Prelude to Biohazard is a Fan cinematic prequel to the 1996 classi"
+        "窗口期机会",
+        "项目仍在众筹中，可及时追踪数据变化和社区反馈。"
       ],
       [
-        "市场验证",
-        "众筹达成率 137%"
+        "创新设计",
+        "游戏硬件领域的创新尝试，具备差异化竞争潜力。"
       ],
       [
-        "平台背书",
-        "Indiegogo 平台上的创新项目"
+        "众筹背书",
+        "Indiegogo平台验证过的产品概念，降低早期决策风险。"
       ]
     ],
     "opportunities": [
-      "众筹达成率 137%，市场需求得到初步验证",
-      "542 名支持者",
-      "若能按时交付，可建立早期用户口碑"
+      "作为新上线项目，通过差异化定位和精准营销有机会获得早期用户认可。",
+      "游戏硬件赛道持续增长，用户对新形态硬件接受度不断提升。",
+      "众筹正在进行中，数据走势可实时观测，为决策提供动态依据。"
     ],
     "risks": [
-      "众筹产品交付风险高，量产质量与时间表不确定",
-      "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
-      "硬件产品的供应链和品控挑战巨大"
+      "尚未获得显著资金支持，产品概念的市场验证不足，需谨慎评估。",
+      "来自Indiegogo的众筹项目，供应链成熟度和品控能力需要进一步验证。",
+      "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "ORIGINAL SIN: Prelude to Bioha 在 Indiegogo 上以 137% 达成率获得了 542 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
-    "sources": "https://www.indiegogo.com/zh/projects/roe-network/original-sin-prelude-to-biohazard"
+    "conclusion": "Indiegogo众筹$10万，非硬件游戏项目，仅作游戏周边选品参考。",
+    "sources": "https://www.indiegogo.com/en/projects/roe-network/original-sin-prelude-to-biohazard"
   }
 }

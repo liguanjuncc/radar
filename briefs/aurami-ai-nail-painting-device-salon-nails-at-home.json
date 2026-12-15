@@ -1,10 +1,10 @@
 {
   "name": "Aurami AI Nail Painting Device: Your Nail Salon at Home",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "$201,748",
   "heat": 100,
-  "tag": "Salon-Quality Results丨15-Min PAInting丨0.1 mm Precision丨Gentl",
+  "tag": "15分钟自动做完美甲",
   "slug": "aurami-ai-nail-painting-device-salon-nails-at-home",
   "img": "aurami-ai-nail-painting-device-salon-nails-at-home",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-09-02",
   "ai_native": true,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "家用 AI 美甲机：15 分钟自动涂完一双手，0.1mm 精度+温和 UV 固化",
   "brief": {
-    "topbar": "Aurami AI Nail Painting Device: Your Nail Salon at Home · DIY · Kickstarter",
-    "eyebrow": "Salon-Quality Results丨15-Min Painting丨0.",
-    "h1": "Salon-Quality Results丨15-Min Painting丨0.1 mm Precision丨Gentle UV Curing丨Healthy ",
-    "subtitle": "Salon-Quality Results丨15-Min Painting丨0.1 mm Precision丨Gentle UV Curing丨Healthy for Nails丨Easy Removal丨Change Colors Anytime。Aurami 出品，来自 Delaware, OH。",
-    "verdict": "众筹达成率 1008%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Aurami · 家用 AI 自动美甲机 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Delaware, OH",
+    "h1": "Aurami · 家用 AI 自动美甲机",
+    "subtitle": "把美甲店搬回家：机器自动上色，15 分钟完成一双手，0.1mm 涂抹精度加温和 UV 固化，可随时换色。",
+    "verdict": "$20 万已验证\"懒人美甲\"需求，成败在涂抹均匀度和换色清洁体验。",
     "specs": [
       [
         "平台",
@@ -91,7 +91,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 尚可，但仍需观察"
     ],
-    "conclusion": "Aurami AI Nail Painting Device: Your Nail Salon at Home 在 Kickstarter 上以 1008% 达成率获得了 346 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "家用美容仪赛道的大单品潜力股。已筹 $201,748，重点评估耗材模式（甲油胶囊）与售后返修率。",
     "sources": "https://www.kickstarter.com/projects/aurami/aurami-ai-nail-painting-device-salon-nails-at-home"
   }
 }

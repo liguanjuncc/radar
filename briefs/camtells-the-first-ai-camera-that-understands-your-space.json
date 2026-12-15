@@ -1,17 +1,27 @@
 {
   "name": "Camtells: The First AI Camera That Understands Your Space",
   "cat": "photo",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "空间感知 AI 摄像头",
   "slug": "camtells-the-first-ai-camera-that-understands-your-space",
   "img": "camtells-the-first-ai-camera-that-understands-your-space",
-  "accent": "111,101,124",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "Camtells",
   "src": "https://www.kickstarter.com/projects/948304531/camtells-the-first-ai-camera-that-understands-your-space",
   "src_label": "Kickstarter",
+  "accent": "111,101,124",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "能理解空间的 AI 摄像头：识别房间布局与变化，不止看画面",
   "brief": {
-    "topbar": "Camtells: The First AI Camera That  · 摄影影像 · Kickstarter",
-    "eyebrow": "摄影影像 · Camtells",
-    "h1": "Camtells: The First AI Camera That Understands Your Space",
-    "subtitle": "创作者：Camtells",
-    "verdict": "一款AI驱动的影像产品，有待观察，AI应用值得关注。",
+    "topbar": "Camtells 空间感知 AI 摄像头 · 摄影 · Kickstarter",
+    "eyebrow": "摄影 · Kickstarter · 美国",
+    "h1": "Camtells 空间感知 AI 摄像头",
+    "subtitle": "主打空间理解能力的 AI 摄像头，能识别环境布局与场景变化，面向家庭与空间监控。",
+    "verdict": "空间语义是家用摄像头的进阶差异点；尚无筹款数据，识别准确率与隐私设计是关键。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "Camtells: The First AI Camera That Understands Your Space 作为Kickstarter上一款摄影影像类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Camtells 2026-06-30 上线 Kickstarter，暂无筹款数据。AI 摄像头比拼识别深度，可关注空间建模能力、误报率与本地存储隐私方案。",
     "sources": "https://www.kickstarter.com/projects/948304531/camtells-the-first-ai-camera-that-understands-your-space"
   }
 }

@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "€221",
   "heat": 0,
-  "tag": " best 移动 extension 面向 every 蓝牙-音箱.",
+  "tag": "给蓝牙音箱补低音的炮",
   "slug": "moove-sub-208-mobile-battery-subwoofer",
   "img": "moove-sub-208-mobile-battery-subwoofer",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-09-14",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "便携低音炮：自带电池，给任何蓝牙音箱补上缺失的低频",
   "brief": {
-    "topbar": "Moove Sub 208 | Mobile Battery-Subwoofer · 音频 · Kickstarter",
-    "eyebrow": "The best mobile extension for every Blue",
-    "h1": "The best mobile extension for every Bluetooth-Speaker.",
-    "subtitle": "The best mobile extension for every Bluetooth-Speaker.。Erik Kahnert 出品，来自 Dusseldorf, Germany。",
-    "verdict": "众筹达成率 0%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Moove Sub 208 · 便携式电池低音炮 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · 德国",
+    "h1": "Moove Sub 208 · 便携式电池低音炮",
+    "subtitle": "专为蓝牙音箱设计的移动低音扩展炮：内置电池随身带，接上现有音箱即补低频，小音箱也能有浑厚低音。",
+    "verdict": "€221 的音频外设，思路巧但教育成本高——用户要先懂\"低音炮扩展\"。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Moove Sub 208 | Mobile Battery-Subwoofer 在 Kickstarter 上以 0% 达成率获得了 4 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "补位型音频配件，解决小音箱低音弱的真痛点。市场教育成本高，适合作为音频细分参考而非走量款。",
     "sources": "https://www.kickstarter.com/projects/moove-sub-208/moove-sub-208-mobile-battery-subwoofer"
   }
 }

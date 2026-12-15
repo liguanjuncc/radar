@@ -1,17 +1,27 @@
 {
   "name": "EH-01. A compact experimental sampler synth.",
   "cat": "audio",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "紧凑型采样合成器",
   "slug": "eh-01-a-compact-experimental-sampler-synth",
   "img": "eh-01-a-compact-experimental-sampler-synth",
-  "accent": "130,100,198",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "Edgehog Systems",
   "src": "https://www.kickstarter.com/projects/1397757174/eh-01-a-compact-experimental-sampler-synth",
   "src_label": "Kickstarter",
+  "accent": "130,100,198",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "紧凑型实验采样合成器：便携机身玩采样与声音实验",
   "brief": {
-    "topbar": "EH-01. A compact experimental sampl · 音频设备 · Kickstarter",
-    "eyebrow": "音频设备 · Edgehog Systems",
-    "h1": "EH-01. A compact experimental sampler synth.",
-    "subtitle": "创作者：Edgehog Systems",
-    "verdict": "一款新上线的音频产品，早期数据尚在积累中。",
+    "topbar": "EH-01 紧凑型实验采样合成器 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · 美国",
+    "h1": "EH-01 紧凑型实验采样合成器",
+    "subtitle": "紧凑型实验向采样合成器，采样与声音设计在便携机身里完成，适合音乐人与声音玩家。",
+    "verdict": "便携实验合成器切独立音乐人圈层；尚无筹款数据，音色引擎与操作手感是口碑点。",
     "specs": [
       [
         "品类",
@@ -66,7 +76,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "EH-01. A compact experimental sampler synth. 作为Kickstarter上一款音频设备类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "EH-01 2026-06-30 上线 Kickstarter，暂无筹款数据。便携合成器社区活跃，可关注采样规格、音色引擎、续航与实机演示。",
     "sources": "https://www.kickstarter.com/projects/1397757174/eh-01-a-compact-experimental-sampler-synth"
   }
 }

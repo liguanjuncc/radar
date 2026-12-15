@@ -1,17 +1,27 @@
 {
   "name": "生涯無料】AI作業を17キーに集約。話すだけで仕事が進むAIキーボード",
   "cat": "other",
+  "status": "live",
+  "raised": "¥624,734,075",
+  "heat": 40,
+  "tag": "17键语音AI快捷键盘",
   "slug": "ai-17-ai",
   "img": "ai-17-ai",
-  "accent": "112,124,108",
+  "platform": "Makuake",
+  "region": "日本",
+  "maker": "Makuake · 日本",
   "src": "https://www.makuake.com/project/ai_keyboard/",
   "src_label": "Makuake",
+  "accent": "112,124,108",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "17键AI键盘：语音指令一键唤起，把AI工作流压进小键盘（终身免费）",
   "brief": {
-    "topbar": "生涯無料】AI作業を17キーに集約。話すだけで仕事が進むAIキーボード · 创新硬件 · Makuake",
-    "eyebrow": "创新硬件 · Makuake · 日本",
-    "h1": "生涯無料】AI作業を17キーに集約。話すだけで仕事が進むAIキーボード",
-    "subtitle": "Makuake平台上一款创新硬件众筹项目，正在进行中。",
-    "verdict": "一款AI驱动的创新产品，有待进一步验证。",
+    "topbar": "17键AI快捷键盘 · 终身免费 · 其他 · Makuake",
+    "eyebrow": "其他 · Makuake · 日本",
+    "h1": "17键AI快捷键盘 · 终身免费",
+    "subtitle": "只有17个键的AI快捷键盘，说话就能驱动AI干活，官方承诺终身免费。",
+    "verdict": "筹¥6.25亿踩中AI风口，免费模式的可持续性存疑。",
     "specs": [
       [
         "品类",
@@ -76,7 +86,7 @@
       "来自Makuake的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "生涯無料】AI作業を17キーに集約。話すだけで仕事が進むAIキーボード 作为Makuake上一款创新硬件类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Makuake众筹¥6.25亿，AI功能硬件化趋势品，适合AI配件选品参考。",
     "sources": "https://www.makuake.com/project/ai_keyboard/"
   }
 }

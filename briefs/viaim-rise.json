@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$20,000",
   "heat": 20,
-  "tag": "智能 保护壳 Quick Record | Talk to Claude Code & Codex | Lear",
+  "tag": "开口就调AI的会议耳机",
   "slug": "viaim-rise",
   "img": "viaim-rise",
   "platform": "Indiegogo",
@@ -13,15 +13,15 @@
   "src": "https://www.indiegogo.com/zh/projects/viaim/viaim-rise",
   "src_label": "Indiegogo",
   "accent": "89,113,135",
-  "date": "2026-09-15",
+  "date": "2026-09-09",
   "ai_native": true,
-  "card_verdict": "Indiegogo 众筹中的音频产品，达成率 99%。",
+  "card_verdict": "AI 工作耳机：免手记录会议通话，直接调 ChatGPT/Claude 整理待办推进任务",
   "brief": {
-    "topbar": "viaim Rise: AI Agent Earbuds for ChatGPT · 音频 · Indiegogo",
-    "eyebrow": "Smart Case Quick Record | Talk to Claude",
-    "h1": "viaim Rise: AI Agent Earbuds for ChatGPT, Claude & Gemini by viaim - Indiegogo",
-    "subtitle": "Smart Case Quick Record | Talk to Claude Code & Codex | Learns How You Work | Remembers Project Context | 78 Languages · 145 Accents | Up to 30 Hours",
-    "verdict": "Indiegogo 众筹达成率 99%，已筹 $20,000，75 名支持者。",
+    "topbar": "viaim Rise · AI Agent 耳机（ChatGPT/Claude/Gemini） · 音频 · Indiegogo",
+    "eyebrow": "音频 · Indiegogo · 海外",
+    "h1": "viaim Rise · AI Agent 耳机（ChatGPT/Claude/Gemini）",
+    "subtitle": "为知识工作设计的 AI 耳机：免手记录会议与通话内容，保持项目上下文，直接调用 ChatGPT、Claude、Gemini 推进下一步任务。",
+    "verdict": "达成率 41% 偏冷，AI 耳机赛道拥挤，真正的门槛在语音转写准确率。",
     "specs": [
       [
         "平台",
@@ -44,12 +44,12 @@
       ],
       [
         "达成率",
-        "99%",
+        "41%",
         "众筹目标"
       ],
       [
         "支持者",
-        "75",
+        "33",
         "名支持者"
       ],
       [
@@ -60,17 +60,17 @@
     ],
     "positioning": [
       "它不是什么：不是一款成熟的消费级产品，而是 Indiegogo 上的众筹项目。",
-      "真正解决的活：Smart Case Quick Record | Talk to Claude Code & Codex | Learns How You Work | Remembers Project Context | 78 Languages ·。",
+      "真正解决的活：Capture meetings and calls hands-free, keep every project in context, and move the next task forward with ChatGPT, Claud。",
       "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
     ],
     "why": [
       [
         "差异化定位",
-        "Smart Case Quick Record | Talk to Claude Code & Codex | Learns How You Work | Re"
+        "Capture meetings and calls hands-free, keep every project in context, and move t"
       ],
       [
         "市场验证",
-        "众筹达成率 99%"
+        "众筹达成率 41%"
       ],
       [
         "平台背书",
@@ -79,7 +79,7 @@
     ],
     "opportunities": [
       "众筹进行中",
-      "75 名支持者",
+      "33 名支持者",
       "若能按时交付，可建立早期用户口碑"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
       "硬件产品的供应链和品控挑战巨大"
     ],
-    "conclusion": "viaim Rise: AI Agent Earbuds f 在 Indiegogo 上以 99% 达成率获得了 75 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "\"耳机即 AI 入口\"方向对，但 $20,000/41% 显示市场并不买账。谨慎评估，重点看转写与延迟实测。",
     "sources": "https://www.indiegogo.com/zh/projects/viaim/viaim-rise"
   }
 }

@@ -2,9 +2,9 @@
   "name": "家无线充电器外电池PC巻取45W",
   "cat": "other",
   "status": "live",
-  "raised": "¥11,362,752",
+  "raised": "¥11,047,652",
   "heat": 100,
-  "tag": "―・无线充电・充电ー３１SMARTCOBY Ex06 Wireless2.2 Built in CORD REEL※以後",
+  "tag": "自带卷线器的多合一充电站",
   "slug": "smartcoby-ex06",
   "img": "smartcoby-ex06",
   "platform": "Makuake",
@@ -13,15 +13,15 @@
   "src": "https://www.makuake.com/project/smartcoby-ex06/",
   "src_label": "Makuake",
   "accent": "89,113,135",
-  "date": "2026-11-16",
+  "date": "2026-11-15",
   "ai_native": false,
-  "card_verdict": "Makuake 众筹中的日本科技产品，达成率 3787%。",
+  "card_verdict": "多合一充电站：无线充电+内置卷线充电线+移动电源，45W能喂笔记本，出门不用带线。",
   "brief": {
-    "topbar": "家无线充电器外电池PC巻取45W · 科技 · Makuake",
-    "eyebrow": "―・无线充电・充电ー３１SMARTCOBY Ex06 Wireless2.2 B",
-    "h1": "家无线充电器外电池PC巻取45W",
-    "subtitle": "―・无线充电・充电ー３１SMARTCOBY Ex06 Wireless2.2 Built in CORD REEL※以後Ex06显示家无线充电器外智能手机电池ーPC充电必要内蔵ー引出場所设备合使方変一充",
-    "verdict": "Makuake 众筹达成率 3787%，已筹 ¥11,362,752，1243 名支持者。",
+    "topbar": "SMARTCOBY Ex06 · 自带卷线器的无线充电移动电源 · 其他 · Makuake",
+    "eyebrow": "其他 · Makuake · 日本",
+    "h1": "SMARTCOBY Ex06 · 自带卷线器的无线充电移动电源",
+    "subtitle": "桌面/出行两用充电站：无线充电、内置可伸缩充电线、移动电源三合一，45W输出可充笔记本。",
+    "verdict": "已筹 ¥1105万、达成 3682%，“自带线+无线充”踩中日本用户收纳痛点，品控决定复购。",
     "specs": [
       [
         "平台",
@@ -39,17 +39,17 @@
     "kpis": [
       [
         "已筹金额",
-        "¥11,362,752",
+        "¥11,047,652",
         "在 Makuake 上筹得"
       ],
       [
         "达成率",
-        "3787%",
+        "3682%",
         "众筹目标"
       ],
       [
         "支持者",
-        "1243",
+        "1209",
         "名支持者"
       ],
       [
@@ -70,7 +70,7 @@
       ],
       [
         "市场验证",
-        "众筹达成率 3787%"
+        "众筹达成率 3682%"
       ],
       [
         "日本品质",
@@ -78,8 +78,8 @@
       ]
     ],
     "opportunities": [
-      "众筹达成率 3787%，市场需求得到初步验证",
-      "1243 名支持者",
+      "众筹达成率 3682%，市场需求得到初步验证",
+      "1209 名支持者",
       "日本制造品质背书"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "跨境购买的物流和售后保障问题",
       "日元汇率波动可能影响最终价格"
     ],
-    "conclusion": "家无线充电器外电池PC巻取45W 在 Makuake 上以 3787% 达成率获得了 1243 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "已筹 ¥11,047,652、达成 3682%，卷线器+多合一形态在日本大卖，是充电收纳类标杆样本。",
     "sources": "https://www.makuake.com/project/smartcoby-ex06/"
   }
 }

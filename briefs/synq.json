@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$565",
   "heat": 0,
-  "tag": "One 手表, two 耳塞, zero fumbling. Flip it open, take ca",
+  "tag": "手表耳机二合一翻盖设计",
   "slug": "synq",
   "img": "synq",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-12-14",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "手表耳机二合一：翻开表盖取出耳机就能打电话听音乐，出门少带一件设备。",
   "brief": {
-    "topbar": "SYNQ: The Future of Wearables Opens at a Touch · 音频 · Kickstarter",
-    "eyebrow": "One watch, two earbuds, zero fumbling. F",
-    "h1": "One watch, two earbuds, zero fumbling. Flip it open, take calls and play music w",
-    "subtitle": "One watch, two earbuds, zero fumbling. Flip it open, take calls and play music without reaching for your phone.。Volt Works 出品，来自 New York, NY。",
-    "verdict": "众筹达成率 459%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "SYNQ · 手表耳机二合一智能手表 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · 美国纽约",
+    "h1": "SYNQ · 手表耳机二合一智能手表",
+    "subtitle": "翻盖智能手表：表身内置一对真无线耳机，翻开表盖取出即用，接电话听歌不用掏手机。",
+    "verdict": "已筹 $565，二合一形态省事有新意，但耳机音质与表体体积是最大考验。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "SYNQ: The Future of Wearables Opens at a Touch 在 Kickstarter 上以 459% 达成率获得了 5 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 $565 起步，手表+耳机合体是穿戴差异形态，建议跟踪佩戴体积与音质反馈。",
     "sources": "https://www.kickstarter.com/projects/volt-works/synq"
   }
 }

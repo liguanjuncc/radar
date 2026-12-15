@@ -1,17 +1,27 @@
 {
   "name": "Pongbot Aura-The First Ultralight AI Coach Multi-Sport Robot",
   "cat": "smarthome",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "超轻 AI 多球种陪练机器人",
   "slug": "pongbot-aura-the-first-ultralight-ai-coach-multi-sport-robot",
   "img": "pongbot-aura-the-first-ultralight-ai-coach-multi-sport-robot",
-  "accent": "148,92,183",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "PongBot",
   "src": "https://www.kickstarter.com/projects/pongbot/aura-the-worlds-first-ultra-light-ai-multi-sport-robot",
   "src_label": "Kickstarter",
+  "accent": "148,92,183",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "超轻 AI 陪练机器人：一台覆盖多球种训练，带 AI 教练",
   "brief": {
-    "topbar": "Pongbot Aura-The First Ultralight A · 智能家居 · Kickstarter",
-    "eyebrow": "智能家居 · PongBot",
-    "h1": "Pongbot Aura-The First Ultralight AI Coach Multi-Sport Robot",
-    "subtitle": "创作者：PongBot",
-    "verdict": "一款AI驱动的智能家居，有待观察，AI应用值得关注。",
+    "topbar": "Pongbot Aura 超轻 AI 多球种陪练机器人 · 智能家居 · Kickstarter",
+    "eyebrow": "智能家居 · Kickstarter · 美国",
+    "h1": "Pongbot Aura 超轻 AI 多球种陪练机器人",
+    "subtitle": "主打轻量的 AI 多球种陪练机器人，一台设备覆盖多种球类训练，并提供 AI 教练指导。",
+    "verdict": "多球种+AI 教练切家庭训练场景；尚无筹款数据，发球稳定性与识别准确度待验证。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "Pongbot Aura-The First Ultralight AI Coach Multi-Sport Robot 作为Kickstarter上一款智能家居类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Pongbot Aura 2026-06-30 上线 Kickstarter，暂无筹款数据。智能陪练机器人赛道升温，可关注球种覆盖、AI 指导能力与整机重量。",
     "sources": "https://www.kickstarter.com/projects/pongbot/aura-the-worlds-first-ultra-light-ai-multi-sport-robot"
   }
 }

@@ -1,17 +1,27 @@
 {
   "name": "Jerma AI health earphone",
   "cat": "audio",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "能测健康数据的耳机",
   "slug": "jerma-ai-health-earphone",
   "img": "jerma-ai-health-earphone",
-  "accent": "144,144,128",
+  "platform": "Indiegogo",
+  "region": "美国",
+  "maker": "Jerma",
   "src": "https://www.indiegogo.com/en/projects/jerma/jerma",
   "src_label": "Indiegogo",
+  "accent": "144,144,128",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "Jerma AI 健康耳机：戴耳机听歌顺带监测健康数据。",
   "brief": {
-    "topbar": "Jerma AI health earphone · 音频设备 · Indiegogo",
-    "eyebrow": "音频设备 · Jerma",
-    "h1": "Jerma AI health earphone",
-    "subtitle": "Indiegogo平台上一款音频设备众筹项目，正在进行中。",
-    "verdict": "一款AI驱动的音频产品，有待观察。",
+    "topbar": "Jerma AI Health Earphone · AI 健康监测耳机 · 音频 · Indiegogo",
+    "eyebrow": "音频 · Indiegogo · 美国",
+    "h1": "Jerma AI Health Earphone · AI 健康监测耳机",
+    "subtitle": "在听歌之外提供健康数据监测的 AI 耳机，面向日常健康关注人群。",
+    "verdict": "耳机+健康监测跨界成立；关键在监测数据准确度与合规性。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Indiegogo的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "Jerma AI health earphone 作为Indiegogo上一款音频设备类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Indiegogo 音频项目，健康耳机方向。建议核实监测指标、准确度与相关认证。",
     "sources": "https://www.indiegogo.com/en/projects/jerma/jerma"
   }
 }

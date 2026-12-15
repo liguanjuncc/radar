@@ -1,10 +1,10 @@
 {
   "name": "OKUVAYA – Sail & Freedive Around the World",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "$0",
   "heat": 0,
-  "tag": "An everywhere 家居 面向 freedivers, ocean lovers 与 adventur",
+  "tag": "帆船自由潜水环球计划",
   "slug": "okuvaya-sail-freedive-around-the-world",
   "img": "okuvaya-sail-freedive-around-the-world",
   "platform": "Indiegogo",
@@ -13,15 +13,15 @@
   "src": "https://www.indiegogo.com/zh/projects/fabian-gunther/okuvaya-sail-freedive-around-the-world",
   "src_label": "Indiegogo",
   "accent": "104,115,125",
-  "date": "2026-12-08",
+  "date": "2026-12-06",
   "ai_native": true,
-  "card_verdict": "Indiegogo 众筹中的DIY产品，达成率 17%。",
+  "card_verdict": "环球帆船自由潜水众筹：为完成木制双体帆船筹资，面向自由潜水和海洋爱好者社区。",
   "brief": {
-    "topbar": "OKUVAYA – Sail & Freedive Around the Wor · DIY · Indiegogo",
-    "eyebrow": "An everywhere home for freedivers, ocean",
-    "h1": "OKUVAYA – Sail & Freedive Around the World by Fabian Günther - Indiegogo",
-    "subtitle": "An everywhere home for freedivers, ocean lovers and adventurers. Help me finish building the wooden catamaran I was given in 2018, and share some time aboard with me!",
-    "verdict": "Indiegogo 众筹达成率 17%，已筹 $0，14 名支持者。",
+    "topbar": "OKUVAYA · 环球帆船自由潜水计划 · 手工/DIY · Indiegogo",
+    "eyebrow": "手工/DIY · Indiegogo · 海外",
+    "h1": "OKUVAYA · 环球帆船自由潜水计划",
+    "subtitle": "个人航海众筹：帮助创作者完成木制双体帆船的建造，开启帆船与自由潜水的环球旅程。",
+    "verdict": "达成率 17%（$0 起步），个人梦想型项目无产品回报逻辑，非硬件选品标的。",
     "specs": [
       [
         "平台",
@@ -49,7 +49,7 @@
       ],
       [
         "支持者",
-        "14",
+        "13",
         "名支持者"
       ],
       [
@@ -79,7 +79,7 @@
     ],
     "opportunities": [
       "众筹进行中",
-      "14 名支持者",
+      "13 名支持者",
       "若能按时交付，可建立早期用户口碑"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
       "硬件产品的供应链和品控挑战巨大"
     ],
-    "conclusion": "OKUVAYA – Sail & Freedive Arou 在 Indiegogo 上以 17% 达成率获得了 14 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "达成率 17%，本质是个人航海梦想众筹，无消费电子属性，建议移出硬件雷达。",
     "sources": "https://www.indiegogo.com/zh/projects/fabian-gunther/okuvaya-sail-freedive-around-the-world"
   }
 }

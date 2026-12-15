@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "€200",
   "heat": 0,
-  "tag": "A 专业版grammable USB 数据线 搭载 WiFi management, browser-based",
+  "tag": "面向安全研究的可编程 USB 线",
   "slug": "wirex",
   "img": "wirex",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "111,128,110",
   "date": "2026-07-31",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "可编程 USB 线：自带 WiFi 与浏览器配置，可做 HID 自动化，给安全研究员用。",
   "brief": {
-    "topbar": "WireX - The Smart USB Cable for Security Research · DIY · Kickstarter",
-    "eyebrow": "A programmable USB cable with WiFi manag",
-    "h1": "A programmable USB cable with WiFi management, browser-based configuration, HID ",
-    "subtitle": "A programmable USB cable with WiFi management, browser-based configuration, HID automation—designed for cybersecurity professionals。Bhawna 出品，来自 Berlin, Germany。",
-    "verdict": "众筹达成率 10%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "WireX · 安全研究用可编程 USB 数据线 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · 德国柏林",
+    "h1": "WireX · 安全研究用可编程 USB 数据线",
+    "subtitle": "一根面向网络安全从业者的可编程 USB 数据线，支持 WiFi 管理、浏览器配置与 HID 自动化操作。",
+    "verdict": "仅筹 €200，极客定位明确但受众窄，关键在工具链完善度与渗透测试人群口碑。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "WireX - The Smart USB Cable for Security Research 在 Kickstarter 上以 10% 达成率获得了 2 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 仅筹 €200 的安全研究 USB 线，属于专业极客工具。大众选品价值低，可作安全行业工具观察。",
     "sources": "https://www.kickstarter.com/projects/bhawnacreator/wirex"
   }
 }

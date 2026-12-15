@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$0",
   "heat": 0,
-  "tag": "A sacred-geometry Talisman 搭载 蓝牙 tracking, designed",
+  "tag": "神圣几何造型蓝牙防丢挂饰",
   "slug": "talisman",
   "img": "talisman",
   "platform": "Indiegogo",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-08-14",
   "ai_native": false,
-  "card_verdict": "Indiegogo 众筹中的科技产品，达成率 5%。",
+  "card_verdict": "蓝牙防丢挂饰：做成神圣几何护符造型，挂在人、宠物或物品上防丢。",
   "brief": {
-    "topbar": "The Talisman by Mystic Rose - Indiegogo · 科技 · Indiegogo",
-    "eyebrow": "A sacred-geometry Talisman with Bluetoot",
-    "h1": "The Talisman by Mystic Rose - Indiegogo",
-    "subtitle": "A sacred-geometry Talisman with Bluetooth tracking, designed to help keep your loved ones, pets and precious belongings close.\n",
-    "verdict": "Indiegogo 众筹达成率 5%，已筹 $0，2 名支持者。",
+    "topbar": "The Talisman · 神圣几何蓝牙防丢挂饰 · 其他 · Indiegogo",
+    "eyebrow": "其他 · Indiegogo · 海外",
+    "h1": "The Talisman · 神圣几何蓝牙防丢挂饰",
+    "subtitle": "一个神圣几何造型的蓝牙追踪挂饰，为亲人、宠物和贵重物品提供防丢定位。",
+    "verdict": "达成率仅 5%、2 名支持者，防丢器已是红海，造型叙事未获市场买单。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
       "硬件产品的供应链和品控挑战巨大"
     ],
-    "conclusion": "The Talisman by Mystic Rose -  在 Indiegogo 上以 5% 达成率获得了 2 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "Indiegogo 已筹 $0（达成率 5%）的防丢挂饰，市场反应冷淡。选品价值低，仅作蓝牙追踪品类的反面参考。",
     "sources": "https://www.indiegogo.com/zh/projects/mystic-rose/talisman"
   }
 }

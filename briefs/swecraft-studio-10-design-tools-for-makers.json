@@ -1,10 +1,10 @@
 {
   "name": "Swecraft Studio: 380+ Design Tools for 3D Print & Laser",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "kr100",
   "heat": 0,
-  "tag": "Free to use 面向 personal 专业版jects. Design in your browser fo",
+  "tag": "380+款打印激光设计工具",
   "slug": "swecraft-studio-10-design-tools-for-makers",
   "img": "swecraft-studio-10-design-tools-for-makers",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-12-10",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "浏览器设计工具库：380+面向3D打印和激光切割的设计工具，个人使用免费。",
   "brief": {
-    "topbar": "Swecraft Studio: 380+ Design Tools for 3D Print & Laser · DIY · Kickstarter",
-    "eyebrow": "Free to use for personal projects. Desig",
-    "h1": "Free to use for personal projects. Design in your browser for 3D printing and la",
-    "subtitle": "Free to use for personal projects. Design in your browser for 3D printing and laser cutting. Help us improve Studio and CAD.。Swecraft Studio 出品，来自 Nykvarn, Sweden。",
-    "verdict": "众筹达成率 0%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Swecraft Studio · 380+款3D打印与激光设计工具 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Nykvarn, Sweden",
+    "h1": "Swecraft Studio · 380+款3D打印与激光设计工具",
+    "subtitle": "在线设计工具合集：380多个面向3D打印和激光切割的设计工具，浏览器直接用，个人项目免费。",
+    "verdict": "已筹 kr100 起步，免费工具库靠社区运营，变现路径待观察。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Swecraft Studio: 380+ Design Tools for 3D Print & Laser 在 Kickstarter 上以 0% 达成率获得了 1 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 kr100，380+工具库对创客社区有实用价值，作为内容型项目低优先级跟踪。",
     "sources": "https://www.kickstarter.com/projects/703583206/swecraft-studio-10-design-tools-for-makers"
   }
 }

@@ -1,17 +1,27 @@
 {
   "name": "THE YACHT BUILD — a 12-part LIVE series that takes you inside the making of a 2.4mR racing sailboat.",
   "cat": "gaming",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "12 集直播造船纪实",
   "slug": "the-yacht-build-a-12-part-live-series-that-takes-you-inside-the-making-of-a-2-4mr-racing-sailboat",
   "img": "the-yacht-build-a-12-part-live-series-that-takes-you-inside-the-making-of-a-2-4mr-racing-sailboat",
-  "accent": "159,142,155",
+  "platform": "Indiegogo",
+  "region": "美国",
+  "maker": "FARO YACHTS",
   "src": "https://www.indiegogo.com/en/projects/franciscofarkas/the-yacht-build-experience-modern-sailboat-composite-construction-first-hand",
   "src_label": "Indiegogo",
+  "accent": "159,142,155",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "THE YACHT BUILD：12 集直播纪实，跟拍 2.4mR 竞速帆船的诞生过程。",
   "brief": {
-    "topbar": "THE YACHT BUILD — a 12-part LIVE se · 游戏硬件 · Indiegogo",
-    "eyebrow": "游戏硬件 · FARO YACHTS",
-    "h1": "THE YACHT BUILD — a 12-part LIVE series that takes you inside the making of a 2.4mR racing sailboat.",
-    "subtitle": "Indiegogo平台上一款游戏硬件众筹项目，正在进行中。",
-    "verdict": "一款AI驱动的游戏硬件，有待观察。",
+    "topbar": "THE YACHT BUILD · 12 集直播造船纪实 · 游戏 · Indiegogo",
+    "eyebrow": "游戏 · Indiegogo · 美国",
+    "h1": "THE YACHT BUILD · 12 集直播造船纪实",
+    "subtitle": "12 集直播纪录片项目，全程跟拍一艘 2.4mR 竞速帆船的建造过程。",
+    "verdict": "纯内容众筹（直播纪录片），非硬件产品，与消费电子选品方向偏离。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Indiegogo的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "THE YACHT BUILD — a 12-part LIVE series that takes you inside the making of a 2.4mR racing sailboat. 作为Indiegogo上一款游戏硬件类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Indiegogo 内容项目，造船直播纪录片。不属消费电子，不建议进入选品池。",
     "sources": "https://www.indiegogo.com/en/projects/franciscofarkas/the-yacht-build-experience-modern-sailboat-composite-construction-first-hand"
   }
 }

@@ -1,17 +1,27 @@
 {
   "name": "Help Bring Blean to Life!",
   "cat": "wearable",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "Blean 可穿戴新品",
   "slug": "help-bring-blean-to-life",
   "img": "help-bring-blean-to-life",
-  "accent": "157,163,138",
+  "platform": "Indiegogo",
+  "region": "美国",
+  "maker": "Blean",
   "src": "https://www.indiegogo.com/en/projects/blean/support_us",
   "src_label": "Indiegogo",
+  "accent": "157,163,138",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "Blean：可穿戴类新项目，产品形态待项目页披露。",
   "brief": {
-    "topbar": "Help Bring Blean to Life! · 可穿戴 · Indiegogo",
-    "eyebrow": "可穿戴 · Blean",
-    "h1": "Help Bring Blean to Life!",
-    "subtitle": "Indiegogo平台上一款可穿戴众筹项目，正在进行中。",
-    "verdict": "一款新上线的可穿戴设备，早期数据积累中。",
+    "topbar": "Blean · 可穿戴新品 · 穿戴 · Indiegogo",
+    "eyebrow": "穿戴 · Indiegogo · 美国",
+    "h1": "Blean · 可穿戴新品",
+    "subtitle": "Indiegogo 众筹的可穿戴新品 Blean，目前公开信息有限。",
+    "verdict": "产品信息过少，无法评估功能与差异点，建议列入观察名单。",
     "specs": [
       [
         "品类",
@@ -66,7 +76,7 @@
       "来自Indiegogo的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "Help Bring Blean to Life! 作为Indiegogo上一款可穿戴类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Indiegogo 可穿戴项目，信息公开度低。建议跟进项目页更新后再评估。",
     "sources": "https://www.indiegogo.com/en/projects/blean/support_us"
   }
 }

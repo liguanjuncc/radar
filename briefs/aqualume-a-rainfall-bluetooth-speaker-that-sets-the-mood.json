@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$1,311",
   "heat": 1,
-  "tag": "Dynamic rAIndrops, glowing mountAIn scenery, 音乐, nature s",
+  "tag": "会下雨的氛围蓝牙音箱",
   "slug": "aqualume-a-rainfall-bluetooth-speaker-that-sets-the-mood",
   "img": "aqualume-a-rainfall-bluetooth-speaker-that-sets-the-mood",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-10-24",
   "ai_native": true,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "雨景氛围蓝牙音箱：动态雨滴+发光山景+白噪音+香薰，桌面造景",
   "brief": {
-    "topbar": "Aqualume: A Rainfall Bluetooth Speaker That Sets the Mood · 音频 · Kickstarter",
-    "eyebrow": "Dynamic raindrops, glowing mountain scen",
-    "h1": "Dynamic raindrops, glowing mountain scenery, music, nature sounds, and aromather",
-    "subtitle": "Dynamic raindrops, glowing mountain scenery, music, nature sounds, and aromatherapy—your own little desktop escape.。Aqualume 出品，来自 Wyoming, WY。",
-    "verdict": "众筹达成率 65%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Aqualume · 雨景氛围蓝牙音箱 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · Wyoming, WY",
+    "h1": "Aqualume · 雨景氛围蓝牙音箱",
+    "subtitle": "把雨天搬上桌面：动态雨滴效果、发光山景、蓝牙音箱播放音乐与自然声，还能加香薰，一台营造桌面小天地。",
+    "verdict": "$1,311 小体量，\"氛围硬件\"情绪价值足，适合礼品和减压场景。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Aqualume: A Rainfall Bluetooth Speaker That Sets the Mood 在 Kickstarter 上以 65% 达成率获得了 19 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "情绪价值型桌面硬件，感官组合（视+听+嗅）有新意。体量小，适合作为氛围家居方向的灵感参考。",
     "sources": "https://www.kickstarter.com/projects/424479178/aqualume-a-rainfall-bluetooth-speaker-that-sets-the-mood"
   }
 }

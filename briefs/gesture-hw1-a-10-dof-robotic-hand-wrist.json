@@ -1,17 +1,27 @@
 {
   "name": "Gesture HW1 — A 10-DOF Robotic Hand & Wrist",
   "cat": "wearable",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "10 自由度机器手+手腕",
   "slug": "gesture-hw1-a-10-dof-robotic-hand-wrist",
   "img": "gesture-hw1-a-10-dof-robotic-hand-wrist",
-  "accent": "174,89,123",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "Gesture Platforms",
   "src": "https://www.kickstarter.com/projects/gesture-platforms/gesture-hw1-a-10-dof-robotic-hand-and-wrist",
   "src_label": "Kickstarter",
+  "accent": "174,89,123",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "10 自由度机器手与手腕：机械手指+腕部协同，还原人手动作",
   "brief": {
-    "topbar": "Gesture HW1 — A 10-DOF Robotic Hand · 可穿戴 · Kickstarter",
-    "eyebrow": "可穿戴 · Gesture Platforms",
-    "h1": "Gesture HW1 — A 10-DOF Robotic Hand & Wrist",
-    "subtitle": "创作者：Gesture Platforms",
-    "verdict": "一款新上线的可穿戴设备，早期数据尚在积累中。",
+    "topbar": "Gesture HW1 · 10 自由度机器手与手腕 · 穿戴 · Kickstarter",
+    "eyebrow": "穿戴 · Kickstarter · 美国",
+    "h1": "Gesture HW1 · 10 自由度机器手与手腕",
+    "subtitle": "10 自由度的机械手与手腕模组，手指与腕部协同运动，面向机器人与人机交互开发。",
+    "verdict": "高自由度机械手切开发者与研究场景；尚无筹款数据，精度与耐用性是硬门槛。",
     "specs": [
       [
         "品类",
@@ -66,7 +76,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "Gesture HW1 — A 10-DOF Robotic Hand & Wrist 作为Kickstarter上一款可穿戴类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Gesture HW1 2026-06-30 上线 Kickstarter，暂无筹款数据。机械手是机器人开发热点部件，可关注自由度实现方式、控制 SDK 与售价定位。",
     "sources": "https://www.kickstarter.com/projects/gesture-platforms/gesture-hw1-a-10-dof-robotic-hand-and-wrist"
   }
 }

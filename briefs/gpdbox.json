@@ -2,9 +2,9 @@
   "name": "GPD BOX: The World's First Mini PC Featuring MCIO 8i and Dual USB4 v2.0 Connectivity",
   "cat": "gaming",
   "status": "live",
-  "raised": "$243,024",
+  "raised": "$173,474",
   "heat": 100,
-  "tag": "基于  Intel Core 极致 系列 3 \"Panr Lake\" 专业版ces",
+  "tag": "Panther Lake 迷你主机",
   "slug": "gpdbox",
   "img": "gpdbox",
   "platform": "Indiegogo",
@@ -13,15 +13,15 @@
   "src": "https://www.indiegogo.com/zh/projects/gpdhk/gpdbox",
   "src_label": "Indiegogo",
   "accent": "104,115,125",
-  "date": "2026-07-31",
+  "date": "2026-07-24",
   "ai_native": false,
-  "card_verdict": "Indiegogo 众筹中的游戏产品，达成率 2%。",
+  "card_verdict": "GPD BOX 迷你主机：巴掌大的口袋电脑，接上屏幕就是桌面机",
   "brief": {
-    "topbar": "GPD BOX: The World's First Mini PC Featu · 游戏 · Indiegogo",
-    "eyebrow": "Based on the Intel Core Ultra Series 3 \"",
-    "h1": "GPD BOX: The World's First Mini PC Featuring MCIO 8i and Dual USB4 v2.0 Connecti",
-    "subtitle": "Based on the Intel Core Ultra Series 3 \"Panther Lake\" processor, integrating MCIO and dual USB4 v2.0 controllers, 32–64 GB of LPDDR5x-8533 memory, and a 1 TB PCIe Gen4 NVMe SSD.",
-    "verdict": "Indiegogo 众筹达成率 2%，已筹 $243,024，23 名支持者。",
+    "topbar": "GPD BOX · Panther Lake 迷你主机 · 游戏 · Indiegogo",
+    "eyebrow": "游戏 · Indiegogo · 海外",
+    "h1": "GPD BOX · Panther Lake 迷你主机",
+    "subtitle": "口袋迷你主机：机身比手机大不了多少，接显示器即变桌面电脑，主打随身携带。",
+    "verdict": "已筹 $173,474，新平台处理器加高速接口组合有看点，需看量产时间与散热表现。",
     "specs": [
       [
         "平台",
@@ -39,7 +39,7 @@
     "kpis": [
       [
         "已筹金额",
-        "$243,024",
+        "$173,474",
         "在 Indiegogo 上筹得"
       ],
       [
@@ -49,7 +49,7 @@
       ],
       [
         "支持者",
-        "23",
+        "16",
         "名支持者"
       ],
       [
@@ -79,7 +79,7 @@
     ],
     "opportunities": [
       "众筹进行中",
-      "23 名支持者",
+      "16 名支持者",
       "若能按时交付，可建立早期用户口碑"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
       "硬件产品的供应链和品控挑战巨大"
     ],
-    "conclusion": "GPD BOX: The World's First Min 在 Indiegogo 上以 2% 达成率获得了 23 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "Indiegogo 已筹 $173,474 的迷你主机，卖点是新平台处理器与高速接口。适合关注迷你主机形态的团队跟踪，重点看上市节奏。",
     "sources": "https://www.indiegogo.com/zh/projects/gpdhk/gpdbox"
   }
 }

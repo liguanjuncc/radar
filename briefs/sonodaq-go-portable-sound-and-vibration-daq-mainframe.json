@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$4,000",
   "heat": 4,
-  "tag": "A 4-channel DAQ mAInframe 搭载 touchscreen 与 rechargeable ",
+  "tag": "4通道便携声振采集仪",
   "slug": "sonodaq-go-portable-sound-and-vibration-daq-mainframe",
   "img": "sonodaq-go-portable-sound-and-vibration-daq-mainframe",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-11-21",
   "ai_native": true,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "便携声学/振动数据采集仪：4通道+触屏+内置电池，配免费OpenTest软件，工程测试拎着走。",
   "brief": {
-    "topbar": "SonoDAQ Go: Portable Sound & Vibration DAQ Mainframe · 音频 · Kickstarter",
-    "eyebrow": "A 4-channel DAQ mainframe with touchscre",
-    "h1": "A 4-channel DAQ mainframe with touchscreen and rechargeable battery. Full-featur",
-    "subtitle": "A 4-channel DAQ mainframe with touchscreen and rechargeable battery. Full-featured OpenTest software included free at launch.。CRYSOUND Team 出品，来自 Texas City, TX。",
-    "verdict": "众筹达成率 20%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "SonoDAQ Go · 便携4通道声振数据采集仪 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · Texas City, TX",
+    "h1": "SonoDAQ Go · 便携4通道声振数据采集仪",
+    "subtitle": "工程测试用数据采集主机：4通道声学/振动采集，触屏操作、内置电池，免费配OpenTest软件。",
+    "verdict": "已筹 $4,000，专业仪器小众市场，免费软件策略利于教育和小团队渗透。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "SonoDAQ Go: Portable Sound & Vibration DAQ Mainframe 在 Kickstarter 上以 20% 达成率获得了 2 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 $4,000，便携DAQ+免费软件切入教学与中小企业测试市场，属专业工具类观察标的。",
     "sources": "https://www.kickstarter.com/projects/crysound/sonodaq-go-portable-sound-and-vibration-daq-mainframe"
   }
 }

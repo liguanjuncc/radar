@@ -1,17 +1,27 @@
 {
   "name": "“ORINEX NAD+ Peptide Glow Serum for Clear, Even, Youthful",
   "cat": "gaming",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "NAD+多肽护肤精华",
   "slug": "orinex-nad-peptide-glow-serum-for-clear-even-youthful",
   "img": "orinex-nad-peptide-glow-serum-for-clear-even-youthful",
-  "accent": "142,120,107",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "kristin",
   "src": "https://www.kickstarter.com/projects/1268212922/orinex-nad-peptide-glow-serum-for-clear-even-youthful",
   "src_label": "Kickstarter",
+  "accent": "142,120,107",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "ORINEX NAD+多肽精华：主打提亮均匀肤色的护肤品（非硬件）",
   "brief": {
-    "topbar": "“ORINEX NAD+ Peptide Glow Serum for · 游戏硬件 · Kickstarter",
-    "eyebrow": "游戏硬件 · kristin",
-    "h1": "“ORINEX NAD+ Peptide Glow Serum for Clear, Even, Youthful",
-    "subtitle": "kristin",
-    "verdict": "一款新上线的游戏硬件，早期数据尚在积累中。",
+    "topbar": "ORINEX NAD+ Peptide Glow Serum · 护肤精华 · 游戏 · Kickstarter",
+    "eyebrow": "游戏 · Kickstarter · 美国",
+    "h1": "ORINEX NAD+ Peptide Glow Serum · 护肤精华",
+    "subtitle": "NAD+多肽成分护肤精华，主打肤色均匀透亮，面向护肤人群（非硬件）。",
+    "verdict": "Kickstarter数据未出，护肤非硬件赛道，成分与备案需核实。",
     "specs": [
       [
         "品类",
@@ -66,7 +76,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "“ORINEX NAD+ Peptide Glow Serum for Clear, Even, Youthful 作为Kickstarter上一款游戏硬件类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "非硬件护肤项目，与智能硬件选品主线不符，不建议跟进。",
     "sources": "https://www.kickstarter.com/projects/1268212922/orinex-nad-peptide-glow-serum-for-clear-even-youthful"
   }
 }

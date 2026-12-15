@@ -1,17 +1,27 @@
 {
   "name": "映した瞬間、“推し”になる。ぷかバッジPopBadge「推し活×ガジェット」",
   "cat": "other",
+  "status": "live",
+  "raised": "¥4,719,430",
+  "heat": 40,
+  "tag": "追星应援徽章小工具",
   "slug": "popbadge",
   "img": "popbadge",
-  "accent": "145,175,106",
+  "platform": "Makuake",
+  "region": "日本",
+  "maker": "Makuake · 日本",
   "src": "https://www.makuake.com/project/mypam/",
   "src_label": "Makuake",
+  "accent": "145,175,106",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "PopBadge追星徽章：把喜欢的画面做成随身应援徽章的小工具",
   "brief": {
-    "topbar": "映した瞬間、“推し”になる。ぷかバッジPopBadge「推し活×ガジェ · 创新硬件 · Makuake",
-    "eyebrow": "创新硬件 · Makuake · 日本",
-    "h1": "映した瞬間、“推し”になる。ぷかバッジPopBadge「推し活×ガジェット」",
-    "subtitle": "Makuake平台上一款创新硬件众筹项目，正在进行中。",
-    "verdict": "一款新上线的创新产品，众筹数据尚在积累。",
+    "topbar": "PopBadge · 推し活应援徽章小工具 · 其他 · Makuake",
+    "eyebrow": "其他 · Makuake · 日本",
+    "h1": "PopBadge · 推し活应援徽章小工具",
+    "subtitle": "面向追星应援场景的徽章小工具，把心仪画面变成随身应援物。",
+    "verdict": "筹¥472万，应援场景精准，但具体玩法公开信息有限。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Makuake的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "映した瞬間、“推し”になる。ぷかバッジPopBadge「推し活×ガジェット」 作为Makuake上一款创新硬件类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Makuake众筹¥472万，追星应援×小工具，适合作二次元/礼品参考。",
     "sources": "https://www.makuake.com/project/mypam/"
   }
 }

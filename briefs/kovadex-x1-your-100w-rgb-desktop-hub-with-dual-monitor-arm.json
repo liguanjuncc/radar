@@ -1,17 +1,27 @@
 {
   "name": "KOVADEX X1 – Your 100W RGB Desktop Hub with Dual Monitor Arm",
-  "cat": "smarthome",
+  "cat": "other",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "100W 扩展坞+双屏支架",
   "slug": "kovadex-x1-your-100w-rgb-desktop-hub-with-dual-monitor-arm",
   "img": "kovadex-x1-your-100w-rgb-desktop-hub-with-dual-monitor-arm",
-  "accent": "157,165,135",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "KOVADEX DESIGN",
   "src": "https://www.kickstarter.com/projects/kovadex/kovadex-x1-your-100w-rgb-desktop-hub-with-dual-monitor-arm",
   "src_label": "Kickstarter",
+  "accent": "157,165,135",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "100W RGB 桌面扩展坞：自带双显示器支架臂，一线变桌面站",
   "brief": {
-    "topbar": "KOVADEX X1 – Your 100W RGB Desktop  · 智能家居 · Kickstarter",
-    "eyebrow": "智能家居 · KOVADEX DESIGN",
-    "h1": "KOVADEX X1 – Your 100W RGB Desktop Hub with Dual Monitor Arm",
-    "subtitle": "KOVADEX DESIGN",
-    "verdict": "一款新上线的智能家居，早期数据尚在积累中。",
+    "topbar": "KOVADEX X1 · 100W 桌面扩展坞+双屏支架 · 其他 · Kickstarter",
+    "eyebrow": "其他 · Kickstarter · 美国",
+    "h1": "KOVADEX X1 · 100W 桌面扩展坞+双屏支架",
+    "subtitle": "带双显示器支架臂的 100W 桌面扩展坞，笔记本一线接入变身桌面工作站，兼顾理线与灯效。",
+    "verdict": "扩展坞+支架一体切桌面整理痛点；尚无筹款数据，接口规格与臂身承重是关键。",
     "specs": [
       [
         "品类",
@@ -66,7 +76,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "KOVADEX X1 – Your 100W RGB Desktop Hub with Dual Monitor Arm 作为Kickstarter上一款智能家居类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "KOVADEX X1 2026-06-30 上线 Kickstarter，暂无筹款数据。桌面一体站是办公刚需，可关注接口清单、100W 供电能力与双臂承重。",
     "sources": "https://www.kickstarter.com/projects/kovadex/kovadex-x1-your-100w-rgb-desktop-hub-with-dual-monitor-arm"
   }
 }

@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$20",
   "heat": 0,
-  "tag": "A 迷你malist ter 面向 无线 耳机 that secures ",
+  "tag": "耳机防丢极简挂绳",
   "slug": "tunhitch-never-lose-your-earbuds",
   "img": "tunhitch-never-lose-your-earbuds",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-12-09",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "无线耳机防丢绳：极简一根绳把耳机系在头盔带或眼镜腿上，运动不甩丢。",
   "brief": {
-    "topbar": "tünhitch: Never lose your earbuds · 音频 · Kickstarter",
-    "eyebrow": "A minimalist tether for wireless headpho",
-    "h1": "A minimalist tether for wireless headphones that secures them to a helmet strap ",
-    "subtitle": "A minimalist tether for wireless headphones that secures them to a helmet strap or eyewear。Sportunz 出品，来自 Greenville, SC。",
-    "verdict": "众筹达成率 0%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "tünhitch · 无线耳机防丢挂绳 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · Greenville, SC",
+    "h1": "tünhitch · 无线耳机防丢挂绳",
+    "subtitle": "耳机防丢配件：极简系带把无线耳机固定在头盔带或眼镜上，滑雪骑车等运动场景防甩落。",
+    "verdict": "已筹 $20，小配件解决真痛点，但客单极低、依赖场景化渠道放量。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "tünhitch: Never lose your earbuds 在 Kickstarter 上以 0% 达成率获得了 1 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 $20，耳机防丢绳是典型小而美配件，运动场景渠道是关键，适合配件选品参考。",
     "sources": "https://www.kickstarter.com/projects/tunhitch/tunhitch-never-lose-your-earbuds"
   }
 }

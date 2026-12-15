@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "€218",
   "heat": 0,
-  "tag": " friendly LED 显示屏 that shows anything you want — pric",
+  "tag": "免编程桌面LED点阵屏",
   "slug": "datapix",
   "img": "datapix",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "111,128,110",
   "date": "2026-09-15",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "免编程 LED 点阵小屏：价格、数据、留言、动图随便显示，桌面信息摆件",
   "brief": {
-    "topbar": "DataPix — A Tiny LED Matrix Display for Live Data & GIFs · DIY · Kickstarter",
-    "eyebrow": "The friendly LED display that shows anyt",
-    "h1": "The friendly LED display that shows anything you want — prices, stats, messages,",
-    "subtitle": "The friendly LED display that shows anything you want — prices, stats, messages, or art. No coding needed.。Dziugas 出品，来自 Siauliai, Lithuania。",
-    "verdict": "众筹达成率 4%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "DataPix · 桌面 LED 点阵信息屏 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Siauliai, Lithuania",
+    "h1": "DataPix · 桌面 LED 点阵信息屏",
+    "subtitle": "一块友好的小 LED 点阵屏：价格牌、数据看板、留言、GIF 动图都能显示，不用写代码，桌面信息小摆件。",
+    "verdict": "€218 的创客小品，低门槛好玩，但手机通知屏竞品众多。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "DataPix — A Tiny LED Matrix Display for Live Data & GIFs 在 Kickstarter 上以 4% 达成率获得了 2 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "\"无需编程的信息小屏\"适合桌面潮玩方向。差异化弱，可作形态参考，商业价值有限。",
     "sources": "https://www.kickstarter.com/projects/datapix/datapix"
   }
 }

@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$0",
   "heat": 0,
-  "tag": "Backpackable com面向t 系统: 座椅 搭载 backrest, cooler, spe",
+  "tag": "背包式户外全能座椅",
   "slug": "sdupid-pack-the-complete-outdoor-comfort-system",
   "img": "sdupid-pack-the-complete-outdoor-comfort-system",
   "platform": "Kickstarter",
@@ -13,15 +13,15 @@
   "src": "https://www.kickstarter.com/projects/sdupidperfectpack/sdupid-pack-the-complete-outdoor-comfort-system",
   "src_label": "Kickstarter",
   "accent": "89,113,135",
-  "date": "2026-12-06",
+  "date": "2026-12-05",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "背包户外舒适系统：背包里装下带靠背座椅、保温箱、音箱、充电和收纳，到营地一背全有。",
   "brief": {
-    "topbar": "SDUPID Pack: The Complete Outdoor Comfort System · 音频 · Kickstarter",
-    "eyebrow": "Backpackable comfort system: Seat with b",
-    "h1": "Backpackable comfort system: Seat with backrest, cooler, speaker, charger, drink",
-    "subtitle": "Backpackable comfort system: Seat with backrest, cooler, speaker, charger, drink holder, paddle/rifle/bat holder & dry storage。That Sdupid Perfect Pack 出品，来自 Kelowna, Canada。",
-    "verdict": "众筹达成率 0%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "SDUPID Pack · 背包式户外座椅舒适系统 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · Kelowna, Canada",
+    "h1": "SDUPID Pack · 背包式户外座椅舒适系统",
+    "subtitle": "户外背包系统：内置带靠背座椅、保温箱、蓝牙音箱、充电器、杯架与防水收纳，一包解决营地舒适。",
+    "verdict": "刚上线（$0），功能大而全，但背负重量与单品可靠性是户外用户的核心顾虑。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "SDUPID Pack: The Complete Outdoor Comfort System 在 Kickstarter 上以 0% 达成率获得了 0 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "刚开启众筹，“一包全带”的户外整合思路有趣，建议关注重量与各模块实际品质表现。",
     "sources": "https://www.kickstarter.com/projects/sdupidperfectpack/sdupid-pack-the-complete-outdoor-comfort-system"
   }
 }

@@ -1,10 +1,10 @@
 {
   "name": "Space Girl Spicy",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "€700",
   "heat": 0,
-  "tag": "**Space Girls Spicy** – 37 Stunning Sci-Fi Heroines! Epic 3D",
+  "tag": "37款科幻女战士打印模型",
   "slug": "space-girl-spicy",
   "img": "space-girl-spicy",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-11-10",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "3D打印微缩模型包：37位科幻女战士STL文件，预支撑好，树脂打印即摆件。",
   "brief": {
-    "topbar": "Space Girl Spicy · DIY · Kickstarter",
-    "eyebrow": "**Space Girls Spicy** – 37 Stunning Sci-",
-    "h1": "**Space Girls Spicy** – 37 Stunning Sci-Fi Heroines! Epic 3D Printable STL Minia",
-    "subtitle": "**Space Girls Spicy** – 37 Stunning Sci-Fi Heroines! Epic 3D Printable STL Miniatures, Pre-Supported, with Exclusive NSFW Add-Ons!。DesingR Creative Studio 出品，来自 Burgos, Spain。",
-    "verdict": "众筹达成率 875%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Space Girls Spicy · 37款科幻女战士3D打印模型 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Burgos, Spain",
+    "h1": "Space Girls Spicy · 37款科幻女战士3D打印模型",
+    "subtitle": "桌面微缩模型套件：37位科幻女战士的STL文件，预支撑处理，3D打印玩家直接打印收藏。",
+    "verdict": "已筹 €700，STL模型包属内容型小众生意，靠画风和数量打动人。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Space Girl Spicy 在 Kickstarter 上以 875% 达成率获得了 30 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 €700，科幻女战士STL包是典型“数字内容+3D打印”微众筹，风格化题材是记忆点。",
     "sources": "https://www.kickstarter.com/projects/42890294/space-girl-spicy"
   }
 }

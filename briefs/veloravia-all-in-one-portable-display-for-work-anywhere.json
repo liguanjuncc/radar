@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$4,683",
   "heat": 4,
-  "tag": "14\" 显示屏, 键盘 & Touchpad Integrated | Up to 4K U高清 &",
+  "tag": "自带键盘触控板的便携屏",
   "slug": "veloravia-all-in-one-portable-display-for-work-anywhere",
   "img": "veloravia-all-in-one-portable-display-for-work-anywhere",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-09-10",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的科技，成败取决于量产交付与市场接受度。",
+  "card_verdict": "14 英寸一体便携屏：键盘触控板内置，4K 144Hz+6000mAh，出差移动工位",
   "brief": {
-    "topbar": "Veloravia: All-in-One Portable Display for Work Anywhere · 科技 · Kickstarter",
-    "eyebrow": "14\" Display, Keyboard & Touchpad Integra",
-    "h1": "14\" Display, Keyboard & Touchpad Integrated | Up to 4K UHD & 144Hz | 100% sRGB |",
-    "subtitle": "14\" Display, Keyboard & Touchpad Integrated | Up to 4K UHD & 144Hz | 100% sRGB | Built-in 6000mAh Battery | 100W PD | Expandable SSD。Veloravia 出品，来自 California City, CA。",
-    "verdict": "众筹达成率 468%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Veloravia · 14 英寸一体式便携显示器（键盘+触控板） · 其他 · Kickstarter",
+    "eyebrow": "其他 · Kickstarter · California City, CA",
+    "h1": "Veloravia · 14 英寸一体式便携显示器（键盘+触控板）",
+    "subtitle": "显示器、键盘、触控板装进一个便携包：14 英寸最高 4K 144Hz、6000mAh 电池、100W PD，展开即移动工位。",
+    "verdict": "$4,683 验证中，\"便携屏+输入\"一体化方向对，面板素质是成败点。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Veloravia: All-in-One Portable Display for Work Anywhere 在 Kickstarter 上以 468% 达成率获得了 32 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "移动办公配件的真实痛点。重点核 4K 144Hz 面板实测表现和转轴耐久，价格段有溢价空间。",
     "sources": "https://www.kickstarter.com/projects/872712839/veloravia-all-in-one-portable-display-for-work-anywhere"
   }
 }

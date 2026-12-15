@@ -2,9 +2,9 @@
   "name": "NIGHT FRISSON ALBUM PRE-ORDER",
   "cat": "audio",
   "status": "live",
-  "raised": "$6,761",
-  "heat": 6,
-  "tag": "Pre-order campAIgn 面向 my 5th studio album Night Frisson. If",
+  "raised": "$2,572",
+  "heat": 2,
+  "tag": "音乐专辑预售众筹",
   "slug": "night-frisson-album-pre-order",
   "img": "night-frisson-album-pre-order",
   "platform": "Indiegogo",
@@ -13,15 +13,15 @@
   "src": "https://www.indiegogo.com/zh/projects/blakelewis-20477094/night-frisson-album-pre-order",
   "src_label": "Indiegogo",
   "accent": "89,113,135",
-  "date": "2026-12-14",
+  "date": "2026-12-10",
   "ai_native": true,
-  "card_verdict": "Indiegogo 众筹中的音频产品，达成率 91%。",
+  "card_verdict": "Blake Lewis第5张专辑《Night Frisson》预售众筹，粉丝提前预订支持发行。",
   "brief": {
-    "topbar": "NIGHT FRISSON ALBUM PRE-ORDER by Blake L · 音频 · Indiegogo",
-    "eyebrow": "Pre-order campaign for my 5th studio alb",
-    "h1": "NIGHT FRISSON ALBUM PRE-ORDER by Blake Lewis - Indiegogo",
-    "subtitle": "Pre-order campaign for my 5th studio album Night Frisson. If you are a fan of my first two albums Audio Day Dream & Heartbreak on Vinyl, this album is for you!!! Anthemic Synth Pop mixed with Electron",
-    "verdict": "Indiegogo 众筹达成率 91%，已筹 $6,761，103 名支持者。",
+    "topbar": "NIGHT FRISSON · Blake Lewis 专辑预售 · 音频 · Indiegogo",
+    "eyebrow": "音频 · Indiegogo · 海外",
+    "h1": "NIGHT FRISSON · Blake Lewis 专辑预售",
+    "subtitle": "音乐专辑预售：Blake Lewis的第5张录音室专辑《Night Frisson》众筹预售，面向老粉收藏。",
+    "verdict": "达成率 91%（$2,572），粉丝向专辑预售表现稳定，但与消费电子选品无关。",
     "specs": [
       [
         "平台",
@@ -39,7 +39,7 @@
     "kpis": [
       [
         "已筹金额",
-        "$6,761",
+        "$2,572",
         "在 Indiegogo 上筹得"
       ],
       [
@@ -49,7 +49,7 @@
       ],
       [
         "支持者",
-        "103",
+        "40",
         "名支持者"
       ],
       [
@@ -79,7 +79,7 @@
     ],
     "opportunities": [
       "众筹进行中",
-      "103 名支持者",
+      "40 名支持者",
       "若能按时交付，可建立早期用户口碑"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
       "硬件产品的供应链和品控挑战巨大"
     ],
-    "conclusion": "NIGHT FRISSON ALBUM PRE-ORDER  在 Indiegogo 上以 91% 达成率获得了 103 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "达成率 91%，音乐专辑预售众筹，非硬件标的，建议移出硬件雷达。",
     "sources": "https://www.indiegogo.com/zh/projects/blakelewis-20477094/night-frisson-album-pre-order"
   }
 }

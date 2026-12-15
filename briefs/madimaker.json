@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "€0",
   "heat": 0,
-  "tag": "Turn your 3D models into unique 专业版ducts customers can custo",
+  "tag": "3D模型变可定制商品",
   "slug": "madimaker",
   "img": "madimaker",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-10-29",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "3D变现工具：把模型变成客户可在线定制的商品，自动生成可打印文件。",
   "brief": {
-    "topbar": "MadiMaker · DIY · Kickstarter",
-    "eyebrow": "Turn your 3D models into unique products",
-    "h1": "Turn your 3D models into unique products customers can customize online, and aut",
-    "subtitle": "Turn your 3D models into unique products customers can customize online, and automatically generate ready-to-print files.。Dani 出品，来自 Barcelona, Spain。",
-    "verdict": "众筹达成率 0%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "MadiMaker · 3D模型定制化销售工具 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Barcelona, Spain",
+    "h1": "MadiMaker · 3D模型定制化销售工具",
+    "subtitle": "给3D创作者的工具：把模型挂成客户可在线定制的商品，下单后自动生成可打印文件。",
+    "verdict": "刚上线（€0 起步），切入3D打印商业化痛点，能否起量取决于商家端获客。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "MadiMaker 在 Kickstarter 上以 0% 达成率获得了 0 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "刚开启众筹，瞄准“3D模型直接变现”的创作者需求；适合关注3D打印电商化的团队跟踪。",
     "sources": "https://www.kickstarter.com/projects/madimaker/madimaker"
   }
 }

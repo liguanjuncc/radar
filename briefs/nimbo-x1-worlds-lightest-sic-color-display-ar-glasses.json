@@ -2,9 +2,9 @@
   "name": "Nimbo X1：World’s Lightest SiC Color Display AR Glasses",
   "cat": "wearable",
   "status": "live",
-  "raised": "$180,693",
-  "heat": 100,
-  "tag": "49g 极致 Light｜Full Color 显示屏｜Micro LED｜OPEN SDK｜Silico",
+  "raised": "$20,198",
+  "heat": 20,
+  "tag": "49 克碳化硅光波导 AR 眼镜",
   "slug": "nimbo-x1-worlds-lightest-sic-color-display-ar-glasses",
   "img": "nimbo-x1-worlds-lightest-sic-color-display-ar-glasses",
   "platform": "Kickstarter",
@@ -13,15 +13,15 @@
   "src": "https://www.kickstarter.com/projects/nimbopearl/nimbo-x1-worlds-lightest-sic-color-display-ar-glasses",
   "src_label": "Kickstarter",
   "accent": "183,116,45",
-  "date": "2026-09-04",
+  "date": "2026-08-19",
   "ai_native": true,
-  "card_verdict": "一款主打差异化的穿戴，成败取决于量产交付与市场接受度。",
+  "card_verdict": "49 克 AR 眼镜：碳化硅光波导彩显加 Micro LED，带 AI 翻译与 GPS。",
   "brief": {
-    "topbar": "Nimbo X1：World’s Lightest SiC Color Display AR Glasses · 穿戴 · Kickstarter",
-    "eyebrow": "49g Ultra Light｜Full Color Display｜Micro",
-    "h1": "49g Ultra Light｜Full Color Display｜Micro LED｜OPEN SDK｜Silicon Carbide Waveguide｜",
-    "subtitle": "49g Ultra Light｜Full Color Display｜Micro LED｜OPEN SDK｜Silicon Carbide Waveguide｜All Day Battery｜AI-Powered｜GPS｜AI Translation。Nimbopearl 出品，来自 Hong Kong, Hong Kong。",
-    "verdict": "众筹达成率 225%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Nimbo X1 · 49g 碳化硅彩显 AR 眼镜 · 穿戴 · Kickstarter",
+    "eyebrow": "穿戴 · Kickstarter · 中国香港",
+    "h1": "Nimbo X1 · 49g 碳化硅彩显 AR 眼镜",
+    "subtitle": "一副仅 49 克的 AR 眼镜，采用碳化硅光波导与 Micro LED 彩色显示，支持 AI 翻译、GPS 与开放 SDK。",
+    "verdict": "已筹 $20,198，49 克加彩显是 AR 眼镜核心痛点突破，量产良率与显示效果待验证。",
     "specs": [
       [
         "平台",
@@ -39,17 +39,17 @@
     "kpis": [
       [
         "已筹金额",
-        "$180,693",
+        "$20,198",
         "在 Kickstarter 上筹得"
       ],
       [
         "达成率",
-        "225%",
+        "25%",
         "目标 $80,000"
       ],
       [
         "支持者",
-        "18",
+        "2",
         "名支持者"
       ],
       [
@@ -70,7 +70,7 @@
       ],
       [
         "市场验证",
-        "众筹达成率 225%，市场兴趣得到验证"
+        "众筹阶段，市场验证中"
       ],
       [
         "团队背景",
@@ -78,7 +78,7 @@
       ]
     ],
     "opportunities": [
-      "众筹达成率 225%，市场需求得到初步验证",
+      "众筹进行中，需关注后续表现",
       "支持者数量较少，需观察增长",
       "若能按时交付并保证品质，可建立早期用户口碑"
     ],
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Nimbo X1：World’s Lightest SiC Color Display AR Glasses 在 Kickstarter 上以 225% 达成率获得了 18 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 已筹 $20,198 的轻量 AR 眼镜，SiC 波导是技术亮点。AR 品类选品重点关注，跟踪其实机重量与显示评测。",
     "sources": "https://www.kickstarter.com/projects/nimbopearl/nimbo-x1-worlds-lightest-sic-color-display-ar-glasses"
   }
 }

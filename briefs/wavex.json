@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$410",
   "heat": 0,
-  "tag": "紫外线400 polarized lenses, open-ear 蓝牙 5.3 stereo 音频,",
+  "tag": "UV400 偏光镜片的音频太阳镜",
   "slug": "wavex",
   "img": "wavex",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-08-10",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "音频太阳镜：UV400 偏光镜片配开放式蓝牙扬声器，戴镜即听歌。",
   "brief": {
-    "topbar": "WaveX — Open-Ear Audio Meets UV400 Protection · DIY · Kickstarter",
-    "eyebrow": "UV400 polarized lenses, open-ear Bluetoo",
-    "h1": "UV400 polarized lenses, open-ear Bluetooth 5.3 stereo audio, touch controls and ",
-    "subtitle": "UV400 polarized lenses, open-ear Bluetooth 5.3 stereo audio, touch controls and up to 8 hours battery in one featherlight premium frame。Bunny Builds 出品，来自 New York, NY。",
-    "verdict": "众筹达成率 46%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "WaveX · UV400 开放式音频太阳镜 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · 美国纽约",
+    "h1": "WaveX · UV400 开放式音频太阳镜",
+    "subtitle": "一副 UV400 偏光太阳镜内置开放式蓝牙 5.3 音频，触控操作、续航约 8 小时，轻量佩戴。",
+    "verdict": "仅筹 $410，音频眼镜已有大厂布局，小品牌需靠轻便与价格突围。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "WaveX — Open-Ear Audio Meets UV400 Protection 在 Kickstarter 上以 46% 达成率获得了 7 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 仅筹 $410 的音频太阳镜，功能组合（偏光加开放音频）完整。赛道竞争激烈，作同类形态对比样本。",
     "sources": "https://www.kickstarter.com/projects/bunny-builds/wavex"
   }
 }

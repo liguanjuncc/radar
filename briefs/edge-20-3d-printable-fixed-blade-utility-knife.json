@@ -1,10 +1,10 @@
 {
   "name": "Edge 2.0 - 3D Printable Fixed Blade Utility Knife",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "zł560",
   "heat": 0,
-  "tag": "This backer favorite is SO back! Styling on bo戒指 knives, f",
+  "tag": "可改图纸的3D打印美工刀",
   "slug": "edge-20-3d-printable-fixed-blade-utility-knife",
   "img": "edge-20-3d-printable-fixed-blade-utility-knife",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-09-10",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "3D 打印固定刃美工刀二代：附可编辑 CAD 图纸，刀身造型自己改",
   "brief": {
-    "topbar": "Edge 2.0 - 3D Printable Fixed Blade Utility Knife · DIY · Kickstarter",
-    "eyebrow": "This backer favorite is SO back! Styling",
-    "h1": "This backer favorite is SO back! Styling on boring knives, full of new features,",
-    "subtitle": "This backer favorite is SO back! Styling on boring knives, full of new features, with editable CAD files and MORE!。Sparrow Design 出品，来自 Warsaw, Poland。",
-    "verdict": "众筹达成率 112%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Edge 2.0 · 3D 打印固定刃美工刀（含 CAD 源文件） · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Warsaw, Poland",
+    "h1": "Edge 2.0 · 3D 打印固定刃美工刀（含 CAD 源文件）",
+    "subtitle": "众筹老将回归的第二代 3D 打印美工刀：更多新功能、附带可编辑 CAD 文件，刀身样式和结构都能自己改。",
+    "verdict": "复购型项目回归说明粉丝基础在，\"给源文件\"是创客圈硬通货。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Edge 2.0 - 3D Printable Fixed Blade Utility Knife 在 Kickstarter 上以 112% 达成率获得了 7 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "实用工具+开源图纸的组合，回头客逻辑清晰。关注打印件承力结构安全性，可作工具类选品参考。",
     "sources": "https://www.kickstarter.com/projects/sparrowdesign/edge-20-3d-printable-fixed-blade-utility-knife"
   }
 }

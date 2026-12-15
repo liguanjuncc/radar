@@ -2,9 +2,9 @@
   "name": "eSIM×物理SIM衝撃挿即環境作超小型",
   "cat": "other",
   "status": "live",
-  "raised": "¥24,944,400",
-  "heat": 100,
-  "tag": "待望eSIMType-C支持次世代SIMーUSB『PIX-MT200e』環境構築煩設定充电心配必要SIMー(nanoSI",
+  "raised": "¥6,769,600",
+  "heat": 67,
+  "tag": "插上就联网的eSIM上网卡",
   "slug": "mt200e",
   "img": "mt200e",
   "platform": "Makuake",
@@ -13,15 +13,15 @@
   "src": "https://www.makuake.com/project/mt200e/",
   "src_label": "Makuake",
   "accent": "89,113,135",
-  "date": "2026-10-15",
+  "date": "2026-08-29",
   "ai_native": false,
-  "card_verdict": "Makuake 众筹中的日本科技产品，达成率 4988%。",
+  "card_verdict": "超小型 USB 随身上网卡：插电脑或充电头即联网，eSIM/实体卡双支持",
   "brief": {
-    "topbar": "eSIM×物理SIM衝撃挿即環境作超小型 · 科技 · Makuake",
-    "eyebrow": "待望eSIMType-C支持次世代SIMーUSB『PIX-MT200e』環境構築",
-    "h1": "eSIM×物理SIM衝撃挿即環境作超小型",
-    "subtitle": "待望eSIMType-C支持次世代SIMーUSB『PIX-MT200e』環境構築煩設定充电心配必要SIMー(nanoSIM / eSIM)本体PCUSBー市販USB ACー接続快適変前圧倒的小型化遂持運通信",
-    "verdict": "Makuake 众筹达成率 4988%，已筹 ¥24,944,400，1576 名支持者。",
+    "topbar": "PIX-MT200e · 超小型 USB 移动上网卡（eSIM+实体 SIM） · 其他 · Makuake",
+    "eyebrow": "其他 · Makuake · 日本",
+    "h1": "PIX-MT200e · 超小型 USB 移动上网卡（eSIM+实体 SIM）",
+    "subtitle": "口袋大小的 USB 上网设备，插电脑或 USB 电源即可联网，同时支持 eSIM 与 nano SIM，出差移动办公随插随用。",
+    "verdict": "¥676 万达成 1353%，移动办公需求真实，eSIM 双模是关键卖点。",
     "specs": [
       [
         "平台",
@@ -39,17 +39,17 @@
     "kpis": [
       [
         "已筹金额",
-        "¥24,944,400",
+        "¥6,769,600",
         "在 Makuake 上筹得"
       ],
       [
         "达成率",
-        "4988%",
+        "1353%",
         "众筹目标"
       ],
       [
         "支持者",
-        "1576",
+        "482",
         "名支持者"
       ],
       [
@@ -70,7 +70,7 @@
       ],
       [
         "市场验证",
-        "众筹达成率 4988%"
+        "众筹达成率 1353%"
       ],
       [
         "日本品质",
@@ -78,8 +78,8 @@
       ]
     ],
     "opportunities": [
-      "众筹达成率 4988%，市场需求得到初步验证",
-      "1576 名支持者",
+      "众筹达成率 1353%，市场需求得到初步验证",
+      "482 名支持者",
       "日本制造品质背书"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "跨境购买的物流和售后保障问题",
       "日元汇率波动可能影响最终价格"
     ],
-    "conclusion": "eSIM×物理SIM衝撃挿即環境作超小型 在 Makuake 上以 4988% 达成率获得了 1576 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "随身上网属差旅刚需，日版 eSIM 生态是主要壁垒。跟进需确认国内频段与运营商兼容性后再评估。",
     "sources": "https://www.makuake.com/project/mt200e/"
   }
 }

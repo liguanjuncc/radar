@@ -1,17 +1,27 @@
 {
   "name": "MYHIXEL Sync Pump: Stronger Firmness & Measurable Gains",
   "cat": "wearable",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "男性功能训练设备",
   "slug": "myhixel-sync-pump-stronger-firmness-measurable-gains",
   "img": "myhixel-sync-pump-stronger-firmness-measurable-gains",
-  "accent": "106,117,133",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "MYHIXEL",
   "src": "https://www.kickstarter.com/projects/myhixel/myhixel-sync-pump-stronger-firmness-and-measurable-gains",
   "src_label": "Kickstarter",
+  "accent": "106,117,133",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "男性功能训练泵：泵式训练配合数据记录，量化训练过程",
   "brief": {
-    "topbar": "MYHIXEL Sync Pump: Stronger Firmnes · 可穿戴 · Kickstarter",
-    "eyebrow": "可穿戴 · MYHIXEL",
-    "h1": "MYHIXEL Sync Pump: Stronger Firmness & Measurable Gains",
-    "subtitle": "MYHIXEL",
-    "verdict": "一款AI驱动的可穿戴设备，有待观察，AI应用值得关注。",
+    "topbar": "MYHIXEL Sync Pump 男性功能训练泵 · 穿戴 · Kickstarter",
+    "eyebrow": "穿戴 · Kickstarter · 美国",
+    "h1": "MYHIXEL Sync Pump 男性功能训练泵",
+    "subtitle": "面向男性的功能训练设备，通过泵式训练配合 App 记录数据，量化训练过程与变化。",
+    "verdict": "男性健康是高客单私密品类，数据化是差异点；尚无筹款数据，合规与隐私设计是门槛。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "MYHIXEL Sync Pump: Stronger Firmness & Measurable Gains 作为Kickstarter上一款可穿戴类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "MYHIXEL Sync Pump 2026-06-30 上线 Kickstarter，暂无筹款数据。男性健康品类敏感但复购强，可关注合规性、数据隐私与训练方案专业度。",
     "sources": "https://www.kickstarter.com/projects/myhixel/myhixel-sync-pump-stronger-firmness-and-measurable-gains"
   }
 }

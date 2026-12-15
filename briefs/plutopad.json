@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$156",
   "heat": 0,
-  "tag": "A Do-It-Yourself 蓝牙 & Wi-Fi 无线 PCB 控制ler f",
+  "tag": "开源 DIY 无线手柄 PCB",
   "slug": "plutopad",
   "img": "plutopad",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-08-13",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的游戏，成败取决于量产交付与市场接受度。",
+  "card_verdict": "开源无线手柄：DIY 自制蓝牙无线游戏控制器，给玩家和创客自己动手。",
   "brief": {
-    "topbar": "PlutoPAD: Open-Source Wireless Controller · 游戏 · Kickstarter",
-    "eyebrow": "A Do-It-Yourself Bluetooth & Wi-Fi Wirel",
-    "h1": "A Do-It-Yourself Bluetooth & Wi-Fi Wireless PCB Controller for Everyone.",
-    "subtitle": "A Do-It-Yourself Bluetooth & Wi-Fi Wireless PCB Controller for Everyone.。plutolabs 出品，来自 Newcastle, AU。",
-    "verdict": "众筹达成率 1%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "PlutoPAD · 开源无线游戏手柄（DIY PCB） · 游戏 · Kickstarter",
+    "eyebrow": "游戏 · Kickstarter · Newcastle, AU",
+    "h1": "PlutoPAD · 开源无线游戏手柄（DIY PCB）",
+    "subtitle": "一套开源的无线游戏手柄 DIY 方案，支持蓝牙与 Wi-Fi，适合喜欢自己组装控制器的玩家与创客。",
+    "verdict": "仅筹 $156，开源 DIY 受众小而忠诚，成品体验与文档质量决定社区口碑。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "PlutoPAD: Open-Source Wireless Controller 在 Kickstarter 上以 1% 达成率获得了 2 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 仅筹 $156 的开源手柄项目，创客向产品。可作游戏外设 DIY 方向的参考样本。",
     "sources": "https://www.kickstarter.com/projects/plutolabs/plutopad"
   }
 }

@@ -2,9 +2,9 @@
   "name": "MonitorGaming: Usa tu telefono o tableta como un monitor",
   "cat": "gaming",
   "status": "live",
-  "raised": "$0",
+  "raised": "$51",
   "heat": 0,
-  "tag": "Usa tu telefono o tableta como un 显示器 externo para tus h",
+  "tag": "手机平板变电脑副屏",
   "slug": "monitorgaming-usa-tu-telefono-o-tableta-como-un-monitor",
   "img": "monitorgaming-usa-tu-telefono-o-tableta-como-un-monitor",
   "platform": "Kickstarter",
@@ -13,15 +13,15 @@
   "src": "https://www.kickstarter.com/projects/889903635/monitorgaming-usa-tu-telefono-o-tableta-como-un-monitor",
   "src_label": "Kickstarter",
   "accent": "104,115,125",
-  "date": "2026-07-27",
+  "date": "2026-07-24",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的游戏，成败取决于量产交付与市场接受度。",
+  "card_verdict": "把手机或平板变成电脑外接显示器，主打游戏时的第二块屏。",
   "brief": {
-    "topbar": "MonitorGaming: Usa tu telefono o tableta como un monitor · 游戏 · Kickstarter",
-    "eyebrow": "Usa tu telefono o tableta como un monito",
-    "h1": "Usa tu telefono o tableta como un monitor externo para tus horas de diversion.",
-    "subtitle": "Usa tu telefono o tableta como un monitor externo para tus horas de diversion.。Ricardo Pacheco 出品，来自 Cancun, Mexico。",
-    "verdict": "众筹达成率 0%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "MonitorGaming · 手机/平板当外接显示器 · 游戏 · Kickstarter",
+    "eyebrow": "游戏 · Kickstarter · Cancun, Mexico",
+    "h1": "MonitorGaming · 手机/平板当外接显示器",
+    "subtitle": "一款让手机或平板充当电脑外接屏幕的工具，面向游戏玩家的多屏娱乐场景。",
+    "verdict": "仅筹 $51，软件方案已有成熟竞品，差异点与延迟表现是能否起量的关键。",
     "specs": [
       [
         "平台",
@@ -39,7 +39,7 @@
     "kpis": [
       [
         "已筹金额",
-        "$0",
+        "$51",
         "在 Kickstarter 上筹得"
       ],
       [
@@ -49,7 +49,7 @@
       ],
       [
         "支持者",
-        "0",
+        "2",
         "名支持者"
       ],
       [
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "MonitorGaming: Usa tu telefono o tableta como un monitor 在 Kickstarter 上以 0% 达成率获得了 0 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 仅筹 $51 的手机变副屏项目，同质化工具较多。选品参考价值有限，可作软件外设方向的观察样本。",
     "sources": "https://www.kickstarter.com/projects/889903635/monitorgaming-usa-tu-telefono-o-tableta-como-un-monitor"
   }
 }

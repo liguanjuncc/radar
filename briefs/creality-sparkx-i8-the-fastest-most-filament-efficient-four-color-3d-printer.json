@@ -1,27 +1,27 @@
 {
   "name": "Creality SPARKX i8: The Fastest, Most Filament-Efficient Four-Color 3D Printer",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
-  "raised": "$5,720,023",
+  "raised": "$2,026,352",
   "heat": 100,
-  "tag": "QuarTeks™ Four-Color Technology｜500%+ Faster Multicolor Prin",
+  "tag": "1秒换色零废料四色打印机",
   "slug": "creality-sparkx-i8-the-fastest-most-filament-efficient-four-color-3d-printer",
   "img": "creality-sparkx-i8-the-fastest-most-filament-efficient-four-color-3d-printer",
   "platform": "Indiegogo",
   "region": "海外",
-  "maker": "Indiegogo · SPARKX Powered by Creality",
+  "maker": "Indiegogo · Creality SPARKX",
   "src": "https://www.indiegogo.com/zh/projects/creality-sparkx/creality-sparkx-i8-the-fastest-most-filament-efficient-four-color-3d-printer",
   "src_label": "Indiegogo",
   "accent": "104,115,125",
-  "date": "2026-11-15",
+  "date": "2026-09-23",
   "ai_native": false,
-  "card_verdict": "Indiegogo 众筹中的DIY产品，达成率 500%。",
+  "card_verdict": "创想三维四色 3D 打印机：换料不到 1 秒、零废料，多色打印提速 500%",
   "brief": {
-    "topbar": "Creality SPARKX i8: The Fastest, Most Fi · DIY · Indiegogo",
-    "eyebrow": "QuarTeks™ Four-Color Technology｜500%+ Fa",
-    "h1": "Creality SPARKX i8: The Fastest, Most Filament-Efficient Four-Color 3D Printer b",
-    "subtitle": "QuarTeks™ Four-Color Technology｜500%+ Faster Multicolor Printing｜<1s Filament Switching ｜0 Filament Waste｜No Prime Tower｜CMYK Full-Colors",
-    "verdict": "Indiegogo 众筹达成率 500%，已筹 $5,720,023，13268 名支持者。",
+    "topbar": "Creality SPARKX i8 · 四色高速 3D 打印机 · 手工/DIY · Indiegogo",
+    "eyebrow": "手工/DIY · Indiegogo · 海外",
+    "h1": "Creality SPARKX i8 · 四色高速 3D 打印机",
+    "subtitle": "创想三维的四色打印方案：QuarTeks 四色技术换料不到 1 秒、零废料、无需擦料塔，多色打印速度提升 500% 以上。",
+    "verdict": "$202 万大爆款，多色打印的浪费痛点被精准解决，品牌背书强。",
     "specs": [
       [
         "平台",
@@ -33,13 +33,13 @@
       ],
       [
         "创作者",
-        "SPARKX Powered by Creality"
+        "Creality SPARKX"
       ]
     ],
     "kpis": [
       [
         "已筹金额",
-        "$5,720,023",
+        "$2,026,352",
         "在 Indiegogo 上筹得"
       ],
       [
@@ -49,7 +49,7 @@
       ],
       [
         "支持者",
-        "13268",
+        "5309",
         "名支持者"
       ],
       [
@@ -79,7 +79,7 @@
     ],
     "opportunities": [
       "众筹达成率 500%，市场需求得到初步验证",
-      "13268 名支持者",
+      "5309 名支持者",
       "若能按时交付，可建立早期用户口碑"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
       "硬件产品的供应链和品控挑战巨大"
     ],
-    "conclusion": "Creality SPARKX i8: The Fastes 在 Indiegogo 上以 500% 达成率获得了 13268 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "3D 打印赛道确定性最高的大单品之一。已筹 $2,026,352，多色效率是代际差异，强烈建议跟进评测。",
     "sources": "https://www.indiegogo.com/zh/projects/creality-sparkx/creality-sparkx-i8-the-fastest-most-filament-efficient-four-color-3d-printer"
   }
 }

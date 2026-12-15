@@ -2,9 +2,9 @@
   "name": "Seratone: Studio-Quality Karaoke With Your Existing Speakers",
   "cat": "audio",
   "status": "live",
-  "raised": "$169,439",
+  "raised": "$120,926",
   "heat": 100,
-  "tag": "音箱 专业版tection | Real-time Mixing 与 Maste戒指 | Zero L",
+  "tag": "用家里音箱唱录音棚级卡拉 OK",
   "slug": "seratone-karaoke-studio-quality-with-your-existing-speakers",
   "img": "seratone-karaoke-studio-quality-with-your-existing-speakers",
   "platform": "Kickstarter",
@@ -13,15 +13,15 @@
   "src": "https://www.kickstarter.com/projects/seratone/seratone-karaoke-studio-quality-with-your-existing-speakers",
   "src_label": "Kickstarter",
   "accent": "89,113,135",
-  "date": "2026-08-20",
+  "date": "2026-08-19",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "卡拉 OK 混音器：插上家里现有音箱就能唱，实时混音母带、零延迟。",
   "brief": {
-    "topbar": "Seratone: Studio-Quality Karaoke With Your Existing Speakers · 音频 · Kickstarter",
-    "eyebrow": "Speaker Protection",
-    "h1": "Speaker Protection | Real-time Mixing and Mastering | Zero Latency | Plug-and-Pl",
-    "subtitle": "Speaker Protection | Real-time Mixing and Mastering | Zero Latency | Plug-and-Play| Use Your Home Speakers | Sound Like a Pro。Jean-Pierre Villeneuve 出品，来自 Delaware, OH。",
-    "verdict": "众筹达成率 1694%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Seratone · 家用音箱录音棚级卡拉 OK 混音器 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · Delaware, OH",
+    "h1": "Seratone · 家用音箱录音棚级卡拉 OK 混音器",
+    "subtitle": "一台即插即唱的卡拉 OK 混音设备，复用家中现有音箱，提供实时混音、母带处理与零延迟演唱。",
+    "verdict": "已筹 $120,926，不换音箱升级 K 歌切入巧妙，音效算法与人声表现决定复购口碑。",
     "specs": [
       [
         "平台",
@@ -29,7 +29,7 @@
       ],
       [
         "品类",
-        "產品設計"
+        "聲音"
       ],
       [
         "地区",
@@ -39,17 +39,17 @@
     "kpis": [
       [
         "已筹金额",
-        "$169,439",
+        "$120,926",
         "在 Kickstarter 上筹得"
       ],
       [
         "达成率",
-        "1,694%",
+        "1,209%",
         "目标 $10,000"
       ],
       [
         "支持者",
-        "434",
+        "313",
         "名支持者"
       ],
       [
@@ -70,7 +70,7 @@
       ],
       [
         "市场验证",
-        "众筹达成率 1694%，市场兴趣得到验证"
+        "众筹达成率 1209%，市场兴趣得到验证"
       ],
       [
         "团队背景",
@@ -78,8 +78,8 @@
       ]
     ],
     "opportunities": [
-      "众筹达成率 1694%，市场需求得到初步验证",
-      "434 名支持者显示了一定的市场热度",
+      "众筹达成率 1209%，市场需求得到初步验证",
+      "313 名支持者显示了一定的市场热度",
       "若能按时交付并保证品质，可建立早期用户口碑"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 尚可，但仍需观察"
     ],
-    "conclusion": "Seratone: Studio-Quality Karaoke With Your Existing Speakers 在 Kickstarter 上以 1694% 达成率获得了 434 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 已筹 $12 万的家用 K 歌混音器，家庭娱乐场景明确。音频选品可跟踪其混音效果评测与配套 App。",
     "sources": "https://www.kickstarter.com/projects/seratone/seratone-karaoke-studio-quality-with-your-existing-speakers"
   }
 }

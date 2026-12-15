@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$1,283,605",
   "heat": 100,
-  "tag": "Interactive Pixel 显示屏 | 迷你 Games | 音乐 Reactive Visu",
+  "tag": "带像素屏能玩游戏的马克杯",
   "slug": "pixelmug-s1-series-the-most-playable-mug-ever",
   "img": "pixelmug-s1-series-the-most-playable-mug-ever",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-07-24",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的游戏，成败取决于量产交付与市场接受度。",
+  "card_verdict": "像素屏智能马克杯：杯身屏幕能玩小游戏、随音乐动效，还能当桌面助手。",
   "brief": {
-    "topbar": "PixelMug S1 Series — The Most Playable Mug Ever · 游戏 · Kickstarter",
-    "eyebrow": "Interactive Pixel Display",
-    "h1": "Interactive Pixel Display | Mini Games | Music Reactive Visuals | Smart Desk Ass",
-    "subtitle": "Interactive Pixel Display | Mini Games | Music Reactive Visuals | Smart Desk Assistant | App Ecosystem | Open SDK | 350ml Everyday Mug。Pixelmug 出品，来自 Kowloon, Hong Kong。",
-    "verdict": "众筹达成率 3274%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "PixelMug S1 系列 · 可玩像素屏马克杯 · 游戏 · Kickstarter",
+    "eyebrow": "游戏 · Kickstarter · 香港",
+    "h1": "PixelMug S1 系列 · 可玩像素屏马克杯",
+    "subtitle": "一款带互动像素屏的马克杯，杯身可玩迷你游戏、显示音乐动效与桌面信息，带 App 与开放 SDK。",
+    "verdict": "已筹 $1,283,605，能玩的杯子把情绪价值做进日用品，难点在续航与清洗体验。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 尚可，但仍需观察"
     ],
-    "conclusion": "PixelMug S1 Series — The Most Playable Mug Ever 在 Kickstarter 上以 3274% 达成率获得了 1248 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 已筹 $128 万的像素屏马克杯，是桌搭情绪产品的标杆案例。建议拆解其游戏化运营与 SDK 生态玩法。",
     "sources": "https://www.kickstarter.com/projects/pixelmug/pixelmug-s1-series-the-most-playable-mug-ever"
   }
 }

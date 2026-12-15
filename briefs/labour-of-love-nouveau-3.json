@@ -1,10 +1,10 @@
 {
   "name": "(Labour of) Love Nouveau <3",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "$15,000",
   "heat": 15,
-  "tag": " album is FINALLY finished! Now I need help 搭载 PR, mark",
+  "tag": "音乐专辑宣发众筹",
   "slug": "labour-of-love-nouveau-3",
   "img": "labour-of-love-nouveau-3",
   "platform": "Indiegogo",
@@ -13,15 +13,15 @@
   "src": "https://www.indiegogo.com/zh/projects/songsbyralph/labour-of-love-nouveau-3",
   "src_label": "Indiegogo",
   "accent": "104,115,125",
-  "date": "2026-11-14",
+  "date": "2026-11-11",
   "ai_native": false,
-  "card_verdict": "Indiegogo 众筹中的DIY产品，达成率 255%。",
+  "card_verdict": "音乐专辑宣发众筹：专辑已完工，筹款用于PR、视觉与发行，支持者可提前拿到作品。",
   "brief": {
-    "topbar": "(Labour of) Love Nouveau <3 by SongsbyRa · DIY · Indiegogo",
-    "eyebrow": "The album is FINALLY finished! Now I nee",
-    "h1": "(Labour of) Love Nouveau <3 by SongsbyRalph - Indiegogo",
-    "subtitle": "The album is FINALLY finished! Now I need help with PR, marketing, visuals and getting this music out into the world. After funding it myself, I'm turning to the community that's always supported me 💖",
-    "verdict": "Indiegogo 众筹达成率 255%，已筹 $15,000，85 名支持者。",
+    "topbar": "(Labour of) Love Nouveau <3 · 音乐专辑发行众筹 · 手工/DIY · Indiegogo",
+    "eyebrow": "手工/DIY · Indiegogo · 海外",
+    "h1": "(Labour of) Love Nouveau <3 · 音乐专辑发行众筹",
+    "subtitle": "歌手SongsbyRalph的专辑宣发众筹：专辑已录制完成，筹款用于宣传、视觉物料和发行推广。",
+    "verdict": "目标 $15,000、达成率 26%，音乐宣发类众筹依赖粉丝基本盘，非硬件选品标的。",
     "specs": [
       [
         "平台",
@@ -44,12 +44,12 @@
       ],
       [
         "达成率",
-        "255%",
+        "26%",
         "众筹目标"
       ],
       [
         "支持者",
-        "85",
+        "36",
         "名支持者"
       ],
       [
@@ -70,7 +70,7 @@
       ],
       [
         "市场验证",
-        "众筹达成率 255%"
+        "众筹达成率 26%"
       ],
       [
         "平台背书",
@@ -78,8 +78,8 @@
       ]
     ],
     "opportunities": [
-      "众筹达成率 255%，市场需求得到初步验证",
-      "85 名支持者",
+      "众筹进行中",
+      "36 名支持者",
       "若能按时交付，可建立早期用户口碑"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
       "硬件产品的供应链和品控挑战巨大"
     ],
-    "conclusion": "(Labour of) Love Nouveau <3 by 在 Indiegogo 上以 255% 达成率获得了 85 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "达成率 26%、目标 $15,000；本质是音乐发行众筹，非消费电子，建议移出硬件雷达。",
     "sources": "https://www.indiegogo.com/zh/projects/songsbyralph/labour-of-love-nouveau-3"
   }
 }

@@ -1,10 +1,10 @@
 {
   "name": "NEXUS CASE – The Modular 3D Printable Case System",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "€958",
   "heat": 0,
-  "tag": "One 系统. Endless Configurations. Print It. Build It. Make",
+  "tag": "模块化3D打印收纳箱",
   "slug": "nexus-case-the-modular-3d-printable-case-system",
   "img": "nexus-case-the-modular-3d-printable-case-system",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-12-10",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "模块化3D打印箱体系统：一套系统无限组合，打印拼装成属于自己的收纳/设备箱。",
   "brief": {
-    "topbar": "NEXUS CASE – The Modular 3D Printable Case System · DIY · Kickstarter",
-    "eyebrow": "One System. Endless Configurations. Prin",
-    "h1": "One System. Endless Configurations. Print It. Build It. Make It Yours.",
-    "subtitle": "One System. Endless Configurations. Print It. Build It. Make It Yours.。Rise of knights 出品，来自 Geldrop, Netherlands。",
-    "verdict": "众筹达成率 958%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "NEXUS CASE · 模块化3D打印箱体系统 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Geldrop, Netherlands",
+    "h1": "NEXUS CASE · 模块化3D打印箱体系统",
+    "subtitle": "可3D打印的模块化箱体系统：自由拼接组合，按需打印扩展，打造个性化收纳与设备箱。",
+    "verdict": "已筹 €958，模块化收纳是打印玩家常青题材，结构设计决定口碑。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "NEXUS CASE – The Modular 3D Printable Case System 在 Kickstarter 上以 958% 达成率获得了 22 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 €958，模块化箱体系统属3D打印常青品类，结构强度与公差是体验关键。",
     "sources": "https://www.kickstarter.com/projects/772710724/nexus-case-the-modular-3d-printable-case-system"
   }
 }

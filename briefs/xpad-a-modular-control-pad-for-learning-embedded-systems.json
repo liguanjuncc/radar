@@ -1,10 +1,10 @@
 {
   "name": "XPAD: Design, 3D Print & Program Your Own Control Pad",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "$564",
   "heat": 0,
-  "tag": "Build a 模块化 控制 pad that's yours—from  3D-printed",
+  "tag": "自己造的游戏手柄教具",
   "slug": "xpad-a-modular-control-pad-for-learning-embedded-systems",
   "img": "xpad-a-modular-control-pad-for-learning-embedded-systems",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-08-25",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "从外壳到固件全自制的模块手柄：3D 打印+写代码，边玩边学嵌入式",
   "brief": {
-    "topbar": "XPAD: Design, 3D Print & Program Your Own Control Pad · DIY · Kickstarter",
-    "eyebrow": "Build a modular control pad that's yours",
-    "h1": "Build a modular control pad that's yours—from the 3D-printed enclosure to the fi",
-    "subtitle": "Build a modular control pad that's yours—from the 3D-printed enclosure to the firmware. Build it, program it, and learn how it works。Welch 出品，来自 Hong Kong, Hong Kong。",
-    "verdict": "众筹达成率 7%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "XPAD · 可设计可编程的模块化控制手柄 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · 中国香港",
+    "h1": "XPAD · 可设计可编程的模块化控制手柄",
+    "subtitle": "外壳自己 3D 打印、固件自己编写的模块化控制手柄，DIY 过程就是嵌入式开发入门课。",
+    "verdict": "$564 微额验证，教育+DIY 双属性，走量难但内容传播性强。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "XPAD: Design, 3D Print & Program Your Own Control Pad 在 Kickstarter 上以 7% 达成率获得了 3 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "适合 STEM 教具选品参考：硬件即课程。若做类似品，重点评估教程完整度和社区活跃度。",
     "sources": "https://www.kickstarter.com/projects/xpad/xpad-a-modular-control-pad-for-learning-embedded-systems"
   }
 }

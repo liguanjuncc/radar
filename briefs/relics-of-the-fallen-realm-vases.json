@@ -1,17 +1,27 @@
 {
   "name": "Relics of the Fallen Realm Vases",
   "cat": "print",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "奇幻主题装饰花瓶",
   "slug": "relics-of-the-fallen-realm-vases",
   "img": "relics-of-the-fallen-realm-vases",
-  "accent": "150,97,152",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "Linda",
   "src": "https://www.kickstarter.com/projects/1759146047/relics-of-the-fallen-realm-vases",
   "src_label": "Kickstarter",
+  "accent": "150,97,152",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "失落王国遗物主题花瓶：奇幻风格的装饰摆件，面向奇幻美学爱好者。",
   "brief": {
-    "topbar": "Relics of the Fallen Realm Vases · 3D打印 · Kickstarter",
-    "eyebrow": "3D打印 · Linda",
-    "h1": "Relics of the Fallen Realm Vases",
-    "subtitle": "创作者：Linda",
-    "verdict": "一款新上线的3D打印，早期数据尚在积累中。",
+    "topbar": "Relics of the Fallen Realm Vases · 奇幻主题花瓶 · 打印 · Kickstarter",
+    "eyebrow": "打印 · Kickstarter · 美国",
+    "h1": "Relics of the Fallen Realm Vases · 奇幻主题花瓶",
+    "subtitle": "Linda 创作的'失落王国遗物'主题花瓶系列，走奇幻风格装饰摆件路线。",
+    "verdict": "文创摆件定位清晰，受众偏奇幻爱好者；非消费电子，与硬件选品方向弱相关。",
     "specs": [
       [
         "品类",
@@ -66,7 +76,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "Relics of the Fallen Realm Vases 作为Kickstarter上一款3D打印类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Kickstarter 文创项目（3D 打印类），奇幻主题装饰花瓶。与消费电子选品关联弱，建议按文创品类另行评估。",
     "sources": "https://www.kickstarter.com/projects/1759146047/relics-of-the-fallen-realm-vases"
   }
 }

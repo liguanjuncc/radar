@@ -1,10 +1,10 @@
 {
   "name": "Layer One 3D Printing - Hilliard's STEM Education Hub",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "$325",
   "heat": 0,
-  "tag": "A 3D printing studio built around one mission: h与s-on STEM",
+  "tag": "本地 3D 打印 STEM 教育工作室",
   "slug": "layer-one-3d-printing-hilliards-stem-education-hub",
   "img": "layer-one-3d-printing-hilliards-stem-education-hub",
   "platform": "Kickstarter",
@@ -13,15 +13,15 @@
   "src": "https://www.kickstarter.com/projects/layerone3dprinting/layer-one-3d-printing-hilliards-stem-education-hub",
   "src_label": "Kickstarter",
   "accent": "104,115,125",
-  "date": "2026-08-03",
+  "date": "2026-08-02",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "社区 3D 打印教育工作室众筹：为当地孩子和创客提供动手 STEM 课程。",
   "brief": {
-    "topbar": "Layer One 3D Printing - Hilliard's STEM Education Hub · DIY · Kickstarter",
-    "eyebrow": "A 3D printing studio built around one mi",
-    "h1": "A 3D printing studio built around one mission: hands-on STEM education for Hilli",
-    "subtitle": "A 3D printing studio built around one mission: hands-on STEM education for Hilliard's kids, families, and makers.。Chris 出品，来自 Hilliard, OH。",
-    "verdict": "众筹达成率 1%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Layer One · 3D 打印 STEM 教育工作室（Hilliard） · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Hilliard, OH",
+    "h1": "Layer One · 3D 打印 STEM 教育工作室（Hilliard）",
+    "subtitle": "一个社区型 3D 打印工作室项目，为当地儿童、家庭与创客提供动手实践的 STEM 教育。",
+    "verdict": "仅筹 $325，属本地社区实体项目而非硬件产品，选品参考价值低。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Layer One 3D Printing - Hilliard's STEM Education Hub 在 Kickstarter 上以 1% 达成率获得了 5 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 本地教育工作室众筹（$325），非消费硬件产品。可忽略，仅作 Kickstarter 项目类型的多样性样本。",
     "sources": "https://www.kickstarter.com/projects/layerone3dprinting/layer-one-3d-printing-hilliards-stem-education-hub"
   }
 }

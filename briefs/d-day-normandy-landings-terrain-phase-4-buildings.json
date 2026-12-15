@@ -1,17 +1,27 @@
 {
   "name": "D-Day Normandy landings terrain PHASE 4: buildings!",
-  "cat": "audio",
+  "cat": "craft",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "诺曼底登陆战棋地形",
   "slug": "d-day-normandy-landings-terrain-phase-4-buildings",
   "img": "d-day-normandy-landings-terrain-phase-4-buildings",
-  "accent": "151,138,130",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "Claudio Berni",
   "src": "https://www.kickstarter.com/projects/1-48tactic/d-day-normandy-landings-terrain-phase-4-buildings",
   "src_label": "Kickstarter",
+  "accent": "151,138,130",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "D-Day 诺曼底登陆地形第四期：桌游战棋用建筑场景套件，系列连载新篇。",
   "brief": {
-    "topbar": "D-Day Normandy landings terrain PHA · 音频设备 · Kickstarter",
-    "eyebrow": "音频设备 · Claudio Berni",
-    "h1": "D-Day Normandy landings terrain PHASE 4: buildings!",
-    "subtitle": "创作者：Claudio Berni",
-    "verdict": "一款AI驱动的音频产品，有待观察，AI应用值得关注。",
+    "topbar": "D-Day Normandy Landings Terrain PHASE 4 · 建筑篇 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · 美国",
+    "h1": "D-Day Normandy Landings Terrain PHASE 4 · 建筑篇",
+    "subtitle": "Claudio Berni 的诺曼底登陆主题战棋地形系列第四期，本期内容为建筑场景套件。",
+    "verdict": "系列连载第四期，粉丝基本盘稳定；内容型项目，关键在套件完整度与涂装质量。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "D-Day Normandy landings terrain PHASE 4: buildings! 作为Kickstarter上一款音频设备类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Kickstarter 桌游地形项目，连载系列口碑积累中。适合战棋/微缩模型受众，与消费电子选品关联弱。",
     "sources": "https://www.kickstarter.com/projects/1-48tactic/d-day-normandy-landings-terrain-phase-4-buildings"
   }
 }

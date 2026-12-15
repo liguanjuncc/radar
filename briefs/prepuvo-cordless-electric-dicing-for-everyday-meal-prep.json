@@ -1,10 +1,10 @@
 {
   "name": "PREPUVO: Cordless Electric Dicing for Everyday Meal Prep",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "$3,692",
   "heat": 3,
-  "tag": "Motor-Driven Dicing | Two Interchangeable Grids | Cordless O",
+  "tag": "无线电动切丁机备菜用",
   "slug": "prepuvo-cordless-electric-dicing-for-everyday-meal-prep",
   "img": "prepuvo-cordless-electric-dicing-for-everyday-meal-prep",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-10-30",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "无线电动切丁机：电机驱动一次成型，两副刀网可换，可换电池，日常备菜省手力。",
   "brief": {
-    "topbar": "PREPUVO: Cordless Electric Dicing for Everyday Meal Prep · DIY · Kickstarter",
-    "eyebrow": "Motor-Driven Dicing",
-    "h1": "Motor-Driven Dicing | Two Interchangeable Grids | Cordless Operation | Replaceab",
-    "subtitle": "Motor-Driven Dicing | Two Interchangeable Grids | Cordless Operation | Replaceable Battery。PREPUVO 出品，来自 Louisville, KY。",
-    "verdict": "众筹达成率 369%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "PREPUVO · 无线电动切丁机 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Louisville, KY",
+    "h1": "PREPUVO · 无线电动切丁机",
+    "subtitle": "厨房备菜用的电动切丁机：电机驱动、两副可换刀网、无线设计、可换电池，切丁不费手。",
+    "verdict": "已筹 $3,692，备菜省力是刚需，电动切丁接受度取决于切口效果与清洗便利。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "PREPUVO: Cordless Electric Dicing for Everyday Meal Prep 在 Kickstarter 上以 369% 达成率获得了 55 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 $3,692，小家电“省力备菜”方向成立，适合关注厨房电动工具的团队留意清洗体验反馈。",
     "sources": "https://www.kickstarter.com/projects/1859049874/prepuvo-cordless-electric-dicing-for-everyday-meal-prep"
   }
 }

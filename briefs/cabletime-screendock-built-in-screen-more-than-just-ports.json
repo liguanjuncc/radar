@@ -1,10 +1,10 @@
 {
   "name": "CABLETIME ScreenDock: Built-in Screen. More Than Just Ports",
-  "cat": "photo",
+  "cat": "other",
   "status": "live",
   "raised": "$9,770",
   "heat": 9,
-  "tag": "5.5\" 720P 显示屏 | AI Dashboards | Clock, Calendar & Wea",
+  "tag": "带 5.5 寸屏的八合一扩展坞",
   "slug": "cabletime-screendock-built-in-screen-more-than-just-ports",
   "img": "cabletime-screendock-built-in-screen-more-than-just-ports",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-08-07",
   "ai_native": true,
-  "card_verdict": "一款主打差异化的摄影，成败取决于量产交付与市场接受度。",
+  "card_verdict": "八合一扩展坞自带 5.5 寸屏幕：显示天气、日历、系统状态，还能放视频。",
   "brief": {
-    "topbar": "CABLETIME ScreenDock: Built-in Screen. More Than Just Ports · 摄影 · Kickstarter",
-    "eyebrow": "5.5\" 720P Display",
-    "h1": "5.5\" 720P Display | AI Dashboards | Clock, Calendar & Weather | System Stats | V",
-    "subtitle": "5.5\" 720P Display | AI Dashboards | Clock, Calendar & Weather | System Stats | Video&Media | Gaming | 8-in-1 Dock | Mac&Win MST。cabletimetech 出品，来自 New York, NY。",
-    "verdict": "众筹达成率 325%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "CABLETIME ScreenDock · 带屏八合一扩展坞 · 其他 · Kickstarter",
+    "eyebrow": "其他 · Kickstarter · 美国纽约",
+    "h1": "CABLETIME ScreenDock · 带屏八合一扩展坞",
+    "subtitle": "一款内置 5.5 英寸 720P 屏幕的八合一扩展坞，副屏可显示天气、日历、系统信息与媒体画面。",
+    "verdict": "已筹 $9,770，扩展坞加副屏思路新颖，价值取决于屏幕可玩性与系统兼容广度。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "CABLETIME ScreenDock: Built-in Screen. More Than Just Ports 在 Kickstarter 上以 325% 达成率获得了 72 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 已筹 $9,770 的带屏扩展坞，桌面副屏玩法是差异点。桌搭选品可参考，关注其软件生态成熟度。",
     "sources": "https://www.kickstarter.com/projects/cabletimetech/cabletime-screendock-built-in-screen-more-than-just-ports"
   }
 }

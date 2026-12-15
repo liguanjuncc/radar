@@ -2,9 +2,9 @@
   "name": "充电器Apple Watch常ー",
   "cat": "other",
   "status": "live",
-  "raised": "¥4,858,700",
-  "heat": 48,
-  "tag": "※ー品配送完了・EnergyLink Gen 2日本独占販売権有正規代理店詳細関ー下部＆確認一体型充电ー別途充电不要US",
+  "raised": "¥2,892,709",
+  "heat": 28,
+  "tag": "自带插头免带线",
   "slug": "energylinkgen2",
   "img": "energylinkgen2",
   "platform": "Makuake",
@@ -13,15 +13,15 @@
   "src": "https://www.makuake.com/project/energylinkgen2/",
   "src_label": "Makuake",
   "accent": "89,113,135",
-  "date": "2026-08-23",
+  "date": "2026-08-21",
   "ai_native": false,
-  "card_verdict": "Makuake 众筹中的日本科技产品，达成率 2429%。",
+  "card_verdict": "Apple Watch 随身充电器：机身自带 USB-C 插头，插上即充不用另备线",
   "brief": {
-    "topbar": "充电器Apple Watch常ー · 科技 · Makuake",
-    "eyebrow": "※ー品配送完了・EnergyLink Gen 2日本独占販売権有正規代理店詳細関",
-    "h1": "充电器Apple Watch常ー",
-    "subtitle": "※ー品配送完了・EnergyLink Gen 2日本独占販売権有正規代理店詳細関ー下部＆確認一体型充电ー別途充电不要USB‑C差Apple Watch素早充电軽使毎日EnergyLink Gen 2Apple",
-    "verdict": "Makuake 众筹达成率 2429%，已筹 ¥4,858,700，352 名支持者。",
+    "topbar": "EnergyLink Gen 2 · Apple Watch 一体式充电器 · 其他 · Makuake",
+    "eyebrow": "其他 · Makuake · 日本",
+    "h1": "EnergyLink Gen 2 · Apple Watch 一体式充电器",
+    "subtitle": "给 Apple Watch 补电的第二代一体式充电器，USB-C 直插即充、无需额外充电线，轻巧适合随身携带。",
+    "verdict": "¥289 万达成 1446%，苹果配件刚需稳定，差异化在\"免线一体化\"的便携体验。",
     "specs": [
       [
         "平台",
@@ -39,17 +39,17 @@
     "kpis": [
       [
         "已筹金额",
-        "¥4,858,700",
+        "¥2,892,709",
         "在 Makuake 上筹得"
       ],
       [
         "达成率",
-        "2429%",
+        "1446%",
         "众筹目标"
       ],
       [
         "支持者",
-        "352",
+        "212",
         "名支持者"
       ],
       [
@@ -70,7 +70,7 @@
       ],
       [
         "市场验证",
-        "众筹达成率 2429%"
+        "众筹达成率 1446%"
       ],
       [
         "日本品质",
@@ -78,8 +78,8 @@
       ]
     ],
     "opportunities": [
-      "众筹达成率 2429%，市场需求得到初步验证",
-      "352 名支持者",
+      "众筹达成率 1446%，市场需求得到初步验证",
+      "212 名支持者",
       "日本制造品质背书"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "跨境购买的物流和售后保障问题",
       "日元汇率波动可能影响最终价格"
     ],
-    "conclusion": "充电器Apple Watch常ー 在 Makuake 上以 2429% 达成率获得了 352 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "苹果表充电配件是长青类目。Gen 2 已有市场反馈，跟进价值在便携场景，另需核验 MFi 等资质。",
     "sources": "https://www.makuake.com/project/energylinkgen2/"
   }
 }

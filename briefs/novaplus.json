@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "¥610,780",
   "heat": 6,
-  "tag": "novaplus",
+  "tag": "电池专用防火防护用品",
   "slug": "novaplus",
   "img": "novaplus",
   "platform": "Makuake",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-08-12",
   "ai_native": false,
-  "card_verdict": "Makuake 众筹中的日本科技产品，达成率 610%。",
+  "card_verdict": "电池专用防火防护品：针对锂电池存放安全的耐火防护方案。",
   "brief": {
-    "topbar": "暮持歩備电池専用耐火ー · 科技 · Makuake",
-    "eyebrow": "Makuake 众筹",
-    "h1": "暮持歩備电池専用耐火ー",
-    "subtitle": "",
-    "verdict": "Makuake 众筹达成率 610%，已筹 ¥610,780，61 名支持者。",
+    "topbar": "NOVA Plus · 电池专用防火防护用品 · 其他 · Makuake",
+    "eyebrow": "其他 · Makuake · 日本",
+    "h1": "NOVA Plus · 电池专用防火防护用品",
+    "subtitle": "一款电池专用的防火防护产品，面向锂电池存放与应急场景的安全需求。公开信息有限。",
+    "verdict": "已筹 ¥61 万、达成 610%，电池防火是刚需场景，具体形态与规格需进一步确认。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "跨境购买的物流和售后保障问题",
       "日元汇率波动可能影响最终价格"
     ],
-    "conclusion": "暮持歩備电池専用耐火ー 在 Makuake 上以 610% 达成率获得了 61 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "Makuake 已筹 ¥610,780 的电池防火产品，切中锂电池安全议题。页面信息偏少，建议补充调研产品形态后再评估。",
     "sources": "https://www.makuake.com/project/novaplus/"
   }
 }

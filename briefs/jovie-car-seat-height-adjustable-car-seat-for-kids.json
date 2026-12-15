@@ -1,17 +1,27 @@
 {
   "name": "Jovie Car Seat: Height-Adjustable Car Seat for Kids",
   "cat": "mobility",
+  "status": "live",
+  "raised": "$709",
+  "heat": 15,
+  "tag": "高度可调的儿童座椅",
   "slug": "jovie-car-seat-height-adjustable-car-seat-for-kids",
   "img": "jovie-car-seat-height-adjustable-car-seat-for-kids",
-  "accent": "115,104,199",
+  "platform": "Indiegogo",
+  "region": "美国",
+  "maker": "JOVIE",
   "src": "https://www.indiegogo.com/en/projects/jovie-car-seat/jovie-car-seat-height-adjustable-car-seat-for-kids",
   "src_label": "Indiegogo",
+  "accent": "115,104,199",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "Jovie 儿童安全座椅：高度随孩子成长可调，一张座椅用更久。",
   "brief": {
-    "topbar": "Jovie Car Seat: Height-Adjustable C · 出行/机器人 · Indiegogo",
-    "eyebrow": "出行/机器人 · JOVIE",
-    "h1": "Jovie Car Seat: Height-Adjustable Car Seat for Kids",
-    "subtitle": "Indiegogo平台上一款出行/机器人众筹项目，正在进行中。",
-    "verdict": "一款新上线的出行/机器人，早期数据积累中。",
+    "topbar": "Jovie Car Seat · 高度可调节儿童安全座椅 · 出行 · Indiegogo",
+    "eyebrow": "出行 · Indiegogo · 美国",
+    "h1": "Jovie Car Seat · 高度可调节儿童安全座椅",
+    "subtitle": "面向儿童的高度可调节安全座椅，座椅高度随孩子成长调整，延长使用年限。",
+    "verdict": "'成长型座椅'定位清晰，已筹 $709 起步偏慢；关键看安全认证与定价。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Indiegogo的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "Jovie Car Seat: Height-Adjustable Car Seat for Kids 作为Indiegogo上一款出行/机器人类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Indiegogo 出行项目，已筹 $709。差异化在高度可调，选品需核实安全认证情况，建议持续跟踪筹款走势。",
     "sources": "https://www.indiegogo.com/en/projects/jovie-car-seat/jovie-car-seat-height-adjustable-car-seat-for-kids"
   }
 }

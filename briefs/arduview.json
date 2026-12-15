@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$138,501",
   "heat": 100,
-  "tag": "Clear tech from  90s 与 2000s is back. Shell, circuit bo",
+  "tag": "透明机身复古掌机",
   "slug": "arduview",
   "img": "arduview",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-10-28",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "全透明复古游戏掌机：外壳、电路板、屏幕都看得见，复刻90年代透明科技美学。",
   "brief": {
-    "topbar": "Arduview: the fully see-through retro game console · DIY · Kickstarter",
-    "eyebrow": "Clear tech from the 90s and 2000s is bac",
-    "h1": "Clear tech from the 90s and 2000s is back. Shell, circuit board and screen are a",
-    "subtitle": "Clear tech from the 90s and 2000s is back. Shell, circuit board and screen are all see-through, not just the case.。Arduview Limited 出品，来自 Hong Kong, Hong Kong。",
-    "verdict": "众筹达成率 197%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Arduview · 全透明复古游戏掌机 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · 中国香港",
+    "h1": "Arduview · 全透明复古游戏掌机",
+    "subtitle": "复古游戏掌机，外壳、电路板到屏幕全透明，把90年代的透明科技潮品做成可玩的掌机。",
+    "verdict": "已筹 $138,501，透明复古造型有真实情怀市场，成败在游戏兼容性与量产品控。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 尚可，但仍需观察"
     ],
-    "conclusion": "Arduview: the fully see-through retro game console 在 Kickstarter 上以 197% 达成率获得了 237 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 $138,501，验证了透明复古电子的情怀消费力；是“怀旧设计+可玩硬件”的参考样本。",
     "sources": "https://www.kickstarter.com/projects/arduview/arduview"
   }
 }

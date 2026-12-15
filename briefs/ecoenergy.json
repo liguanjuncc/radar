@@ -1,17 +1,27 @@
 {
   "name": "EcoEnergy",
   "cat": "mobility",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "清洁能源项目 · 信息极少",
   "slug": "ecoenergy",
   "img": "ecoenergy",
-  "accent": "89,91,179",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "Pouria Mahmoudi",
   "src": "https://www.kickstarter.com/projects/ecoenergy/ecoenergy",
   "src_label": "Kickstarter",
+  "accent": "89,91,179",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "EcoEnergy 清洁能源项目：方向可辨，产品形态与技术路线披露极少",
   "brief": {
-    "topbar": "EcoEnergy · 出行/机器人 · Kickstarter",
-    "eyebrow": "出行/机器人 · Pouria Mahmoudi",
-    "h1": "EcoEnergy",
-    "subtitle": "创作者：Pouria Mahmoudi",
-    "verdict": "一款新上线的出行/机器人，早期数据尚在积累中。",
+    "topbar": "EcoEnergy 清洁能源项目 · 出行 · Kickstarter",
+    "eyebrow": "出行 · Kickstarter · 美国",
+    "h1": "EcoEnergy 清洁能源项目",
+    "subtitle": "名为 EcoEnergy 的能源类众筹项目，与清洁能源相关，具体产品形态与技术路线待核实。",
+    "verdict": "信息过少无法评估，建议等待团队补充产品细节后再观察。",
     "specs": [
       [
         "品类",
@@ -66,7 +76,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "EcoEnergy 作为Kickstarter上一款出行/机器人类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "EcoEnergy 2026-06-30 上线 Kickstarter，暂无筹款数据，页面信息极少，建议列入观察池，待产品形态明确后再评估。",
     "sources": "https://www.kickstarter.com/projects/ecoenergy/ecoenergy"
   }
 }

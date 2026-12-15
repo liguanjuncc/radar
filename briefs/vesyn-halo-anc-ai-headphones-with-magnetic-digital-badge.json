@@ -2,9 +2,9 @@
   "name": "VESYN HALO - AI-Powered ANC Headphones with Magnetic Badge",
   "cat": "audio",
   "status": "live",
-  "raised": "$3,186",
+  "raised": "$3,002",
   "heat": 3,
-  "tag": "3-Mic Hybrid ANC | Digital 显示屏 Badge | ChatGPT Voice Ass",
+  "tag": "可换磁吸徽章的 AI 降噪耳机",
   "slug": "vesyn-halo-anc-ai-headphones-with-magnetic-digital-badge",
   "img": "vesyn-halo-anc-ai-headphones-with-magnetic-digital-badge",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-07-24",
   "ai_native": true,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "AI 降噪耳机：耳罩外挂可换磁吸数字徽章，内置 ChatGPT 语音助手。",
   "brief": {
-    "topbar": "VESYN HALO - AI-Powered ANC Headphones with Magnetic Badge · 音频 · Kickstarter",
-    "eyebrow": "3-Mic Hybrid ANC",
-    "h1": "3-Mic Hybrid ANC | Digital Display Badge | ChatGPT Voice Assistant | Detachable ",
-    "subtitle": "3-Mic Hybrid ANC | Digital Display Badge | ChatGPT Voice Assistant | Detachable | Low Latency Gaming | Dual-Drivers | 60H Battery。Vesyn 出品，来自 Denver, CO。",
-    "verdict": "众筹达成率 318%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "VESYN HALO · 磁吸徽章 AI 降噪耳机 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · Denver, CO",
+    "h1": "VESYN HALO · 磁吸徽章 AI 降噪耳机",
+    "subtitle": "一款三麦克风混合降噪耳机，磁吸数字徽章可拆换，内置 ChatGPT 语音助手，兼顾低延迟游戏模式。",
+    "verdict": "仅筹 $3,002，徽章玩法有新意但市场验证弱，关键看徽章生态能否持续更新。",
     "specs": [
       [
         "平台",
@@ -39,17 +39,17 @@
     "kpis": [
       [
         "已筹金额",
-        "$3,186",
+        "$3,002",
         "在 Kickstarter 上筹得"
       ],
       [
         "达成率",
-        "318%",
+        "300%",
         "目标 $1,000"
       ],
       [
         "支持者",
-        "28",
+        "26",
         "名支持者"
       ],
       [
@@ -70,7 +70,7 @@
       ],
       [
         "市场验证",
-        "众筹达成率 318%，市场兴趣得到验证"
+        "众筹达成率 300%，市场兴趣得到验证"
       ],
       [
         "团队背景",
@@ -78,7 +78,7 @@
       ]
     ],
     "opportunities": [
-      "众筹达成率 318%，市场需求得到初步验证",
+      "众筹达成率 300%，市场需求得到初步验证",
       "支持者数量较少，需观察增长",
       "若能按时交付并保证品质，可建立早期用户口碑"
     ],
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "VESYN HALO - AI-Powered ANC Headphones with Magnetic Badge 在 Kickstarter 上以 318% 达成率获得了 28 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 已筹 $3,002 的徽章概念降噪耳机，可换徽章是外观差异化尝试。数据尚小，作为耳机个性化方向的观察案例即可。",
     "sources": "https://www.kickstarter.com/projects/vesyn/vesyn-halo-anc-ai-headphones-with-magnetic-digital-badge"
   }
 }

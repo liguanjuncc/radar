@@ -1,10 +1,10 @@
 {
   "name": "The Oath Of The Abyss",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "€16",
   "heat": 0,
-  "tag": "Enter a cursed ocean 的 sirens, pirates 与 abyssal secrets.",
+  "tag": "海怪海盗题材打印模型",
   "slug": "the-oath-of-the-abyss",
   "img": "the-oath-of-the-abyss",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-11-17",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "桌游3D打印模型包：海妖、海盗、深渊题材的预支撑STL，树脂打印即用的微缩棋子。",
   "brief": {
-    "topbar": "The Oath Of The Abyss · DIY · Kickstarter",
-    "eyebrow": "Enter a cursed ocean of sirens, pirates ",
-    "h1": "Enter a cursed ocean of sirens, pirates and abyssal secrets. Pre-supported STL f",
-    "subtitle": "Enter a cursed ocean of sirens, pirates and abyssal secrets. Pre-supported STL files by TableTopGames. Resin 3D printing, NSFW 18+.。TableTopGames 出品，来自 Paris, France。",
-    "verdict": "众筹达成率 6%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "The Oath Of The Abyss · 深渊题材桌游3D打印模型 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · 法国巴黎",
+    "h1": "The Oath Of The Abyss · 深渊题材桌游3D打印模型",
+    "subtitle": "桌游微缩模型STL套件：海妖、海盗与深渊秘境题材，预支撑处理，树脂打印玩家即打即玩。",
+    "verdict": "已筹仅 €16，题材向STL内容包竞争激烈，起量靠画风口碑传播。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "The Oath Of The Abyss 在 Kickstarter 上以 6% 达成率获得了 2 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 €16 起步极小，深渊题材STL包属内容型微众筹，非硬件标的，建议低优先级。",
     "sources": "https://www.kickstarter.com/projects/playtabletopgames/the-oath-of-the-abyss"
   }
 }

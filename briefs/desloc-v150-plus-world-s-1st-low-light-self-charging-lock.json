@@ -1,17 +1,27 @@
 {
   "name": "DESLOC V150 Plus: World's 1st Low-Light Self-Charging Lock",
   "cat": "smarthome",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "弱光自充电智能门锁",
   "slug": "desloc-v150-plus-world-s-1st-low-light-self-charging-lock",
   "img": "desloc-v150-plus-world-s-1st-low-light-self-charging-lock",
-  "accent": "69,116,150",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "DESLOC",
   "src": "https://www.kickstarter.com/projects/desloc/worlds-first-self-charging-solar-smart-lock",
   "src_label": "Kickstarter",
+  "accent": "69,116,150",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "弱光自充电智能门锁：门板见光就补电，主打少换电池少维护",
   "brief": {
-    "topbar": "DESLOC V150 Plus: World's 1st Low-L · 智能家居 · Kickstarter",
-    "eyebrow": "智能家居 · DESLOC",
-    "h1": "DESLOC V150 Plus: World's 1st Low-Light Self-Charging Lock",
-    "subtitle": "DESLOC",
-    "verdict": "一款新上线的智能家居，早期数据尚在积累中。",
+    "topbar": "DESLOC V150 Plus 弱光自充电智能门锁 · 智能家居 · Kickstarter",
+    "eyebrow": "智能家居 · Kickstarter · 美国",
+    "h1": "DESLOC V150 Plus 弱光自充电智能门锁",
+    "subtitle": "带自充电能力的智能门锁，弱光环境也能补电，主打少换电池、少维护的入户体验。",
+    "verdict": "自充电直击智能门锁换电痛点；尚无筹款数据，弱光充电效率与续航平衡是成败点。",
     "specs": [
       [
         "品类",
@@ -66,7 +76,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "DESLOC V150 Plus: World's 1st Low-Light Self-Charging Lock 作为Kickstarter上一款智能家居类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "DESLOC V150 Plus 2026-06-30 上线 Kickstarter，暂无筹款数据。弱光自充电是门锁真实痛点解法，可关注充电效率、解锁方式与安装适配。",
     "sources": "https://www.kickstarter.com/projects/desloc/worlds-first-self-charging-solar-smart-lock"
   }
 }

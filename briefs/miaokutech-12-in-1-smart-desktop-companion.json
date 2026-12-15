@@ -1,10 +1,10 @@
 {
   "name": "MiaoKuTech: 12-in-1 Smart Desktop Companion",
-  "cat": "photo",
+  "cat": "other",
   "status": "live",
   "raised": "$467",
   "heat": 0,
-  "tag": "Multi-device charging, touchscreen, 蓝牙 音频, floatin",
+  "tag": "桌面12合1充电音箱管家",
   "slug": "miaokutech-12-in-1-smart-desktop-companion",
   "img": "miaokutech-12-in-1-smart-desktop-companion",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-10-29",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的摄影，成败取决于量产交付与市场接受度。",
+  "card_verdict": "12合1桌面管家：无线充电+触屏+蓝牙音箱+歌词悬浮+相册+闹钟+手机支架。",
   "brief": {
-    "topbar": "MiaoKuTech: 12-in-1 Smart Desktop Companion · 摄影 · Kickstarter",
-    "eyebrow": "Multi-device charging, touchscreen, Blue",
-    "h1": "Multi-device charging, touchscreen, Bluetooth audio, floating lyrics, photo albu",
-    "subtitle": "Multi-device charging, touchscreen, Bluetooth audio, floating lyrics, photo album, alarm clock & phone stand — all in one.。Lumo 出品，来自 Seattle, WA。",
-    "verdict": "众筹达成率 93%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "MiaoKuTech · 12合1智能桌面伴侣 · 其他 · Kickstarter",
+    "eyebrow": "其他 · Kickstarter · Seattle, WA",
+    "h1": "MiaoKuTech · 12合1智能桌面伴侣",
+    "subtitle": "集无线充电、触屏、蓝牙音箱、悬浮歌词、电子相册、闹钟、手机支架于一体的桌面设备。",
+    "verdict": "已筹仅 $467，功能堆叠但卖点分散，需要极强场景演示才有说服力。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "MiaoKuTech: 12-in-1 Smart Desktop Companion 在 Kickstarter 上以 93% 达成率获得了 4 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "众筹 $467 起步缓慢，“桌面全能底座”方向可参考，但多合一产品的差异化表达是关键。",
     "sources": "https://www.kickstarter.com/projects/miaokutech/miaokutech-12-in-1-smart-desktop-companion"
   }
 }

@@ -1,17 +1,27 @@
 {
   "name": "MatPredict: The AI Engine for Custom 3D Filament",
   "cat": "print",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "AI 定制 3D 打印线材",
   "slug": "matpredict-the-ai-engine-for-custom-3d-filament",
   "img": "matpredict-the-ai-engine-for-custom-3d-filament",
-  "accent": "166,118,191",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "EveryThink",
   "src": "https://www.kickstarter.com/projects/everythink/matpredict-the-ai-engine-for-custom-3d-filament",
   "src_label": "Kickstarter",
+  "accent": "166,118,191",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "MatPredict：用 AI 为 3D 打印定制专属线材配方，按需出料。",
   "brief": {
-    "topbar": "MatPredict: The AI Engine for Custo · 3D打印 · Kickstarter",
-    "eyebrow": "3D打印 · EveryThink",
-    "h1": "MatPredict: The AI Engine for Custom 3D Filament",
-    "subtitle": "创作者：EveryThink",
-    "verdict": "一款AI驱动的3D打印，有待观察，AI应用值得关注。",
+    "topbar": "MatPredict · AI 定制 3D 打印线材引擎 · 打印 · Kickstarter",
+    "eyebrow": "打印 · Kickstarter · 美国",
+    "h1": "MatPredict · AI 定制 3D 打印线材引擎",
+    "subtitle": "EveryThink 的 AI 线材定制引擎，根据打印需求生成定制 3D 打印线材配方。",
+    "verdict": "AI 选材配方的思路清晰，关键在配方能否真正量产落地，金额未披露。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "MatPredict: The AI Engine for Custom 3D Filament 作为Kickstarter上一款3D打印类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Kickstarter 3D 打印耗材项目（AI 应用）。切中耗材选型痛点，建议核实配方能力与供应稳定性。",
     "sources": "https://www.kickstarter.com/projects/everythink/matpredict-the-ai-engine-for-custom-3d-filament"
   }
 }

@@ -1,17 +1,27 @@
 {
   "name": "CoolGeek RetroWave Frame: Play & Display Your CDs",
   "cat": "audio",
+  "status": "live",
+  "raised": "$1,216,933",
+  "heat": 40,
+  "tag": "能播CD的展示相框",
   "slug": "coolgeek-retrowave-frame-play-display-your-cds",
   "img": "coolgeek-retrowave-frame-play-display-your-cds",
-  "accent": "142,121,107",
+  "platform": "Indiegogo",
+  "region": "美国",
+  "maker": "coolgeek coolgeek",
   "src": "https://www.indiegogo.com/en/projects/coolgeekcoolgeek/coolgeek-retrowave-frame-play-display-your-cds",
   "src_label": "Indiegogo",
+  "accent": "142,121,107",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "RetroWave Frame：装进CD既能播放又能展示，桌面复古CD机",
   "brief": {
-    "topbar": "CoolGeek RetroWave Frame: Play & Di · 音频设备 · Indiegogo",
-    "eyebrow": "音频设备 · coolgeek coolgeek",
-    "h1": "CoolGeek RetroWave Frame: Play & Display Your CDs",
-    "subtitle": "Indiegogo平台上一款音频设备众筹项目，正在进行中。",
-    "verdict": "一款音频产品，有一定资金支持，值得关注。",
+    "topbar": "CoolGeek RetroWave Frame · CD播放展示框 · 音频 · Indiegogo",
+    "eyebrow": "音频 · Indiegogo · 美国",
+    "h1": "CoolGeek RetroWave Frame · CD播放展示框",
+    "subtitle": "CD播放器与展示框二合一：唱片装进去既能听又能当桌面装饰，复古情怀拉满。",
+    "verdict": "筹$122万，CD回潮+展示创意结合，光头寿命与碟片兼容是关键。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Indiegogo的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "CoolGeek RetroWave Frame: Play & Display Your CDs 作为Indiegogo上一款音频设备类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Indiegogo众筹$122万，复古CD创意形态，适合文创/音频礼品渠道。",
     "sources": "https://www.indiegogo.com/en/projects/coolgeekcoolgeek/coolgeek-retrowave-frame-play-display-your-cds"
   }
 }

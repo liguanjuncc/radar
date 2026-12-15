@@ -1,17 +1,27 @@
 {
   "name": "PDP-M IEM System: Pro Monitoring Made Effortless",
   "cat": "audio",
+  "status": "live",
+  "raised": "$23,715",
+  "heat": 30,
+  "tag": "专业入耳监听系统",
   "slug": "pdp-m-iem-system-pro-monitoring-made-effortless",
   "img": "pdp-m-iem-system-pro-monitoring-made-effortless",
-  "accent": "155,122,138",
+  "platform": "Indiegogo",
+  "region": "美国",
+  "maker": "Phenyx Pro",
   "src": "https://www.indiegogo.com/en/projects/phenyxpro/pdp-m-iem-system-pro-monitoring-made-effortless",
   "src_label": "Indiegogo",
+  "accent": "155,122,138",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "PDP-M入耳监听系统：舞台监听一戴即用，专业免折腾",
   "brief": {
-    "topbar": "PDP-M IEM System: Pro Monitoring Ma · 音频设备 · Indiegogo",
-    "eyebrow": "音频设备 · Phenyx Pro",
-    "h1": "PDP-M IEM System: Pro Monitoring Made Effortless",
-    "subtitle": "Indiegogo平台上一款音频设备众筹项目，正在进行中。",
-    "verdict": "一款音频产品，有一定资金支持，值得关注。",
+    "topbar": "PDP-M · 专业入耳监听（IEM）系统 · 音频 · Indiegogo",
+    "eyebrow": "音频 · Indiegogo · 美国",
+    "h1": "PDP-M · 专业入耳监听（IEM）系统",
+    "subtitle": "面向乐手与舞台演出的入耳式监听系统，主打专业监听的易用化。",
+    "verdict": "筹$2.4万，舞台监听小众刚需，佩戴与隔音是专业底线。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Indiegogo的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "PDP-M IEM System: Pro Monitoring Made Effortless 作为Indiegogo上一款音频设备类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Indiegogo众筹$2.4万，专业音频细分，适合演出/录音器材渠道。",
     "sources": "https://www.indiegogo.com/en/projects/phenyxpro/pdp-m-iem-system-pro-monitoring-made-effortless"
   }
 }

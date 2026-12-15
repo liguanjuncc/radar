@@ -1,10 +1,10 @@
 {
   "name": "Crystalborn Dragons: Three One-Piece Dragon Sculptures",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "€17",
   "heat": 0,
-  "tag": "Obsidian, Ice 与 Moss: three fixed dragon sculptures on cry",
+  "tag": "一体打印水晶底座龙雕像",
   "slug": "crystalborn-dragons-three-one-piece-dragon-sculptures",
   "img": "crystalborn-dragons-three-one-piece-dragon-sculptures",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-12-12",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "一体成型3D打印龙雕像：黑曜/寒冰/苔藓三款水晶底座龙，FDM一次打印免拼装。",
   "brief": {
-    "topbar": "Crystalborn Dragons: Three One-Piece Dragon Sculptures · DIY · Kickstarter",
-    "eyebrow": "Obsidian, Ice and Moss: three fixed drag",
-    "h1": "Obsidian, Ice and Moss: three fixed dragon sculptures on crystal bases, designed",
-    "subtitle": "Obsidian, Ice and Moss: three fixed dragon sculptures on crystal bases, designed for FDM 3D printing as a single piece.。HB 出品，来自 Amsterdam, Netherlands。",
-    "verdict": "众筹达成率 34%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Crystalborn Dragons · 一体式水晶底座龙雕像（3款） · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Amsterdam, Netherlands",
+    "h1": "Crystalborn Dragons · 一体式水晶底座龙雕像（3款）",
+    "subtitle": "三款龙雕像STL：黑曜、寒冰与苔藓主题，水晶底座一体设计，FDM 3D打印一次成型免拼装。",
+    "verdict": "已筹 €17，一体打印省拼装是爽点，但摆件题材竞争激烈、起量靠视觉传播。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Crystalborn Dragons: Three One-Piece Dragon Sculptures 在 Kickstarter 上以 34% 达成率获得了 3 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 €17，“一体成型+水晶底座”是打印摆件差异点，适合作为桌面摆件类小样本。",
     "sources": "https://www.kickstarter.com/projects/406155695/crystalborn-dragons-three-one-piece-dragon-sculptures"
   }
 }

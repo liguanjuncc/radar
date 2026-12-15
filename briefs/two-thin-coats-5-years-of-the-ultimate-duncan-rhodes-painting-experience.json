@@ -1,17 +1,27 @@
 {
   "name": "Two Thin Coats: 5 Years of the Ultimate Duncan Rhodes Painting Experience",
-  "cat": "gaming",
+  "cat": "craft",
+  "status": "live",
+  "raised": "$197,227",
+  "heat": 40,
+  "tag": "微缩模型涂装丙烯颜料",
   "slug": "two-thin-coats-5-years-of-the-ultimate-duncan-rhodes-painting-experience",
   "img": "two-thin-coats-5-years-of-the-ultimate-duncan-rhodes-painting-experience",
-  "accent": "91,117,117",
+  "platform": "Indiegogo",
+  "region": "美国",
+  "maker": "Trans Atlantis Games",
   "src": "https://gamefound.com/en/projects/trans-atlantis-games/two-thin-coats-5-years",
   "src_label": "Indiegogo",
+  "accent": "91,117,117",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "Two Thin Coats丙烯颜料：涂装名师Duncan Rhodes调制的模型漆",
   "brief": {
-    "topbar": "Two Thin Coats: 5 Years of the Ulti · 游戏硬件 · Indiegogo",
-    "eyebrow": "游戏硬件 · Trans Atlantis Games",
-    "h1": "Two Thin Coats: 5 Years of the Ultimate Duncan Rhodes Painting Experience",
-    "subtitle": "Indiegogo平台上一款游戏硬件众筹项目，正在进行中。",
-    "verdict": "一款AI驱动的游戏硬件，已获市场关注。",
+    "topbar": "Two Thin Coats · 微缩模型涂装颜料（Duncan Rhodes） · 手工/DIY · Indiegogo",
+    "eyebrow": "手工/DIY · Indiegogo · 美国",
+    "h1": "Two Thin Coats · 微缩模型涂装颜料（Duncan Rhodes）",
+    "subtitle": "桌游涂装名师Duncan Rhodes推出的丙烯颜料系列，面向微缩模型上色玩家。",
+    "verdict": "筹$19.7万，名师IP粉丝基础扎实，属涂装耗材而非硬件。",
     "specs": [
       [
         "品类",
@@ -76,7 +86,7 @@
       "来自Indiegogo的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "Two Thin Coats: 5 Years of the Ultimate Duncan Rhodes Painting Experience 作为Indiegogo上一款游戏硬件类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Indiegogo众筹$19.7万，桌游涂装耗材（非硬件），可作品类外参考。",
     "sources": "https://gamefound.com/en/projects/trans-atlantis-games/two-thin-coats-5-years"
   }
 }

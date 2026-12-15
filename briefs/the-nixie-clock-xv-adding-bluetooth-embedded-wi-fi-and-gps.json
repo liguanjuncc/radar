@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$0",
   "heat": 0,
-  "tag": "Adding 蓝牙 控制 using an i手机 app 与 concurrent ",
+  "tag": "蓝牙与 GPS 校时的辉光管时钟",
   "slug": "the-nixie-clock-xv-adding-bluetooth-embedded-wi-fi-and-gps",
   "img": "the-nixie-clock-xv-adding-bluetooth-embedded-wi-fi-and-gps",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "111,128,110",
   "date": "2026-08-14",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的智能家居，成败取决于量产交付与市场接受度。",
+  "card_verdict": "辉光管时钟第 15 代：新增手机蓝牙控制、Wi-Fi 与 GPS 自动校时。",
   "brief": {
-    "topbar": "The Nixie Clock XV adding Bluetooth, embedded Wi-Fi and GPS · 智能家居 · Kickstarter",
-    "eyebrow": "Adding Bluetooth control using an iPhone",
-    "h1": "Adding Bluetooth control using an iPhone app and concurrent embedded Wi-Fi and G",
-    "subtitle": "Adding Bluetooth control using an iPhone app and concurrent embedded Wi-Fi and GPS modules, upgraded firmware and \"universal\" tube type。Howard Constantine 出品，来自 Finksburg, MD。",
-    "verdict": "众筹达成率 0%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Nixie Clock XV · 蓝牙/Wi-Fi/GPS 辉光管时钟 · 智能家居 · Kickstarter",
+    "eyebrow": "智能家居 · Kickstarter · Finksburg, MD",
+    "h1": "Nixie Clock XV · 蓝牙/Wi-Fi/GPS 辉光管时钟",
+    "subtitle": "一款辉光管时钟的第 15 代版本，新增 iPhone 蓝牙控制、内置 Wi-Fi 与 GPS 模块自动校时。",
+    "verdict": "众筹金额 $0，辉光管时钟属小众收藏品，加联网功能提升体验但难破圈。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "The Nixie Clock XV adding Bluetooth, embedded Wi-Fi and GPS 在 Kickstarter 上以 0% 达成率获得了 0 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 起步阶段（$0）的辉光管时钟项目，小众复古硬件。可作桌面潮玩选品参考，关注其联网校时实现。",
     "sources": "https://www.kickstarter.com/projects/oscilloscopeclocks/the-nixie-clock-xv-adding-bluetooth-embedded-wi-fi-and-gps"
   }
 }

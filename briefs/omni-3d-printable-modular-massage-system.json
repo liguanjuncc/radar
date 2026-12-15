@@ -1,10 +1,10 @@
 {
   "name": "OMNI - 3D Printable Modular Massage System",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "€539",
   "heat": 0,
-  "tag": "Print it. Swap it. Roll it.",
+  "tag": "模块按摩滚轮自己打印",
   "slug": "omni-3d-printable-modular-massage-system",
   "img": "omni-3d-printable-modular-massage-system",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-09-02",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "模块化按摩滚轮系统：配件全部 3D 打印，换头组合按到哪儿滚到哪儿",
   "brief": {
-    "topbar": "OMNI - 3D Printable Modular Massage System · DIY · Kickstarter",
-    "eyebrow": "Print it. Swap it. Roll it.",
-    "h1": "Print it. Swap it. Roll it.",
-    "subtitle": "Print it. Swap it. Roll it.。XO Studio 出品，来自 Milan, Italy。",
-    "verdict": "众筹达成率 31%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "OMNI · 3D 打印模块化按摩滚轮系统 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Milan, Italy",
+    "h1": "OMNI · 3D 打印模块化按摩滚轮系统",
+    "subtitle": "打印、换头、滚动三步搞定的模块化按摩工具：滚轮配件自己打印自由组合，针对不同部位换不同按摩头。",
+    "verdict": "€539 小众创客项目，概念好玩，实际按摩效果存疑。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "OMNI - 3D Printable Modular Massage System 在 Kickstarter 上以 31% 达成率获得了 11 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "\"打印即配件\"的模块思路有参考价值。按摩效果无体感背书，不建议作为选品方向。",
     "sources": "https://www.kickstarter.com/projects/xostudio/omni-3d-printable-modular-massage-system"
   }
 }

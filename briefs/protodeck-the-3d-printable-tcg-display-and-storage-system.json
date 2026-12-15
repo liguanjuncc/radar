@@ -1,10 +1,10 @@
 {
   "name": "ProtoDeck | The 3D Printable TCG Display & Storage System",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "$2,733",
   "heat": 2,
-  "tag": "Organize, 显示屏, 与 exp与 your trading 汽车d collection w",
+  "tag": "3D打印卡牌展示收纳",
   "slug": "protodeck-the-3d-printable-tcg-display-and-storage-system",
   "img": "protodeck-the-3d-printable-tcg-display-and-storage-system",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-11-25",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "卡牌收纳展示3D打印系统：模块化拼接，随收藏增长扩容，集换卡玩家的展示收纳方案。",
   "brief": {
-    "topbar": "ProtoDeck | The 3D Printable TCG Display & Storage System · DIY · Kickstarter",
-    "eyebrow": "Organize, display, and expand your tradi",
-    "h1": "Organize, display, and expand your trading card collection with a 3D printable m",
-    "subtitle": "Organize, display, and expand your trading card collection with a 3D printable modular system that grows with your collection.。3D Printing Builds 出品，来自 Orlando, FL。",
-    "verdict": "众筹达成率 273%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "ProtoDeck · 3D打印卡牌展示收纳系统 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Orlando, FL",
+    "h1": "ProtoDeck · 3D打印卡牌展示收纳系统",
+    "subtitle": "集换式卡牌的收纳展示方案：模块化3D打印结构，随收藏规模自由扩展，边收纳边展示。",
+    "verdict": "已筹 $2,733，卡牌周边是稳定小众市场，模块化扩展是复购钩子。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "ProtoDeck | The 3D Printable TCG Display & Storage System 在 Kickstarter 上以 273% 达成率获得了 54 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 $2,733，卡牌收纳+模块化3D打印切中TCG玩家痛点，可作为桌面收纳细分参考。",
     "sources": "https://www.kickstarter.com/projects/3dprintingbuilds/protodeck-the-3d-printable-tcg-display-and-storage-system"
   }
 }

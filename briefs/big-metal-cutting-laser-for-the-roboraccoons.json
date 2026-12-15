@@ -1,10 +1,10 @@
 {
   "name": "Metal Cutting Laser for kids building robots!",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "$75",
   "heat": 0,
-  "tag": "光纤 激光s prices have dropped by 10x in  past 5 years.",
+  "tag": "孩子做机器人的金属激光",
   "slug": "big-metal-cutting-laser-for-the-roboraccoons",
   "img": "big-metal-cutting-laser-for-the-roboraccoons",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-11-21",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "给青少年机器人课的金属切割激光器：把光纤激光的切割能力带进社区机器人搭建。",
   "brief": {
-    "topbar": "Metal Cutting Laser for kids building robots! · DIY · Kickstarter",
-    "eyebrow": "Fiber lasers prices have dropped by 10x ",
-    "h1": "Fiber lasers prices have dropped by 10x in the past 5 years. We are looking to a",
-    "subtitle": "Fiber lasers prices have dropped by 10x in the past 5 years. We are looking to add metal cutting capability to our community workshop。Terence Tam 出品，来自 Kirkland, WA。",
-    "verdict": "众筹达成率 1%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Roboraccoons · 青少年机器人金属切割激光器 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Kirkland, WA",
+    "h1": "Roboraccoons · 青少年机器人金属切割激光器",
+    "subtitle": "面向孩子机器人搭建的金属切割工具：借助降价的光纤激光，为社区机器人项目增加金属切割能力。",
+    "verdict": "已筹 $75，教育向激光工具安全资质门槛高，众筹热度低说明采购决策链长。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Metal Cutting Laser for kids building robots! 在 Kickstarter 上以 1% 达成率获得了 4 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 $75，教育场景激光切割是细分方向，但安全与合规成本重，非大众选品标的。",
     "sources": "https://www.kickstarter.com/projects/ttstam/big-metal-cutting-laser-for-the-roboraccoons"
   }
 }

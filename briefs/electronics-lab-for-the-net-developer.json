@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$1,765",
   "heat": 1,
-  "tag": "Learn real electronics — GPIO, PWM, 传感器s, servos — in C# ",
+  "tag": "用C#学硬件的实验板",
   "slug": "electronics-lab-for-the-net-developer",
   "img": "electronics-lab-for-the-net-developer",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-09-10",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的游戏，成败取决于量产交付与市场接受度。",
+  "card_verdict": ".NET 程序员的电子实验板：用 C# 和 Visual Studio 调试单片机学电路",
   "brief": {
-    "topbar": "Electronics Lab for the .NET Developer · 游戏 · Kickstarter",
-    "eyebrow": "Learn real electronics — GPIO, PWM, sens",
-    "h1": "Learn real electronics — GPIO, PWM, sensors, servos — in C# and Visual Studio, w",
-    "subtitle": "Learn real electronics — GPIO, PWM, sensors, servos — in C# and Visual Studio, with breakpoints on a microcontroller.。GHI Electronics, LLC 出品，来自 Madison Heights, MI。",
-    "verdict": "众筹达成率 88%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": ".NET 开发者电子实验套装 · 游戏 · Kickstarter",
+    "eyebrow": "游戏 · Kickstarter · Madison Heights, MI",
+    "h1": ".NET 开发者电子实验套装",
+    "subtitle": "面向软件工程师的电子学入门套件：用 C# 和 Visual Studio 学 GPIO、PWM、传感器和舵机，还能给单片机下断点调试。",
+    "verdict": "$1,765 垂直工具，受众极窄但定位精准（.NET 开发者学硬件）。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Electronics Lab for the .NET Developer 在 Kickstarter 上以 88% 达成率获得了 34 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "垂直开发者教具的差异化样本。无大众市场空间，但\"用熟语言学硬件\"的思路可复用到其他生态。",
     "sources": "https://www.kickstarter.com/projects/ghielectronics/electronics-lab-for-the-net-developer"
   }
 }

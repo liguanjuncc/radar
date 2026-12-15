@@ -1,17 +1,27 @@
 {
   "name": "1台でボディーのくすみ取り・磨き・鏡面仕上げまで！超速コードレスポリッシャー",
   "cat": "other",
+  "status": "live",
+  "raised": "¥39,094,033",
+  "heat": 40,
+  "tag": "无线超速车漆抛光机",
   "slug": "1",
   "img": "1",
-  "accent": "131,174,138",
+  "platform": "Makuake",
+  "region": "日本",
+  "maker": "Makuake · 日本",
   "src": "https://www.makuake.com/project/monster_grabpolish/",
   "src_label": "Makuake",
+  "accent": "131,174,138",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "无线抛光机：去污、磨光、镜面收光一台搞定，自助车漆养护",
   "brief": {
-    "topbar": "1台でボディーのくすみ取り・磨き・鏡面仕上げまで！超速コードレスポリッ · 创新硬件 · Makuake",
-    "eyebrow": "创新硬件 · Makuake · 日本",
-    "h1": "1台でボディーのくすみ取り・磨き・鏡面仕上げまで！超速コードレスポリッシャー",
-    "subtitle": "Makuake平台上一款创新硬件众筹项目，正在进行中。",
-    "verdict": "一款新上线的创新产品，众筹数据尚在积累。",
+    "topbar": "超速无线车漆抛光机 · 其他 · Makuake",
+    "eyebrow": "其他 · Makuake · 日本",
+    "h1": "超速无线车漆抛光机",
+    "subtitle": "无线电动抛光机，一台完成车漆去污、磨光到镜面收光，适合自助洗美。",
+    "verdict": "筹¥3909万，洗美自助化趋势明确，扭矩与上手门槛是家用关键。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Makuake的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "1台でボディーのくすみ取り・磨き・鏡面仕上げまで！超速コードレスポリッシャー 作为Makuake上一款创新硬件类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Makuake众筹¥3909万，车美工具家用化代表，适合汽车养护渠道。",
     "sources": "https://www.makuake.com/project/monster_grabpolish/"
   }
 }

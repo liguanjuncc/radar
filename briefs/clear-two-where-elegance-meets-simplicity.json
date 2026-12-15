@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "£1,965",
   "heat": 1,
-  "tag": "A Modern take on  Classic 音箱. Made to be 100% Self-R",
+  "tag": "全模块可自修的音箱",
   "slug": "clear-two-where-elegance-meets-simplicity",
   "img": "clear-two-where-elegance-meets-simplicity",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-09-09",
   "ai_native": true,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "全模块化可自修音箱：零件坏了自己换，经典造型现代声音",
   "brief": {
-    "topbar": "Clear Two: Where Elegance Meets Simplicity · 音频 · Kickstarter",
-    "eyebrow": "A Modern take on the Classic Speaker. Ma",
-    "h1": "A Modern take on the Classic Speaker. Made to be 100% Self-Repairable due to our",
-    "subtitle": "A Modern take on the Classic Speaker. Made to be 100% Self-Repairable due to our modular design.。Jamie Brind 出品，来自 London, UK。",
-    "verdict": "众筹达成率 39%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Clear Two · 100% 可自维修模块化音箱 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · 英国伦敦",
+    "h1": "Clear Two · 100% 可自维修模块化音箱",
+    "subtitle": "用模块化设计重做经典音箱：每个部件都能自行更换维修，坏了不扔整机，配现代声学调校。",
+    "verdict": "£1,965 体量小，但\"可维修\"契合环保趋势，产品哲学大于参数。",
     "specs": [
       [
         "平台",
@@ -91,7 +91,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Clear Two: Where Elegance Meets Simplicity 在 Kickstarter 上以 39% 达成率获得了 6 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "维修权（right to repair）是欧美增长叙事。体量小暂无跟量价值，可持续设计思路值得记录。",
     "sources": "https://www.kickstarter.com/projects/jbrind/clear-two-where-elegance-meets-simplicity"
   }
 }

@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$194,768",
   "heat": 100,
-  "tag": "A collectible mecha figure 搭载 a detachable Hi-Fi 音箱 c",
+  "tag": "手办音箱二合一可拆随行",
   "slug": "shellaxy",
   "img": "shellaxy",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-08-20",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "机甲手办蓝牙音箱二合一：音箱核心可拆下来带走，摆着是手办，拿下来是音箱",
   "brief": {
-    "topbar": "OLLIE: The World's First Detachable Figure Bluetooth Speaker · 音频 · Kickstarter",
-    "eyebrow": "A collectible mecha figure with a detach",
-    "h1": "A collectible mecha figure with a detachable Hi-Fi speaker core. Art on display,",
-    "subtitle": "A collectible mecha figure with a detachable Hi-Fi speaker core. Art on display, portable sound, stereo & spatial audio unlocked.。Shellaxy 出品，来自 Hong Kong, Hong Kong。",
-    "verdict": "众筹达成率 1947%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "OLLIE · 可拆卸机甲手办蓝牙音箱 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · 中国香港",
+    "h1": "OLLIE · 可拆卸机甲手办蓝牙音箱",
+    "subtitle": "把 Hi-Fi 音箱核心做进机甲手办：陈列时是收藏摆件，拆下音箱核心随处播放，支持立体声与空间音频。",
+    "verdict": "造型差异化清晰，$194,768 已验证需求，成败在音质与手办做工的平衡。",
     "specs": [
       [
         "平台",
@@ -91,7 +91,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "OLLIE: The World's First Detachable Figure Bluetooth Speaker 在 Kickstarter 上以 1947% 达成率获得了 122 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "\"手办+音箱\"双形态对桌搭玩家有吸引力。已筹 $194,768，量产期盯紧音质表现和分体结构耐久度。",
     "sources": "https://www.kickstarter.com/projects/shellaxy/shellaxy"
   }
 }

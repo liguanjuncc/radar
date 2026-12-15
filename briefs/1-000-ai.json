@@ -1,17 +1,27 @@
 {
   "name": "あなたの会話が仕事する｜1,000アプリ連携の実行型AIボイスレコーダー。",
   "cat": "other",
+  "status": "live",
+  "raised": "¥1,816,876,230",
+  "heat": 95,
+  "tag": "AI录音笔，会话转工作",
   "slug": "1-000-ai",
   "img": "1-000-ai",
-  "accent": "74,128,190",
+  "platform": "Makuake",
+  "region": "日本",
+  "maker": "Makuake · 日本",
   "src": "https://www.makuake.com/project/aiomijapan/",
   "src_label": "Makuake",
+  "accent": "74,128,190",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "AI语音录音笔：会议对话自动转写整理，联动1000+应用直接执行任务",
   "brief": {
-    "topbar": "あなたの会話が仕事する｜1,000アプリ連携の実行型AIボイスレコーダ · 创新硬件 · Makuake",
-    "eyebrow": "创新硬件 · Makuake · 日本",
-    "h1": "あなたの会話が仕事する｜1,000アプリ連携の実行型AIボイスレコーダー。",
-    "subtitle": "リターン品の配送が完了するまで、株式会社UNTITLED は Based Hardware Inc. の日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下...",
-    "verdict": "一款AI驱动的创新产品，市场反响强烈。",
+    "topbar": "1,000 App连携AI语音录音笔 · 会话即工作 · 其他 · Makuake",
+    "eyebrow": "其他 · Makuake · 日本",
+    "h1": "1,000 App连携AI语音录音笔 · 会话即工作",
+    "subtitle": "AI录音笔：录下会议对话自动转写整理，并联动上千款应用执行任务，适合高频开会的职场人。",
+    "verdict": "Makuake筹得¥18.2亿的爆款录音笔，转写需求真实，准确率与后续订阅成本是关键。",
     "specs": [
       [
         "品类",
@@ -73,7 +83,7 @@
       "同类竞品众多，差异化优势能否持续需观察后续迭代和用户口碑。",
       "众筹项目的售后和长期维护存在不确定性，海外产品尤其如此。"
     ],
-    "conclusion": "あなたの会話が仕事する｜1,000アプリ連携の実行型AIボイスレコーダー。 作为Makuake上一款创新硬件类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Makuake现象级项目，众筹¥18.2亿居平台前列，AI录音转写赛道标杆，值得拆解其打法。",
     "sources": "https://www.makuake.com/project/aiomijapan/"
   }
 }

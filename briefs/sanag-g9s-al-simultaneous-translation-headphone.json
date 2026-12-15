@@ -1,17 +1,27 @@
 {
   "name": "Sanag G9S Al simultaneous translation headphone",
   "cat": "audio",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "实时同声传译耳机",
   "slug": "sanag-g9s-al-simultaneous-translation-headphone",
   "img": "sanag-g9s-al-simultaneous-translation-headphone",
-  "accent": "148,147,120",
+  "platform": "Indiegogo",
+  "region": "美国",
+  "maker": "Sanag Audio",
   "src": "https://www.indiegogo.com/en/projects/sanagaudio/--3062155",
   "src_label": "Indiegogo",
+  "accent": "148,147,120",
+  "date": "2026-06-30",
+  "ai_native": false,
+  "card_verdict": "Sanag G9S AI 同传耳机：实时翻译外语，跨语言交流直接听译文。",
   "brief": {
-    "topbar": "Sanag G9S Al simultaneous translati · 音频设备 · Indiegogo",
-    "eyebrow": "音频设备 · Sanag Audio",
-    "h1": "Sanag G9S Al simultaneous translation headphone",
-    "subtitle": "Indiegogo平台上一款音频设备众筹项目，正在进行中。",
-    "verdict": "一款新上线的音频产品，早期数据积累中。",
+    "topbar": "Sanag G9S · AI 同声传译耳机 · 音频 · Indiegogo",
+    "eyebrow": "音频 · Indiegogo · 美国",
+    "h1": "Sanag G9S · AI 同声传译耳机",
+    "subtitle": "具备 AI 同声传译能力的耳机，实时翻译外语对话，面向跨境交流与旅行场景。",
+    "verdict": "同传耳机赛道竞争者众，翻译延迟与准确率是唯一硬指标。",
     "specs": [
       [
         "品类",
@@ -66,7 +76,7 @@
       "来自Indiegogo的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "Sanag G9S Al simultaneous translation headphone 作为Indiegogo上一款音频设备类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Indiegogo 音频项目，跨语言场景需求真实。建议索要实测翻译延迟与准确率数据再决定。",
     "sources": "https://www.indiegogo.com/en/projects/sanagaudio/--3062155"
   }
 }

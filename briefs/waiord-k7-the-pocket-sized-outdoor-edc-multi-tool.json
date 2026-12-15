@@ -1,10 +1,10 @@
 {
   "name": "WAIORD K7: The Watch-Sized Outdoor EDC Multi-Tool",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "$2,700",
   "heat": 2,
-  "tag": "White & 紫外线 Light丨RGB Ambient Light丨Wind专业版的 Arc Ignition丨Ma",
+  "tag": "表盘大小的打火机+照明 EDC",
   "slug": "waiord-k7-the-pocket-sized-outdoor-edc-multi-tool",
   "img": "waiord-k7-the-pocket-sized-outdoor-edc-multi-tool",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-08-12",
   "ai_native": true,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "手表大小的户外 EDC 工具：白光与 UV 灯、RGB 氛围灯、防风电弧点火，磁吸充电。",
   "brief": {
-    "topbar": "WAIORD K7: The Watch-Sized Outdoor EDC Multi-Tool · DIY · Kickstarter",
-    "eyebrow": "White & UV Light丨RGB Ambient Light丨Windp",
-    "h1": "White & UV Light丨RGB Ambient Light丨Windproof Arc Ignition丨Magnetic Mount丨Recharg",
-    "subtitle": "White & UV Light丨RGB Ambient Light丨Windproof Arc Ignition丨Magnetic Mount丨Rechargeable。WAIORD 出品，来自 Denver, CO。",
-    "verdict": "众筹达成率 270%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "WAIORD K7 · 表盘型户外 EDC 多功能工具 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Denver, CO",
+    "h1": "WAIORD K7 · 表盘型户外 EDC 多功能工具",
+    "subtitle": "一块手表大小的户外随身工具，集合白光与 UV 灯、RGB 氛围灯、防风电弧点火，磁吸安装可充电。",
+    "verdict": "仅筹 $2,700，小体积多功能是 EDC 群体偏好组合，点火可靠性与安全设计是关键。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "WAIORD K7: The Watch-Sized Outdoor EDC Multi-Tool 在 Kickstarter 上以 270% 达成率获得了 60 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 已筹 $2,700 的表盘 EDC 工具，集成度高是卖点。EDC 选品可参考其形态创意，关注电弧点火的安全认证。",
     "sources": "https://www.kickstarter.com/projects/waiord/waiord-k7-the-pocket-sized-outdoor-edc-multi-tool"
   }
 }

@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "€2,850",
   "heat": 2,
-  "tag": "8 TRS MIDI inputs, 8 TRS MIDI outputs 与 USB-C in one slim,",
+  "tag": "8进8出USB MIDI接口",
   "slug": "octane-the-usb-midi-octopus",
   "img": "octane-the-usb-midi-octopus",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-11-04",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的科技，成败取决于量产交付与市场接受度。",
+  "card_verdict": "USB MIDI八爪盒：8进8出TRS MIDI+USB-C一口配齐，开源硬件，接满一桌设备。",
   "brief": {
-    "topbar": "OCTANE - The USB MIDI Octopus · 科技 · Kickstarter",
-    "eyebrow": "8 TRS MIDI inputs, 8 TRS MIDI outputs an",
-    "h1": "8 TRS MIDI inputs, 8 TRS MIDI outputs and USB-C in one slim, classy package. Ope",
-    "subtitle": "8 TRS MIDI inputs, 8 TRS MIDI outputs and USB-C in one slim, classy package. Open-source hardware & firmware.。Frédéric Meslin 出品，来自 Bonn, Germany。",
-    "verdict": "众筹达成率 36%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "OCTANE · USB MIDI八进八出接口盒 · 其他 · Kickstarter",
+    "eyebrow": "其他 · Kickstarter · 德国",
+    "h1": "OCTANE · USB MIDI八进八出接口盒",
+    "subtitle": "音乐人的MIDI集中盒：8进8出TRS MIDI加USB-C，开源硬件与固件，适合多设备桌面。",
+    "verdict": "已筹 €2,850，多设备MIDI连接是刚需，开源属性利于小众专业圈层传播。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "OCTANE - The USB MIDI Octopus 在 Kickstarter 上以 36% 达成率获得了 20 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 €2,850，MIDI接口盒属小而美专业工具，开源+8进8出是其选品记忆点。",
     "sources": "https://www.kickstarter.com/projects/fredslab/octane-the-usb-midi-octopus"
   }
 }

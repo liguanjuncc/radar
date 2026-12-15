@@ -1,10 +1,10 @@
 {
   "name": "Melbase: 14-in-1 Video & Audio Dock - Clean Up Your Desktop",
-  "cat": "photo",
+  "cat": "other",
   "status": "live",
   "raised": "$14,040",
   "heat": 14,
-  "tag": "Hidden Flip 2MP 相机 | 10W Stereo 音箱 | 蓝牙 6.0 ",
+  "tag": "带摄像头音箱的扩展坞",
   "slug": "melbase-14-in-1-video-and-audio-dock-clean-up-your-desktop",
   "img": "melbase-14-in-1-video-and-audio-dock-clean-up-your-desktop",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-08-30",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的摄影，成败取决于量产交付与市场接受度。",
+  "card_verdict": "14 合 1 桌面扩展坞：内藏翻转摄像头和立体声音箱，100W 快充一线收",
   "brief": {
-    "topbar": "Melbase: 14-in-1 Video & Audio Dock - Clean Up Your Desktop · 摄影 · Kickstarter",
-    "eyebrow": "Hidden Flip 2MP Camera",
-    "h1": "Hidden Flip 2MP Camera | 10W Stereo Speaker | Bluetooth 6.0 | 10Gbps Ports | SD&",
-    "subtitle": "Hidden Flip 2MP Camera | 10W Stereo Speaker | Bluetooth 6.0 | 10Gbps Ports | SD&TF Reader | 100W PD Charging | Noise-Canceling Omni Mic。NexVolt 出品，来自 Hong Kong, Hong Kong。",
-    "verdict": "众筹达成率 56%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Melbase · 14 合 1 视频音频桌面扩展坞 · 其他 · Kickstarter",
+    "eyebrow": "其他 · Kickstarter · 中国香港",
+    "h1": "Melbase · 14 合 1 视频音频桌面扩展坞",
+    "subtitle": "把会议摄像头、10W 立体声音箱、读卡器和 10Gbps 接口藏进一个桌面底座，100W 供电一线收纳桌面。",
+    "verdict": "$14,040 验证了\"桌面一线化\"趋势，集成度高但单品故障面也大。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Melbase: 14-in-1 Video & Audio Dock - Clean Up Your Desktop 在 Kickstarter 上以 56% 达成率获得了 9 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "远程办公桌面整合方向明确。选品关注摄像头画质与散热，多合一产品的口碑关键在稳定性。",
     "sources": "https://www.kickstarter.com/projects/piercehardware/melbase-14-in-1-video-and-audio-dock-clean-up-your-desktop"
   }
 }

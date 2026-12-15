@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "€7,225",
   "heat": 7,
-  "tag": "Drive, sound, lights, smoke 与 infrared battle in almost an",
+  "tag": "免代码遥控模型电子套件",
   "slug": "deve-controller-no-code-electronics-for-any-rc-build",
   "img": "deve-controller-no-code-electronics-for-any-rc-build",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-10-31",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "RC模型免代码电控：两块板在浏览器里配置，实现行走、声光、烟雾和红外对战。",
   "brief": {
-    "topbar": "DEVE-Controller: No-Code Electronics for Any RC Build · 音频 · Kickstarter",
-    "eyebrow": "Drive, sound, lights, smoke and infrared",
-    "h1": "Drive, sound, lights, smoke and infrared battle in almost any RC model. Two boar",
-    "subtitle": "Drive, sound, lights, smoke and infrared battle in almost any RC model. Two boards, set up in your browser. No code, no soldering.。Tobias Ebersberger 出品，来自 Fürth, Germany。",
-    "verdict": "众筹达成率 60%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "DEVE-Controller · RC模型免代码电控套件 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · 德国",
+    "h1": "DEVE-Controller · RC模型免代码电控套件",
+    "subtitle": "给遥控模型爱好者的免代码电控：浏览器配置两块电路板，即可实现驱动、声光、烟雾与红外对战。",
+    "verdict": "已筹 €7,225，免代码降低RC改造门槛，核心在兼容性与社区教程生态。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "DEVE-Controller: No-Code Electronics for Any RC Build 在 Kickstarter 上以 60% 达成率获得了 25 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 €7,225，“免代码+浏览器配置”切中RC改造痛点，适合DIY电子赛道持续跟踪。",
     "sources": "https://www.kickstarter.com/projects/tobideve/deve-controller-no-code-electronics-for-any-rc-build"
   }
 }

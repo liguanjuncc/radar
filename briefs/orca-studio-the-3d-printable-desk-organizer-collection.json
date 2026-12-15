@@ -1,10 +1,10 @@
 {
   "name": "ORCA Studio | The 3D-Printable Desk Organizer STL Files",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "$5",
   "heat": 0,
-  "tag": "Modern organization meets 3D printing in a versatile collect",
+  "tag": "桌面收纳打印图纸套装",
   "slug": "orca-studio-the-3d-printable-desk-organizer-collection",
   "img": "orca-studio-the-3d-printable-desk-organizer-collection",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-09-03",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "3D 打印桌面收纳套件图纸：笔筒托盘组合，给桌面立规矩带个性",
   "brief": {
-    "topbar": "ORCA Studio | The 3D-Printable Desk Organizer STL Files · DIY · Kickstarter",
-    "eyebrow": "Modern organization meets 3D printing in",
-    "h1": "Modern organization meets 3D printing in a versatile collection built to bring o",
-    "subtitle": "Modern organization meets 3D printing in a versatile collection built to bring order, personality, and function to your space.。Mansour Elmalik 出品，来自 Texas City, TX。",
-    "verdict": "众筹达成率 20%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "ORCA Studio · 3D 打印桌面收纳 STL 图纸包 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Texas City, TX",
+    "h1": "ORCA Studio · 3D 打印桌面收纳 STL 图纸包",
+    "subtitle": "一组现代风格的桌面收纳打印图纸：笔筒、托盘等模块自由组合，3D 打印就能整理出有个性的桌面。",
+    "verdict": "$5 极早期项目，收纳是打印圈常青题材，竞争激烈。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "ORCA Studio | The 3D-Printable Desk Organizer STL Files 在 Kickstarter 上以 20% 达成率获得了 5 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "桌面收纳图纸供给过剩，差异化难。仅作风格参考，无跟进价值。",
     "sources": "https://www.kickstarter.com/projects/special-organizers/orca-studio-the-3d-printable-desk-organizer-collection"
   }
 }

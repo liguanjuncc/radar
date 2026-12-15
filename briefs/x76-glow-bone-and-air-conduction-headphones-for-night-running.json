@@ -1,10 +1,10 @@
 {
-  "name": "X76 Glow: All-in-One LED Stereo Sports Headphones",
+  "name": "X76 Glow: Bone & Air Conduction Headphones for Night Running",
   "cat": "audio",
   "status": "live",
-  "raised": "$36,978",
-  "heat": 36,
-  "tag": "LED Safety / IP68 Swim Ready / Open-Ear 音频 / 手机-Free M",
+  "raised": "$12,451",
+  "heat": 12,
+  "tag": "夜跑用带 LED 灯骨传导耳机",
   "slug": "x76-glow-bone-and-air-conduction-headphones-for-night-running",
   "img": "x76-glow-bone-and-air-conduction-headphones-for-night-running",
   "platform": "Kickstarter",
@@ -13,15 +13,15 @@
   "src": "https://www.kickstarter.com/projects/630365725/x76-glow-bone-and-air-conduction-headphones-for-night-running",
   "src_label": "Kickstarter",
   "accent": "89,113,135",
-  "date": "2026-08-20",
-  "ai_native": false,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "date": "2026-08-01",
+  "ai_native": true,
+  "card_verdict": "夜跑骨传导耳机：自带 LED 灯提醒车辆，开放式听歌不入耳，支持 IP68。",
   "brief": {
-    "topbar": "X76 Glow: All-in-One LED Stereo Sports Headphones · 音频 · Kickstarter",
-    "eyebrow": "LED Safety / IP68 Swim Ready / Open-Ear ",
-    "h1": "LED Safety / IP68 Swim Ready / Open-Ear Audio / Phone-Free Music / Lightweight F",
-    "subtitle": "LED Safety / IP68 Swim Ready / Open-Ear Audio / Phone-Free Music / Lightweight Fit / 8H Battery。x76 出品，来自 Hong Kong, Hong Kong。",
-    "verdict": "众筹达成率 184%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "X76 Glow · 夜跑 LED 骨传导耳机 · 音频 · Kickstarter",
+    "eyebrow": "音频 · Kickstarter · 中国香港",
+    "h1": "X76 Glow · 夜跑 LED 骨传导耳机",
+    "subtitle": "一款为夜跑设计的骨传导耳机，带 LED 安全灯、开放式佩戴、支持免手机播放与 IP68 防水。",
+    "verdict": "已筹 $12,451，夜跑安全灯是精准场景创新，销量取决于灯光可见度与佩戴稳固性。",
     "specs": [
       [
         "平台",
@@ -39,17 +39,17 @@
     "kpis": [
       [
         "已筹金额",
-        "$36,978",
+        "$12,451",
         "在 Kickstarter 上筹得"
       ],
       [
         "达成率",
-        "184%",
+        "62%",
         "目标 $20,000"
       ],
       [
         "支持者",
-        "63",
+        "22",
         "名支持者"
       ],
       [
@@ -60,17 +60,17 @@
     ],
     "positioning": [
       "它不是什么：不是一款成熟的消费级音频产品，而是一个众筹阶段的创新项目。",
-      "真正解决的活：LED Safety / IP68 Swim Ready / Open-Ear Audio / Phone-Free Music / Lightweight Fit / 8H Battery。",
+      "真正解决的活：LED Safety / Open-Ear Audio / Phone-Free Music / IP68 Ready / Lightweight Fit / 8H Battery。",
       "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
     ],
     "why": [
       [
         "差异化定位",
-        "LED Safety / IP68 Swim Ready / Open-Ear Audio / Phone-Free Music / Lightweight F"
+        "LED Safety / Open-Ear Audio / Phone-Free Music / IP68 Ready / Lightweight Fit / "
       ],
       [
         "市场验证",
-        "众筹达成率 184%，市场兴趣得到验证"
+        "众筹阶段，市场验证中"
       ],
       [
         "团队背景",
@@ -78,8 +78,8 @@
       ]
     ],
     "opportunities": [
-      "众筹达成率 184%，市场需求得到初步验证",
-      "63 名支持者显示了一定的市场热度",
+      "众筹进行中，需关注后续表现",
+      "支持者数量较少，需观察增长",
       "若能按时交付并保证品质，可建立早期用户口碑"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "X76 Glow: All-in-One LED Stereo Sports Headphones 在 Kickstarter 上以 184% 达成率获得了 63 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 已筹 $12,451 的夜跑骨传导耳机，安全灯加开放式组合场景感强。运动音频选品可跟踪其夜跑人群反馈。",
     "sources": "https://www.kickstarter.com/projects/630365725/x76-glow-bone-and-air-conduction-headphones-for-night-running"
   }
 }

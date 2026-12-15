@@ -1,10 +1,10 @@
 {
   "name": "Yupe3D — Reliable 3D Printing Filament Built for Makers",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "$28,864",
   "heat": 28,
-  "tag": "3D printing filament focused on consistent diameter, reliabl",
+  "tag": "高稳定3D打印耗材",
   "slug": "yupe3d-reliable-3d-printing-filament-built-for-makers",
   "img": "yupe3d-reliable-3d-printing-filament-built-for-makers",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-11-02",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "3D打印耗材：主打直径稳定、挤出可靠、价格亲民，面向创客和打印农场批量需求。",
   "brief": {
-    "topbar": "Yupe3D — Reliable 3D Printing Filament Built for Makers · DIY · Kickstarter",
-    "eyebrow": "3D printing filament focused on consiste",
-    "h1": "3D printing filament focused on consistent diameter, reliable extrusion, and acc",
-    "subtitle": "3D printing filament focused on consistent diameter, reliable extrusion, and accessible pricing for makers, print farms。Roberto Yupe 出品，来自 Escuintla, Guatemala。",
-    "verdict": "众筹达成率 5%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Yupe3D · 面向创客的3D打印耗材 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Escuintla, Guatemala",
+    "h1": "Yupe3D · 面向创客的3D打印耗材",
+    "subtitle": "3D打印线材：直径稳定、挤出可靠、定价亲民，服务创客和打印农场的长期批量打印。",
+    "verdict": "已筹 $28,864，耗材复购生意靠一致性说话，长期口碑要看批次稳定性。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Yupe3D — Reliable 3D Printing Filament Built for Makers 在 Kickstarter 上以 5% 达成率获得了 5 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 $28,864，危地马拉耗材品牌以稳定性+性价比切入，打印农场渠道是其增长观察点。",
     "sources": "https://www.kickstarter.com/projects/yupe3d/yupe3d-reliable-3d-printing-filament-built-for-makers"
   }
 }

@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$252",
   "heat": 0,
-  "tag": "Suit 6in1 Qi2.2 无线 充电器【25W Fast Charging+Tec Cooli",
+  "tag": "带散热风扇的6合1无线充",
   "slug": "suit-6in1-qi22-wireless-charger-25w-fast-charging-cooling",
   "img": "suit-6in1-qi22-wireless-charger-25w-fast-charging-cooling",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "111,128,110",
   "date": "2026-12-06",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "6合1磁吸无线充：Qi2.2 25W快充+半导体散热风扇，多设备一站充还不发烫。",
   "brief": {
-    "topbar": "Suit 6in1 Qi2.2 Wireless Charger 25W Fast Charging+Cooling · DIY · Kickstarter",
-    "eyebrow": "Suit 6in1 Qi2.2 Wireless Charger【25W Fas",
-    "h1": "Suit 6in1 Qi2.2 Wireless Charger【25W Fast Charging+Tec Cooling Fan】 Magnetic Cha",
-    "subtitle": "Suit 6in1 Qi2.2 Wireless Charger【25W Fast Charging+Tec Cooling Fan】 Magnetic Charger Pad with 2 Modes LED。QUANDES LLC 出品，来自 Newark, DE。",
-    "verdict": "众筹达成率 3%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "Suit 6in1 · Qi2.2 25W六合一磁吸无线充 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · Newark, DE",
+    "h1": "Suit 6in1 · Qi2.2 25W六合一磁吸无线充",
+    "subtitle": "多设备无线充电站：Qi2.2标准25W快充、磁吸充电位、内置半导体散热风扇，6个设备同时充。",
+    "verdict": "已筹 $252，散热风扇解决无线充发热痛点，多合一充电赛道靠细节体验取胜。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "Suit 6in1 Qi2.2 Wireless Charger 25W Fast Charging+Cooling 在 Kickstarter 上以 3% 达成率获得了 3 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "已筹 $252 起步，“快充+主动散热”是无线充差异点，建议关注风扇噪音与实际温控数据。",
     "sources": "https://www.kickstarter.com/projects/quandes/suit-6in1-qi22-wireless-charger-25w-fast-charging-cooling"
   }
 }

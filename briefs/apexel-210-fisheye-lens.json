@@ -1,10 +1,10 @@
 {
   "name": "APEXEL 210° Full-Screen Fisheye Lens",
-  "cat": "diy",
+  "cat": "craft",
   "status": "live",
   "raised": "$12,723",
   "heat": 12,
-  "tag": "Full-Screen imaging design. F1.05 large aperture. 6-element ",
+  "tag": "210度无黑边手机鱼眼",
   "slug": "apexel-210-fisheye-lens",
   "img": "apexel-210-fisheye-lens",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-09-15",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的DIY，成败取决于量产交付与市场接受度。",
+  "card_verdict": "210° 全屏鱼眼手机镜头：F1.05 大光圈、无黑边成像、CNC 铝合金镜身",
   "brief": {
-    "topbar": "APEXEL 210° Full-Screen Fisheye Lens · DIY · Kickstarter",
-    "eyebrow": "Full-Screen imaging design. F1.05 large ",
-    "h1": "Full-Screen imaging design. F1.05 large aperture. 6-element 5-group optical cons",
-    "subtitle": "Full-Screen imaging design. F1.05 large aperture. 6-element 5-group optical construction. No black circle. CNC aluminum alloy.。Apexel 出品，来自 Hong Kong, Hong Kong。",
-    "verdict": "众筹达成率 159%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "APEXEL 210° 全屏鱼眼手机镜头 · 手工/DIY · Kickstarter",
+    "eyebrow": "手工/DIY · Kickstarter · 中国香港",
+    "h1": "APEXEL 210° 全屏鱼眼手机镜头",
+    "subtitle": "给手机加一颗 210° 超广鱼眼：全屏成像设计拍出无黑边画面，F1.05 大光圈、6 片 5 组光学结构、CNC 铝合金镜身。",
+    "verdict": "$12,723 表现不错，手机外接镜头是老品类，\"无黑边全屏\"是真改进。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "APEXEL 210° Full-Screen Fisheye Lens 在 Kickstarter 上以 159% 达成率获得了 17 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "手机影像配件的细分机会。已筹 $12,723，关键看边缘画质实测，APEXEL 品牌有渠道基础。",
     "sources": "https://www.kickstarter.com/projects/399608471/apexel-210-fisheye-lens"
   }
 }

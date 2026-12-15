@@ -1,17 +1,27 @@
 {
   "name": "Movengine AirCore OWH: Reimagined Audio Soundstage",
   "cat": "audio",
+  "status": "live",
+  "raised": "$1,606,702",
+  "heat": 40,
+  "tag": "主打声场的OWH耳机",
   "slug": "movengine-aircore-owh-reimagined-audio-soundstage",
   "img": "movengine-aircore-owh-reimagined-audio-soundstage",
-  "accent": "140,148,192",
+  "platform": "Indiegogo",
+  "region": "美国",
+  "maker": "Movengine Audio",
   "src": "https://www.indiegogo.com/en/projects/movengineaudio/movengine-aircore-owh-reimagined-audio-soundstage",
   "src_label": "Indiegogo",
+  "accent": "140,148,192",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "AirCore OWH耳机：主打重新设计声场听感的音频新形态",
   "brief": {
-    "topbar": "Movengine AirCore OWH: Reimagined A · 音频设备 · Indiegogo",
-    "eyebrow": "音频设备 · Movengine Audio",
-    "h1": "Movengine AirCore OWH: Reimagined Audio Soundstage",
-    "subtitle": "Indiegogo平台上一款音频设备众筹项目，正在进行中。",
-    "verdict": "一款AI驱动的音频产品，已获市场关注。",
+    "topbar": "Movengine AirCore OWH · 声场耳机 · 音频 · Indiegogo",
+    "eyebrow": "音频 · Indiegogo · 美国",
+    "h1": "Movengine AirCore OWH · 声场耳机",
+    "subtitle": "主打声场表现的耳机，面向在意空间听感的音乐与影视用户。",
+    "verdict": "筹$161万，声场概念吸睛，赛道竞争激烈，听感见真章。",
     "specs": [
       [
         "品类",
@@ -76,7 +86,7 @@
       "来自Indiegogo的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "Movengine AirCore OWH: Reimagined Audio Soundstage 作为Indiegogo上一款音频设备类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "Indiegogo众筹$161万，声场向耳机新品牌，适合音频渠道试水。",
     "sources": "https://www.indiegogo.com/en/projects/movengineaudio/movengine-aircore-owh-reimagined-audio-soundstage"
   }
 }

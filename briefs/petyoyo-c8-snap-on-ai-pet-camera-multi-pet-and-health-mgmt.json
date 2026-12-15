@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$5,345",
   "heat": 5,
-  "tag": "360° Auto Tracking | Multi-Pet AI ID | Remote 激光 Play | 4",
+  "tag": "宠物识别+逗宠激光的 AI 摄像头",
   "slug": "petyoyo-c8-snap-on-ai-pet-camera-multi-pet-and-health-mgmt",
   "img": "petyoyo-c8-snap-on-ai-pet-camera-multi-pet-and-health-mgmt",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-07-30",
   "ai_native": true,
-  "card_verdict": "一款主打差异化的摄影，成败取决于量产交付与市场接受度。",
+  "card_verdict": "4 合 1 AI 宠物摄像头：360° 跟拍、多宠识别、远程激光逗宠，还能看健康。",
   "brief": {
-    "topbar": "PetYoYo C8: 4-in-1 AI Vision Camera for Pet & Home Security · 摄影 · Kickstarter",
-    "eyebrow": "360° Auto Tracking",
-    "h1": "360° Auto Tracking | Multi-Pet AI ID | Remote Laser Play | 4-In-1 AI Health Insi",
-    "subtitle": "360° Auto Tracking | Multi-Pet AI ID | Remote Laser Play | 4-In-1 AI Health Insights | AI Consultation | 5MP 2K | Super Night Vision。PetYoYo 出品，来自 Kowloon, Hong Kong。",
-    "verdict": "众筹达成率 53%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "PetYoYo C8 · 4 合 1 AI 宠物看家摄像头 · 摄影 · Kickstarter",
+    "eyebrow": "摄影 · Kickstarter · 香港",
+    "h1": "PetYoYo C8 · 4 合 1 AI 宠物看家摄像头",
+    "subtitle": "一台面向宠物家庭的 AI 摄像头，360° 自动追踪、识别多只宠物、远程激光陪玩，兼做家庭安防。",
+    "verdict": "仅筹 $5,345，宠物识别加逗宠功能齐全但赛道拥挤，需看识别准确率与订阅模式。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "PetYoYo C8: 4-in-1 AI Vision Camera for Pet & Home Security 在 Kickstarter 上以 53% 达成率获得了 5 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "Kickstarter 已筹 $5,345 的 AI 宠物摄像头，看护、陪玩、健康三合一思路完整。宠物智能硬件选品可参考其功能矩阵。",
     "sources": "https://www.kickstarter.com/projects/petyoyo/petyoyo-c8-snap-on-ai-pet-camera-multi-pet-and-health-mgmt"
   }
 }

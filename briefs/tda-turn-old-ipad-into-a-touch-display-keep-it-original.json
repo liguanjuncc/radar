@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$1,395",
   "heat": 1,
-  "tag": "Keep  beautiful design you love. Experience your iPad as ",
+  "tag": "旧iPad变触摸副屏",
   "slug": "tda-turn-old-ipad-into-a-touch-display-keep-it-original",
   "img": "tda-turn-old-ipad-into-a-touch-display-keep-it-original",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-09-15",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的科技，成败取决于量产交付与市场接受度。",
+  "card_verdict": "旧 iPad 变 USB-C 触摸副屏：原机不动，退役平板当高质量显示器",
   "brief": {
-    "topbar": "TDA: Turn Your Old iPad Into a Real USB-C Touch Display · 科技 · Kickstarter",
-    "eyebrow": "Keep the beautiful design you love. Expe",
-    "h1": "Keep the beautiful design you love. Experience your iPad as a modern, high-quali",
-    "subtitle": "Keep the beautiful design you love. Experience your iPad as a modern, high-quality touch display.。Rythmagica Team 出品，来自 Singapore, Singapore。",
-    "verdict": "众筹达成率 69%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "TDA · 旧 iPad 改造 USB-C 触摸显示器 · 其他 · Kickstarter",
+    "eyebrow": "其他 · Kickstarter · 新加坡",
+    "h1": "TDA · 旧 iPad 改造 USB-C 触摸显示器",
+    "subtitle": "让退役 iPad 复活成现代触摸副屏：保持原机外观和手感，通过 USB-C 连接电脑当高质量扩展显示器用。",
+    "verdict": "$1,395 的环保+省钱组合，iPad 保有量大，痛点真实。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "TDA: Turn Your Old iPad Into a Real USB-C Touch Display 在 Kickstarter 上以 69% 达成率获得了 11 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "\"旧设备再利用\"思路好，目标用户基数大。跟进取决于改造难度和兼容机型范围，适合配件方向调研。",
     "sources": "https://www.kickstarter.com/projects/rythmagica/tda-turn-old-ipad-into-a-touch-display-keep-it-original"
   }
 }

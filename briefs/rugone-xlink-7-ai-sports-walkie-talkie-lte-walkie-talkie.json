@@ -1,17 +1,27 @@
 {
   "name": "RugOne Xlink 7, AI Sports Walkie-Talkie, LTE Walkie-Talkie",
   "cat": "wearable",
+  "status": "live",
+  "raised": "--",
+  "heat": 15,
+  "tag": "LTE 全网通 AI 对讲机",
   "slug": "rugone-xlink-7-ai-sports-walkie-talkie-lte-walkie-talkie",
   "img": "rugone-xlink-7-ai-sports-walkie-talkie-lte-walkie-talkie",
-  "accent": "98,154,172",
+  "platform": "Kickstarter",
+  "region": "美国",
+  "maker": "RugOne",
   "src": "https://www.kickstarter.com/projects/rugone/rugone-xlink-7-ai-sports-walkie-talkie-lte-walkie-talkie",
   "src_label": "Kickstarter",
+  "accent": "98,154,172",
+  "date": "2026-06-30",
+  "ai_native": true,
+  "card_verdict": "LTE 网络对讲机：不限距离组队通话，主打运动户外场景",
   "brief": {
-    "topbar": "RugOne Xlink 7, AI Sports Walkie-Ta · 可穿戴 · Kickstarter",
-    "eyebrow": "可穿戴 · RugOne",
-    "h1": "RugOne Xlink 7, AI Sports Walkie-Talkie, LTE Walkie-Talkie",
-    "subtitle": "创作者：RugOne",
-    "verdict": "一款AI驱动的可穿戴设备，有待观察，AI应用值得关注。",
+    "topbar": "RugOne Xlink 7 · LTE AI 运动对讲机 · 穿戴 · Kickstarter",
+    "eyebrow": "穿戴 · Kickstarter · 美国",
+    "h1": "RugOne Xlink 7 · LTE AI 运动对讲机",
+    "subtitle": "走运营商 LTE 网络的对讲机，不限距离组队通话，主打运动户外场景并加入 AI 功能。",
+    "verdict": "公网对讲切户外组队痛点，不限距离是真差异；尚无筹款数据，资费与弱信号表现是关键。",
     "specs": [
       [
         "品类",
@@ -71,7 +81,7 @@
       "来自Kickstarter的众筹项目，供应链成熟度和品控能力需要进一步验证。",
       "产品公开信息有限，无法深入评估技术可行性和实际竞争力。"
     ],
-    "conclusion": "RugOne Xlink 7, AI Sports Walkie-Talkie, LTE Walkie-Talkie 作为Kickstarter上一款可穿戴类众筹项目，仍处于早期阶段，市场反馈有待进一步积累。 AI功能是其核心差异化优势，建议持续关注量产进度、用户真实反馈和竞品动态。",
+    "conclusion": "RugOne Xlink 7 2026-06-30 上线 Kickstarter，暂无筹款数据。公网对讲已获户外验证，可关注 eSIM 资费、续航与 AI 功能实用性。",
     "sources": "https://www.kickstarter.com/projects/rugone/rugone-xlink-7-ai-sports-walkie-talkie-lte-walkie-talkie"
   }
 }
