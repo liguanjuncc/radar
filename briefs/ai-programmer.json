@@ -13,15 +13,15 @@
   "src": "https://www.indiegogo.com/zh/projects/novavoltalimited/ai-programmer",
   "src_label": "Indiegogo",
   "accent": "104,115,125",
-  "date": "2026-12-10",
+  "date": "2026-12-21",
   "ai_native": true,
-  "card_verdict": "Indiegogo 众筹中的科技产品，达成率 3%。",
+  "card_verdict": "Indiegogo 众筹中的科技产品，达成率 23%。",
   "brief": {
     "topbar": "Equipping Tomorrow's Leaders - with AI o · 科技 · Indiegogo",
     "eyebrow": "QikEasy AI Programmer transforms your LE",
     "h1": "Equipping Tomorrow's Leaders - with AI on Spike Prime by NovaVolta Limited - Ind",
     "subtitle": "QikEasy AI Programmer transforms your LEGO Spike Prime robotics by letting students program the LEGO robot using simple English commands. Powered by over 300 advanced AI models, this innovative device",
-    "verdict": "Indiegogo 众筹达成率 3%，已筹 $20,000，1 名支持者。",
+    "verdict": "Indiegogo 众筹达成率 23%，已筹 $20,000，4 名支持者。",
     "specs": [
       [
         "平台",
@@ -44,12 +44,12 @@
       ],
       [
         "达成率",
-        "3%",
+        "23%",
         "众筹目标"
       ],
       [
         "支持者",
-        "1",
+        "4",
         "名支持者"
       ],
       [
@@ -70,7 +70,7 @@
       ],
       [
         "市场验证",
-        "众筹达成率 3%"
+        "众筹达成率 23%"
       ],
       [
         "平台背书",
@@ -79,7 +79,7 @@
     ],
     "opportunities": [
       "众筹进行中",
-      "1 名支持者",
+      "4 名支持者",
       "若能按时交付，可建立早期用户口碑"
     ],
     "risks": [
@@ -87,7 +87,7 @@
       "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
       "硬件产品的供应链和品控挑战巨大"
     ],
-    "conclusion": "Equipping Tomorrow's Leaders - 在 Indiegogo 上以 3% 达成率获得了 1 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "Equipping Tomorrow's Leaders - 在 Indiegogo 上以 23% 达成率获得了 4 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
     "sources": "https://www.indiegogo.com/zh/projects/novavoltalimited/ai-programmer"
   }
 }

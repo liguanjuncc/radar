@@ -1335,6 +1335,24 @@ CAT_MAP = {
 }
 
 
+def _git_sync():
+    """每日洞察结果自动提交并推送到 GitHub，不留在本机。"""
+    import subprocess
+    repo = os.path.dirname(os.path.abspath(__file__))
+    try:
+        subprocess.run(["git", "add", "-A"], cwd=repo, check=True, capture_output=True)
+        # 无变更则跳过
+        if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=repo).returncode == 0:
+            print("Git: no changes to commit")
+            return
+        msg = f"radar auto-update {datetime.now().strftime('%Y-%m-%d %H:%M')}\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>"
+        subprocess.run(["git", "commit", "-m", msg], cwd=repo, check=True, capture_output=True)
+        r = subprocess.run(["git", "push", "origin", "main"], cwd=repo, capture_output=True, text=True, timeout=60)
+        print("Git: pushed to origin/main" if r.returncode == 0 else f"Git: push failed: {r.stderr.strip()}")
+    except Exception as e:
+        print(f"Git sync failed: {e}")
+
+
 if __name__ == "__main__":
     args = sys.argv[1:]
     if not args or args == ["--all"]:
@@ -1349,3 +1367,4 @@ if __name__ == "__main__":
         build(auto_wz=True)
     else:
         build(urls=args)
+    _git_sync()
