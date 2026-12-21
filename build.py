@@ -381,7 +381,7 @@ def _scrape_mk(ctx, url):
         "accent": "89,113,135",
         "date": datetime.now().strftime("%Y-%m-%d"),
         "ai_native": any(k in f"{title_cn} {desc_cn}".lower() for k in ["ai", "gpt", "llm", "人工智能"]),
-        "card_verdict": f"Makuake 众筹中的日本科技产品，达成率 {pct}%。",
+        "card_verdict": _gen_verdict_smart(title_cn, desc_cn, "", "Makuake", pct, bk, "other"),
         "brief": {
             "topbar": f"{title_cn[:30]} · 科技 · Makuake",
             "eyebrow": desc_cn[:40] if desc_cn else "Makuake 众筹",
@@ -745,7 +745,7 @@ def _scrape_wz(ctx, url):
         "accent": "89,113,135",
         "date": datetime.now().strftime("%Y-%m-%d"),
         "ai_native": any(k in f"{title_cn} {desc_cn}".lower() for k in ["ai", "gpt", "llm", "人工智能"]),
-        "card_verdict": f"Wadiz 众筹中的韩国科技产品，达成率 {pct}%。",
+        "card_verdict": _gen_verdict_smart(title_cn, desc_cn, "", "Wadiz", pct, bk, _smart_cat(title_cn, desc_cn)),
         "brief": {
             "topbar": f"{title_cn[:30]} · 科技 · Wadiz",
             "eyebrow": desc_cn[:40] if desc_cn else "Wadiz 众筹",
@@ -1007,7 +1007,7 @@ def _scrape_igg(ctx, url):
         "accent": ACCENT.get(igg_cat, "104,115,125"),
         "date": datetime.now().strftime("%Y-%m-%d"),
         "ai_native": any(k in f"{raw['title']} {raw['desc']}".lower() for k in ["ai","gpt","llm"]),
-        "card_verdict": f"Indiegogo 众筹中的{CAT_CN.get(igg_cat,'科技')}产品，达成率 {pct}%。",
+        "card_verdict": _gen_verdict_smart(raw["title"], raw["desc"], "", "Indiegogo", pct, bk, igg_cat),
         "brief": {
             "topbar": f"{raw['title'][:40]} · {CAT_CN.get(igg_cat,'科技')} · Indiegogo",
             "eyebrow": raw["desc"][:40] if raw["desc"] else "Indiegogo 众筹",
@@ -1083,7 +1083,7 @@ def _build_product(raw, platform, url, slug):
         "src": url, "src_label": platform,
         "accent": accent, "date": datetime.now().strftime("%Y-%m-%d"),
         "ai_native": any(k in f"{nm} {bl}".lower() for k in ["ai","gpt","llm"]),
-        "card_verdict": f"一款主打差异化的{cn}，成败取决于量产交付与市场接受度。",
+        "card_verdict": _gen_verdict_smart(nm, bl, tag_cn, platform, pct, bk, cat),
         "brief": {
             "topbar": f"{nm} · {cn} · {platform}",
             "eyebrow": bl.split("|")[0].strip()[:40] if "|" in bl else bl[:40],

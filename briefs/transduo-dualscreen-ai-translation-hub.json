@@ -1,10 +1,10 @@
 {
   "name": "TransDuo: Dual‑Screen AI Translation Hub",
-  "cat": "audio",
+  "cat": "other",
   "status": "live",
   "raised": "$27,201",
   "heat": 27,
-  "tag": "10.1\" 桌面级 Translator, Auto A/B 音箱 Recognition, AI D",
+  "tag": "桌面双屏AI翻译机",
   "slug": "transduo-dualscreen-ai-translation-hub",
   "img": "transduo-dualscreen-ai-translation-hub",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-12-18",
   "ai_native": true,
-  "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+  "card_verdict": "桌面AI翻译机：双屏两边各看各的，自动识别谁在说话，140+语言互译，还能当数字人前台。",
   "brief": {
-    "topbar": "TransDuo: Dual‑Screen AI Translation Hub · 音频 · Kickstarter",
-    "eyebrow": "10.1\" Desktop Translator, Auto A/B Speak",
-    "h1": "10.1\" Desktop Translator, Auto A/B Speaker Recognition, AI Digital-Human Recepti",
-    "subtitle": "10.1\" Desktop Translator, Auto A/B Speaker Recognition, AI Digital-Human Reception, All-in-One, 140+ Languages, Data Privacy Protection。TransDuo 出品，来自 Hong Kong, Hong Kong。",
-    "verdict": "众筹达成率 209%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "TransDuo 双屏 AI 桌面翻译机 · 其他 · Kickstarter",
+    "eyebrow": "其他 · Kickstarter · 中国香港",
+    "h1": "TransDuo 双屏 AI 桌面翻译机",
+    "subtitle": "放在桌上的双屏翻译机：自动识别 A/B 两位说话人、各自看自己的屏幕，支持 140 多种语言互译，自带 AI 数字人接待模式，面向商务洽谈与前台场景。",
+    "verdict": "已筹 $27,201（209%），超额完成。双屏各看各的解决了面对面翻译的视线尴尬，但 6 名支持者金额集中，真实用户面待观察。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "TransDuo: Dual‑Screen AI Translation Hub 在 Kickstarter 上以 209% 达成率获得了 6 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "双屏形态在桌面翻译机里有新意，数字人接待是加分项；金额已过目标，后续重点是翻译延迟与口音识别的实际表现。",
     "sources": "https://www.kickstarter.com/projects/1353774437/transduo-dualscreen-ai-translation-hub"
   }
 }

@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$2,241",
   "heat": 2,
-  "tag": "600W Total Output | Dual 140W USB-C PD | 8 Charging Ports | ",
+  "tag": "600W九合一桌面充电站",
   "slug": "hyvora-the-ultimate-9-in-1-desktop-charging-station",
   "img": "hyvora-the-ultimate-9-in-1-desktop-charging-station",
   "platform": "Kickstarter",
@@ -15,13 +15,13 @@
   "accent": "104,115,125",
   "date": "2026-12-21",
   "ai_native": false,
-  "card_verdict": "一款主打差异化的科技，成败取决于量产交付与市场接受度。",
+  "card_verdict": "600W桌面充电站：8个有线口+无线充一板搞定，双140W快充笔记本，屏幕实时看功率。",
   "brief": {
-    "topbar": "HYVORA: The Ultimate 9-in-1 Desktop Charging Station · 科技 · Kickstarter",
-    "eyebrow": "600W Total Output",
-    "h1": "600W Total Output | Dual 140W USB-C PD | 8 Charging Ports | 15W Wireless Chargin",
-    "subtitle": "600W Total Output | Dual 140W USB-C PD | 8 Charging Ports | 15W Wireless Charging | Smart LCD | Adjustable DC Output。HYVORA 出品，来自 New York, NY。",
-    "verdict": "众筹达成率 224%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+    "topbar": "HYVORA 9 合 1 桌面充电站 · 其他 · Kickstarter",
+    "eyebrow": "其他 · Kickstarter · 美国纽约",
+    "h1": "HYVORA 9 合 1 桌面充电站",
+    "subtitle": "桌面一站式供电：总输出 600W，两个 140W USB-C 给笔记本快充，共 8 个充电口加 15W 无线充，LCD 屏实时显示功率，还带可调 DC 输出。",
+    "verdict": "已筹 $2,241（224%），33 名支持者。参数堆得足，但桌面充电站是红海，品牌认知和散热噪音是硬仗。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "硬件产品的供应链和品控对初创团队挑战巨大",
       "支持者规模 偏小，市场验证不足"
     ],
-    "conclusion": "HYVORA: The Ultimate 9-in-1 Desktop Charging Station 在 Kickstarter 上以 224% 达成率获得了 33 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "conclusion": "600W+双 140W+屏显的组合在同类里算激进；市场不缺充电站，缺的是信任，交付口碑是唯一出路。",
     "sources": "https://www.kickstarter.com/projects/1214092652/hyvora-the-ultimate-9-in-1-desktop-charging-station"
   }
 }

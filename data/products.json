@@ -24560,7 +24560,7 @@
     "status": "live",
     "raised": "$1,000",
     "heat": 1,
-    "tag": "Hea戒指-Friendly 耳机s | Dual-戒指 Push-Pull | 4g Lightw",
+    "tag": "4克超轻平板振膜耳机",
     "slug": "saccater-aera-integrated-planar-hifi-iems",
     "img": "saccater-aera-integrated-planar-hifi-iems",
     "platform": "Indiegogo",
@@ -24571,13 +24571,13 @@
     "accent": "89,113,135",
     "date": "2026-12-16",
     "ai_native": false,
-    "card_verdict": "Indiegogo 众筹中的音频产品，达成率 48%。",
+    "card_verdict": "平板振膜HiFi入耳耳机：把头戴大耳机的平板振膜塞进4克耳机，手机直推不费力。",
     "brief": {
-      "topbar": "Saccater aéra: Integrated 9.6mm Planar M · 音频 · Indiegogo",
-      "eyebrow": "Hearing-Friendly Earphones | Dual-Ring P",
-      "h1": "Saccater aéra: Integrated 9.6mm Planar Magnetic HiFi IEMs by Saccater - Indiegog",
-      "subtitle": "Hearing-Friendly Earphones | Dual-Ring Push-Pull | 4g Lightweight | 13Ω/103dB | 3.5 & USB-C 2-Pin Cables | 24bit/96kHz DAC | 20Hz-20kHz",
-      "verdict": "Indiegogo 众筹达成率 48%，已筹 $1,000，3 名支持者。",
+      "topbar": "Saccater aéra 平板振膜 HiFi 入耳耳机 · 音频 · Indiegogo",
+      "eyebrow": "音频 · Indiegogo · 海外",
+      "h1": "Saccater aéra 平板振膜 HiFi 入耳耳机",
+      "subtitle": "4克超轻入耳耳机：用 9.6mm 平板磁路振膜替代传统动圈，标配 3.5mm 与 USB-C 两种线材、内置 24bit/96kHz 解码芯片，不挑前端，手机也能直推出好声。",
+      "verdict": "已筹 $1,000（48%），起步阶段。平板振膜下放进耳是真差异化，但 4 克振膜的调音与品控是最大考验。",
       "specs": [
         [
           "平台",
@@ -24643,7 +24643,7 @@
         "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
         "硬件产品的供应链和品控挑战巨大"
       ],
-      "conclusion": "Saccater aéra: Integrated 9.6m 在 Indiegogo 上以 48% 达成率获得了 3 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+      "conclusion": "把平板振膜做成 4 克入耳、手机直推，差异化思路清晰；目前支持者仅 3 人，属于极早期，重点观察声音口碑能否立住。",
       "sources": "https://www.indiegogo.com/zh/projects/saccater/saccater-aera-integrated-planar-hifi-iems"
     }
   },
@@ -24653,7 +24653,7 @@
     "status": "live",
     "raised": "$9,298",
     "heat": 9,
-    "tag": "One-Tap Recording, AI Transcribe, Meeting Summary, Mind Maps",
+    "tag": "录音转纪要的开放式耳机",
     "slug": "app-recording-translation-earbuds-for-meetings",
     "img": "app-recording-translation-earbuds-for-meetings",
     "platform": "Kickstarter",
@@ -24664,13 +24664,13 @@
     "accent": "89,113,135",
     "date": "2026-12-18",
     "ai_native": true,
-    "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+    "card_verdict": "会议记录AI耳机：开放式佩戴，一键录音，自动出会议纪要、思维导图和实时翻译。",
     "brief": {
-      "topbar": "Voca Labs Pro 05: Smart Open-Ear AI Note-Taking Earbuds · 音频 · Kickstarter",
-      "eyebrow": "One-Tap Recording, AI Transcribe, Meetin",
-      "h1": "One-Tap Recording, AI Transcribe, Meeting Summary, Mind Maps, Real-Time Translat",
-      "subtitle": "One-Tap Recording, AI Transcribe, Meeting Summary, Mind Maps, Real-Time Translation。Voca Labs 出品，来自 Hong Kong, Hong Kong。",
-      "verdict": "众筹达成率 71%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+      "topbar": "Voca Labs Pro 05 开放式 AI 会议耳机 · 音频 · Kickstarter",
+      "eyebrow": "音频 · Kickstarter · 中国香港",
+      "h1": "Voca Labs Pro 05 开放式 AI 会议耳机",
+      "subtitle": "为开会而生的开放式耳机：一键录音，AI 自动转写文字、生成会议纪要和思维导图，还支持实时翻译；开放式佩戴不堵耳朵，适合长时间办公。",
+      "verdict": "已筹 $9,298（71%），12 名支持者。把录音笔和翻译机塞进耳机的思路实用，但会议转写的准确率和拾音距离决定成败。",
       "specs": [
         [
           "平台",
@@ -24736,17 +24736,17 @@
         "硬件产品的供应链和品控对初创团队挑战巨大",
         "支持者规模 偏小，市场验证不足"
       ],
-      "conclusion": "Voca Labs Pro 05: Smart Open-Ear AI Note-Taking Earbuds 在 Kickstarter 上以 71% 达成率获得了 12 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+      "conclusion": "\"耳机+AI 会议纪要\"切中远程办公刚需，功能组合完整；众筹刚起步，关键看转写准确率与拾音效果的实测口碑。",
       "sources": "https://www.kickstarter.com/projects/932486095/app-recording-translation-earbuds-for-meetings"
     }
   },
   {
     "name": "TransDuo: Dual‑Screen AI Translation Hub",
-    "cat": "audio",
+    "cat": "other",
     "status": "live",
     "raised": "$27,201",
     "heat": 27,
-    "tag": "10.1\" 桌面级 Translator, Auto A/B 音箱 Recognition, AI D",
+    "tag": "桌面双屏AI翻译机",
     "slug": "transduo-dualscreen-ai-translation-hub",
     "img": "transduo-dualscreen-ai-translation-hub",
     "platform": "Kickstarter",
@@ -24757,13 +24757,13 @@
     "accent": "89,113,135",
     "date": "2026-12-18",
     "ai_native": true,
-    "card_verdict": "一款主打差异化的音频，成败取决于量产交付与市场接受度。",
+    "card_verdict": "桌面AI翻译机：双屏两边各看各的，自动识别谁在说话，140+语言互译，还能当数字人前台。",
     "brief": {
-      "topbar": "TransDuo: Dual‑Screen AI Translation Hub · 音频 · Kickstarter",
-      "eyebrow": "10.1\" Desktop Translator, Auto A/B Speak",
-      "h1": "10.1\" Desktop Translator, Auto A/B Speaker Recognition, AI Digital-Human Recepti",
-      "subtitle": "10.1\" Desktop Translator, Auto A/B Speaker Recognition, AI Digital-Human Reception, All-in-One, 140+ Languages, Data Privacy Protection。TransDuo 出品，来自 Hong Kong, Hong Kong。",
-      "verdict": "众筹达成率 209%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+      "topbar": "TransDuo 双屏 AI 桌面翻译机 · 其他 · Kickstarter",
+      "eyebrow": "其他 · Kickstarter · 中国香港",
+      "h1": "TransDuo 双屏 AI 桌面翻译机",
+      "subtitle": "放在桌上的双屏翻译机：自动识别 A/B 两位说话人、各自看自己的屏幕，支持 140 多种语言互译，自带 AI 数字人接待模式，面向商务洽谈与前台场景。",
+      "verdict": "已筹 $27,201（209%），超额完成。双屏各看各的解决了面对面翻译的视线尴尬，但 6 名支持者金额集中，真实用户面待观察。",
       "specs": [
         [
           "平台",
@@ -24829,7 +24829,7 @@
         "硬件产品的供应链和品控对初创团队挑战巨大",
         "支持者规模 偏小，市场验证不足"
       ],
-      "conclusion": "TransDuo: Dual‑Screen AI Translation Hub 在 Kickstarter 上以 209% 达成率获得了 6 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+      "conclusion": "双屏形态在桌面翻译机里有新意，数字人接待是加分项；金额已过目标，后续重点是翻译延迟与口音识别的实际表现。",
       "sources": "https://www.kickstarter.com/projects/1353774437/transduo-dualscreen-ai-translation-hub"
     }
   },
@@ -24839,7 +24839,7 @@
     "status": "live",
     "raised": "$2,241",
     "heat": 2,
-    "tag": "600W Total Output | Dual 140W USB-C PD | 8 Charging Ports | ",
+    "tag": "600W九合一桌面充电站",
     "slug": "hyvora-the-ultimate-9-in-1-desktop-charging-station",
     "img": "hyvora-the-ultimate-9-in-1-desktop-charging-station",
     "platform": "Kickstarter",
@@ -24850,13 +24850,13 @@
     "accent": "104,115,125",
     "date": "2026-12-21",
     "ai_native": false,
-    "card_verdict": "一款主打差异化的科技，成败取决于量产交付与市场接受度。",
+    "card_verdict": "600W桌面充电站：8个有线口+无线充一板搞定，双140W快充笔记本，屏幕实时看功率。",
     "brief": {
-      "topbar": "HYVORA: The Ultimate 9-in-1 Desktop Charging Station · 科技 · Kickstarter",
-      "eyebrow": "600W Total Output",
-      "h1": "600W Total Output | Dual 140W USB-C PD | 8 Charging Ports | 15W Wireless Chargin",
-      "subtitle": "600W Total Output | Dual 140W USB-C PD | 8 Charging Ports | 15W Wireless Charging | Smart LCD | Adjustable DC Output。HYVORA 出品，来自 New York, NY。",
-      "verdict": "众筹达成率 224%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+      "topbar": "HYVORA 9 合 1 桌面充电站 · 其他 · Kickstarter",
+      "eyebrow": "其他 · Kickstarter · 美国纽约",
+      "h1": "HYVORA 9 合 1 桌面充电站",
+      "subtitle": "桌面一站式供电：总输出 600W，两个 140W USB-C 给笔记本快充，共 8 个充电口加 15W 无线充，LCD 屏实时显示功率，还带可调 DC 输出。",
+      "verdict": "已筹 $2,241（224%），33 名支持者。参数堆得足，但桌面充电站是红海，品牌认知和散热噪音是硬仗。",
       "specs": [
         [
           "平台",
@@ -24922,17 +24922,17 @@
         "硬件产品的供应链和品控对初创团队挑战巨大",
         "支持者规模 偏小，市场验证不足"
       ],
-      "conclusion": "HYVORA: The Ultimate 9-in-1 Desktop Charging Station 在 Kickstarter 上以 224% 达成率获得了 33 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+      "conclusion": "600W+双 140W+屏显的组合在同类里算激进；市场不缺充电站，缺的是信任，交付口碑是唯一出路。",
       "sources": "https://www.kickstarter.com/projects/1214092652/hyvora-the-ultimate-9-in-1-desktop-charging-station"
     }
   },
   {
     "name": "坚韧切割，德国钢材锻造刀具，承压6000吨无惧挑战",
-    "cat": "craft",
+    "cat": "other",
     "status": "live",
     "raised": "₩0",
     "heat": 0,
-    "tag": "唯有在 Wadiz，才能邂逅亚洲最具创新的产品与创作者。",
+    "tag": "6000吨锻压德国钢刀具",
     "slug": "wz-422136",
     "img": "wz-422136",
     "platform": "Wadiz",
@@ -24943,13 +24943,13 @@
     "accent": "89,113,135",
     "date": "2026-12-21",
     "ai_native": false,
-    "card_verdict": "Wadiz 众筹中的韩国科技产品，达成率 55%。",
+    "card_verdict": "德国钢锻造刀具：6000吨高压锻压成型，主打坚韧耐用、持久锋利的厨房刀。",
     "brief": {
-      "topbar": "坚韧切割，德国钢材锻造刀具，承压6000吨无惧挑战 · 科技 · Wadiz",
-      "eyebrow": "唯有在 Wadiz，才能邂逅亚洲最具创新的产品与创作者。",
-      "h1": "坚韧切割，德国钢材锻造刀具，承压6000吨无惧挑战",
-      "subtitle": "唯有在 Wadiz，才能邂逅亚洲最具创新的产品与创作者。",
-      "verdict": "Wadiz 众筹达成率 55%，已筹 ₩0，0 名支持者。",
+      "topbar": "德国钢材锻造刀具 · 其他 · Wadiz",
+      "eyebrow": "其他 · Wadiz · 韩国",
+      "h1": "德国钢材锻造刀具",
+      "subtitle": "德国钢材锻造的厨房刀具：6000 吨高压锻压成型，主打坚韧耐用、持久锋利。",
+      "verdict": "刚上线（55%），数据待积累。锻造工艺是卖点，但刀具最终拼的是开刃手感与防锈表现。",
       "specs": [
         [
           "平台",
@@ -25015,7 +25015,7 @@
         "跨境购买的物流和售后保障问题",
         "韩元汇率波动可能影响最终价格"
       ],
-      "conclusion": "坚韧切割，德国钢材锻造刀具，承压6000吨无惧挑战 在 Wadiz 上以 55% 达成率获得了 0 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+      "conclusion": "以 6000 吨锻压和德国钢做信任背书，定位传统耐用刀具；与消费电子选品关系不大，作为厨房用品留意即可。",
       "sources": "https://www.wadiz.io/funding/422136"
     }
   }

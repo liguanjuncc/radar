@@ -4,7 +4,7 @@
   "status": "live",
   "raised": "$1,000",
   "heat": 1,
-  "tag": "Hea戒指-Friendly 耳机s | Dual-戒指 Push-Pull | 4g Lightw",
+  "tag": "4克超轻平板振膜耳机",
   "slug": "saccater-aera-integrated-planar-hifi-iems",
   "img": "saccater-aera-integrated-planar-hifi-iems",
   "platform": "Indiegogo",
@@ -15,13 +15,13 @@
   "accent": "89,113,135",
   "date": "2026-12-16",
   "ai_native": false,
-  "card_verdict": "Indiegogo 众筹中的音频产品，达成率 48%。",
+  "card_verdict": "平板振膜HiFi入耳耳机：把头戴大耳机的平板振膜塞进4克耳机，手机直推不费力。",
   "brief": {
-    "topbar": "Saccater aéra: Integrated 9.6mm Planar M · 音频 · Indiegogo",
-    "eyebrow": "Hearing-Friendly Earphones | Dual-Ring P",
-    "h1": "Saccater aéra: Integrated 9.6mm Planar Magnetic HiFi IEMs by Saccater - Indiegog",
-    "subtitle": "Hearing-Friendly Earphones | Dual-Ring Push-Pull | 4g Lightweight | 13Ω/103dB | 3.5 & USB-C 2-Pin Cables | 24bit/96kHz DAC | 20Hz-20kHz",
-    "verdict": "Indiegogo 众筹达成率 48%，已筹 $1,000，3 名支持者。",
+    "topbar": "Saccater aéra 平板振膜 HiFi 入耳耳机 · 音频 · Indiegogo",
+    "eyebrow": "音频 · Indiegogo · 海外",
+    "h1": "Saccater aéra 平板振膜 HiFi 入耳耳机",
+    "subtitle": "4克超轻入耳耳机：用 9.6mm 平板磁路振膜替代传统动圈，标配 3.5mm 与 USB-C 两种线材、内置 24bit/96kHz 解码芯片，不挑前端，手机也能直推出好声。",
+    "verdict": "已筹 $1,000（48%），起步阶段。平板振膜下放进耳是真差异化，但 4 克振膜的调音与品控是最大考验。",
     "specs": [
       [
         "平台",
@@ -87,7 +87,7 @@
       "Indiegogo 平台的众筹保障机制弱于 Kickstarter",
       "硬件产品的供应链和品控挑战巨大"
     ],
-    "conclusion": "Saccater aéra: Integrated 9.6m 在 Indiegogo 上以 48% 达成率获得了 3 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "把平板振膜做成 4 克入耳、手机直推，差异化思路清晰；目前支持者仅 3 人，属于极早期，重点观察声音口碑能否立住。",
     "sources": "https://www.indiegogo.com/zh/projects/saccater/saccater-aera-integrated-planar-hifi-iems"
   }
 }
