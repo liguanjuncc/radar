@@ -25111,5 +25111,98 @@
       "conclusion": "NIGHT FRISSON ALBUM PRE-ORDER  在 Indiegogo 上以 91% 达成率获得了 129 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
       "sources": "https://www.indiegogo.com/zh/projects/blakelewis-20477094/night-frisson-album-pre-order"
     }
+  },
+  {
+    "name": "Ketibry: Turn Your Phone into a Pocket Workstation",
+    "cat": "other",
+    "status": "live",
+    "raised": "$11,113",
+    "heat": 11,
+    "tag": "桌面级 Typing | Foldable 紧凑 Storage | 蓝牙 Wirele",
+    "slug": "ketibry",
+    "img": "ketibry",
+    "platform": "Kickstarter",
+    "region": "Louisville, KY",
+    "maker": "Kickstarter · Louisville, KY",
+    "src": "https://www.kickstarter.com/projects/702065383/ketibry",
+    "src_label": "Kickstarter",
+    "accent": "104,115,125",
+    "date": "2026-12-24",
+    "ai_native": false,
+    "card_verdict": "无线的创新产品，面向桌面场景，达成率555%，已过目标，美国平台。",
+    "brief": {
+      "topbar": "Ketibry: Turn Your Phone into a Pocket Workstation · 科技 · Kickstarter",
+      "eyebrow": "Desktop Typing",
+      "h1": "Desktop Typing | Foldable Compact Storage | Bluetooth Wireless Freedom | Multi-D",
+      "subtitle": "Desktop Typing | Foldable Compact Storage | Bluetooth Wireless Freedom | Multi-Device Compatibility。Ketibry 出品，来自 Louisville, KY。",
+      "verdict": "众筹达成率 555%，市场兴趣得到验证。成败关键在于量产交付与核心功能的实际体验。",
+      "specs": [
+        [
+          "平台",
+          "Kickstarter"
+        ],
+        [
+          "品类",
+          "硬件"
+        ],
+        [
+          "地区",
+          "Louisville, KY"
+        ]
+      ],
+      "kpis": [
+        [
+          "已筹金额",
+          "$11,113",
+          "在 Kickstarter 上筹得"
+        ],
+        [
+          "达成率",
+          "555%",
+          "目标 $2,000"
+        ],
+        [
+          "支持者",
+          "214",
+          "名支持者"
+        ],
+        [
+          "状态",
+          "众筹中",
+          ""
+        ]
+      ],
+      "positioning": [
+        "它不是什么：不是一款成熟的消费级科技产品，而是一个众筹阶段的创新项目。",
+        "真正解决的活：Desktop Typing | Foldable Compact Storage | Bluetooth Wireless Freedom | Multi-Device Compatibility。",
+        "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+      ],
+      "why": [
+        [
+          "差异化定位",
+          "Desktop Typing | Foldable Compact Storage | Bluetooth Wireless Freedom | Multi-D"
+        ],
+        [
+          "市场验证",
+          "众筹达成率 555%，市场兴趣得到验证"
+        ],
+        [
+          "团队背景",
+          "Ketibry 出品，来自 Louisville, KY"
+        ]
+      ],
+      "opportunities": [
+        "众筹达成率 555%，市场需求得到初步验证",
+        "214 名支持者显示了一定的市场热度",
+        "若能按时交付并保证品质，可建立早期用户口碑"
+      ],
+      "risks": [
+        "众筹产品交付风险高，量产质量与时间表不确定",
+        "硬件产品的供应链和品控对初创团队挑战巨大",
+        "支持者规模 尚可，但仍需观察"
+      ],
+      "conclusion": "Ketibry: Turn Your Phone into a Pocket Workstation 在 Kickstarter 上以 555% 达成率获得了 214 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+      "sources": "https://www.kickstarter.com/projects/702065383/ketibry"
+    }
   }
 ]
