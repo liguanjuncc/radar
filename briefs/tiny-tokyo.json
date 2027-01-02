@@ -1,0 +1,93 @@
+{
+  "name": "Tiny Tokyo",
+  "cat": "other",
+  "status": "live",
+  "raised": "£0",
+  "heat": 0,
+  "tag": "Japanese 家居s 与 businesses 面向 rAIlway modellers.",
+  "slug": "tiny-tokyo",
+  "img": "tiny-tokyo",
+  "platform": "Kickstarter",
+  "region": "英国",
+  "maker": "Kickstarter · 英国",
+  "src": "https://www.kickstarter.com/projects/spinneyhead/tiny-tokyo",
+  "src_label": "Kickstarter",
+  "accent": "104,115,125",
+  "date": "2027-01-02",
+  "ai_native": true,
+  "card_verdict": "AI的创新产品，面向家居场景，刚上线，待验证，美国平台。",
+  "brief": {
+    "topbar": "Tiny Tokyo · 科技 · Kickstarter",
+    "eyebrow": "Japanese homes and businesses for railwa",
+    "h1": "Japanese homes and businesses for railway modellers.",
+    "subtitle": "Japanese homes and businesses for railway modellers.。Ian Pattinson 出品，来自 Manchester, UK。",
+    "verdict": "众筹达成率 0%，仍在验证中。成败关键在于量产交付与核心功能的实际体验。",
+    "specs": [
+      [
+        "平台",
+        "Kickstarter"
+      ],
+      [
+        "品类",
+        "3D 打印"
+      ],
+      [
+        "地区",
+        "Manchester, UK"
+      ]
+    ],
+    "kpis": [
+      [
+        "已筹金额",
+        "£0",
+        "在 Kickstarter 上筹得"
+      ],
+      [
+        "达成率",
+        "0%",
+        "目标 £500"
+      ],
+      [
+        "支持者",
+        "0",
+        "名支持者"
+      ],
+      [
+        "状态",
+        "众筹中",
+        ""
+      ]
+    ],
+    "positioning": [
+      "它不是什么：不是一款成熟的消费级科技产品，而是一个众筹阶段的创新项目。",
+      "真正解决的活：Japanese homes and businesses for railway modellers.。",
+      "主要竞品：同类众筹平台上的类似产品，以及已上市的成熟品牌。"
+    ],
+    "why": [
+      [
+        "差异化定位",
+        "Japanese homes and businesses for railway modellers."
+      ],
+      [
+        "市场验证",
+        "众筹阶段，市场验证中"
+      ],
+      [
+        "团队背景",
+        "Ian Pattinson 出品，来自 Manchester, UK"
+      ]
+    ],
+    "opportunities": [
+      "众筹进行中，需关注后续表现",
+      "支持者数量较少，需观察增长",
+      "若能按时交付并保证品质，可建立早期用户口碑"
+    ],
+    "risks": [
+      "众筹产品交付风险高，量产质量与时间表不确定",
+      "硬件产品的供应链和品控对初创团队挑战巨大",
+      "支持者规模 偏小，市场验证不足"
+    ],
+    "conclusion": "Tiny Tokyo 在 Kickstarter 上以 0% 达成率获得了 0 名支持者的关注。对我方团队而言，该产品的差异化思路值得在后续产品规划中参考。",
+    "sources": "https://www.kickstarter.com/projects/spinneyhead/tiny-tokyo"
+  }
+}

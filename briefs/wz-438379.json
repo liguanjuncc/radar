@@ -1,5 +1,5 @@
 {
-  "name": "wadiz",
+  "name": "No Extra, Just Tag.O",
   "cat": "other",
   "status": "live",
   "raised": "₩0",
@@ -13,15 +13,15 @@
   "src": "https://www.wadiz.io/funding/438379",
   "src_label": "Wadiz",
   "accent": "89,113,135",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "ai_native": false,
-  "card_verdict": "「wadiz」，刚上线，待验证，韩国平台。",
+  "card_verdict": "「No Extra, Just Tag.O」，达成率63%，进行中，韩国平台。",
   "brief": {
-    "topbar": "wadiz · 科技 · Wadiz",
+    "topbar": "No Extra, Just Tag.O · 科技 · Wadiz",
     "eyebrow": "唯有在 Wadiz，才能邂逅亚洲最具创新的产品与创作者。",
-    "h1": "wadiz",
+    "h1": "No Extra, Just Tag.O",
     "subtitle": "唯有在 Wadiz，才能邂逅亚洲最具创新的产品与创作者。",
-    "verdict": "Wadiz 众筹达成率 0%，已筹 ₩0，0 名支持者。",
+    "verdict": "Wadiz 众筹达成率 63%，已筹 ₩0，0 名支持者。",
     "specs": [
       [
         "平台",
@@ -44,7 +44,7 @@
       ],
       [
         "达成率",
-        "0%",
+        "63%",
         "众筹目标"
       ],
       [
@@ -70,7 +70,7 @@
       ],
       [
         "市场验证",
-        "众筹阶段"
+        "众筹达成率 63%"
       ],
       [
         "韩国品质",
@@ -87,7 +87,7 @@
       "跨境购买的物流和售后保障问题",
       "韩元汇率波动可能影响最终价格"
     ],
-    "conclusion": "wadiz 在 Wadiz 上以 0% 达成率获得了 0 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
+    "conclusion": "No Extra, Just Tag.O 在 Wadiz 上以 63% 达成率获得了 0 名支持者的关注。对我方团队而言，该产品的差异化思路值得参考。",
     "sources": "https://www.wadiz.io/funding/438379"
   }
 }
